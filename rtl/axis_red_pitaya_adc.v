@@ -1,8 +1,3 @@
-//Based on Pavel Denim's axis_red_pitaya_adc_v1_0
-//https://github.com/pavel-demin/red-pitaya-notes/blob/master/cores/axis_red_pitaya_adc_v1_0/axis_red_pitaya_adc.v
-//Minor modifications by Ruvi Lecamwasam, adding X_INTERFACE_PARAMETER because
-//otherwise Vivado complains about missing FREQ_HZ, and sets everything to 100MHz.
-//Also changed deprecated IBUFGDS to IBUFDS 
 
 `timescale 1 ns / 1 ps
 
@@ -21,7 +16,7 @@ module axis_red_pitaya_adc #
   input  wire                        adc_clk_n,
   input  wire [ADC_DATA_WIDTH-1:0]   adc_dat_a,
   input  wire [ADC_DATA_WIDTH-1:0]   adc_dat_b,
-  output wire                        adc_csn,
+  output wire                        adc_cdcs,
 
   // Master side
   (* X_INTERFACE_PARAMETER = "FREQ_HZ 125000000" *)
@@ -43,7 +38,7 @@ module axis_red_pitaya_adc #
 
   assign adc_clk = int_clk;
 
-  assign adc_csn = 1'b1;
+  assign adc_cdcs = 1'b1;
 
   assign m_axis_tvalid = 1'b1;
 
@@ -53,4 +48,3 @@ module axis_red_pitaya_adc #
     {(PADDING_WIDTH+1){int_dat_a_reg[ADC_DATA_WIDTH-1]}}, ~int_dat_a_reg[ADC_DATA_WIDTH-2:0]};
 
 endmodule
-

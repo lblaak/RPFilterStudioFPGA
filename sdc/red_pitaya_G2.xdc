@@ -63,13 +63,13 @@ set_property PACKAGE_PIN U18            [get_ports adc_clk_p_i]
 set_property PACKAGE_PIN U19            [get_ports adc_clk_n_i]
 
 # Output ADC clock
-#set_property IOSTANDARD LVCMOS18 [get_ports {adc_clk_o[*]}]
-#set_property SLEW       FAST     [get_ports {adc_clk_o[*]}]
-#set_property DRIVE      8        [get_ports {adc_clk_o[*]}]
-##set_property IOB        TRUE     [get_ports {adc_clk_o[*]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {adc_clk_o[*]}]
+set_property SLEW       FAST     [get_ports {adc_clk_o[*]}]
+set_property DRIVE      8        [get_ports {adc_clk_o[*]}]
+#set_property IOB        TRUE     [get_ports {adc_clk_o[*]}]
 
-#set_property PACKAGE_PIN N20 [get_ports {adc_clk_o[0]}]
-#set_property PACKAGE_PIN P20 [get_ports {adc_clk_o[1]}]
+set_property PACKAGE_PIN N20 [get_ports {adc_clk_o[0]}]
+set_property PACKAGE_PIN P20 [get_ports {adc_clk_o[1]}]
 
 # ADC clock stabilizer
 set_property IOSTANDARD  LVCMOS18 [get_ports adc_cdcs_o]
@@ -112,72 +112,72 @@ set_property PACKAGE_PIN M18 [get_ports dac_clk_o]
 set_property PACKAGE_PIN N15 [get_ports dac_rst_o]
 
 ### PWM DAC
-#set_property IOSTANDARD LVCMOS18 [get_ports {dac_pwm_o[*]}]
-#set_property SLEW       FAST     [get_ports {dac_pwm_o[*]}]
-#set_property DRIVE      12       [get_ports {dac_pwm_o[*]}]
-#set_property IOB        TRUE     [get_ports {dac_pwm_o[*]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {dac_pwm_o[*]}]
+set_property SLEW       FAST     [get_ports {dac_pwm_o[*]}]
+set_property DRIVE      12       [get_ports {dac_pwm_o[*]}]
+set_property IOB        TRUE     [get_ports {dac_pwm_o[*]}]
 
-#set_property PACKAGE_PIN T10 [get_ports {dac_pwm_o[0]}]
-#set_property PACKAGE_PIN T11 [get_ports {dac_pwm_o[1]}]
-#set_property PACKAGE_PIN P15 [get_ports {dac_pwm_o[2]}]
-#set_property PACKAGE_PIN U13 [get_ports {dac_pwm_o[3]}]
+set_property PACKAGE_PIN T10 [get_ports {dac_pwm_o[0]}]
+set_property PACKAGE_PIN T11 [get_ports {dac_pwm_o[1]}]
+set_property PACKAGE_PIN P15 [get_ports {dac_pwm_o[2]}]
+set_property PACKAGE_PIN U13 [get_ports {dac_pwm_o[3]}]
 
 ### XADC
-#set_property IOSTANDARD LVCMOS33 [get_ports {vinp_i[*]}]
-#set_property IOSTANDARD LVCMOS33 [get_ports {vinn_i[*]}]
-##AD0
-#set_property PACKAGE_PIN C20 [get_ports {vinp_i[1]}]
-#set_property PACKAGE_PIN B20 [get_ports {vinn_i[1]}]
-##AD1
-#set_property PACKAGE_PIN E17 [get_ports {vinp_i[2]}]
-#set_property PACKAGE_PIN D18 [get_ports {vinn_i[2]}]
-##AD8
-#set_property PACKAGE_PIN B19 [get_ports {vinp_i[0]}]
-#set_property PACKAGE_PIN A20 [get_ports {vinn_i[0]}]
-##AD9
-#set_property PACKAGE_PIN E18 [get_ports {vinp_i[3]}]
-#set_property PACKAGE_PIN E19 [get_ports {vinn_i[3]}]
-##V_0
-#set_property PACKAGE_PIN K9  [get_ports {vinp_i[4]}]
-#set_property PACKAGE_PIN L10 [get_ports {vinn_i[4]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {vinp_i[*]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {vinn_i[*]}]
+#AD0
+set_property PACKAGE_PIN C20 [get_ports {vinp_i[1]}]
+set_property PACKAGE_PIN B20 [get_ports {vinn_i[1]}]
+#AD1
+set_property PACKAGE_PIN E17 [get_ports {vinp_i[2]}]
+set_property PACKAGE_PIN D18 [get_ports {vinn_i[2]}]
+#AD8
+set_property PACKAGE_PIN B19 [get_ports {vinp_i[0]}]
+set_property PACKAGE_PIN A20 [get_ports {vinn_i[0]}]
+#AD9
+set_property PACKAGE_PIN E18 [get_ports {vinp_i[3]}]
+set_property PACKAGE_PIN E19 [get_ports {vinn_i[3]}]
+#V_0
+set_property PACKAGE_PIN K9  [get_ports {vinp_i[4]}]
+set_property PACKAGE_PIN L10 [get_ports {vinn_i[4]}]
 
 ### Expansion connector
-#set_property SLEW       FAST     [get_ports {exp_p_io[*]}]
-#set_property SLEW       FAST     [get_ports {exp_n_io[*]}]
-#set_property DRIVE      8        [get_ports {exp_p_io[*]}]
-#set_property DRIVE      8        [get_ports {exp_n_io[*]}]
+set_property SLEW       FAST     [get_ports {exp_p_io[*]}]
+set_property SLEW       FAST     [get_ports {exp_n_io[*]}]
+set_property DRIVE      8        [get_ports {exp_p_io[*]}]
+set_property DRIVE      8        [get_ports {exp_n_io[*]}]
 
 
-#set_property -dict {PACKAGE_PIN G17 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[0]}]
-#set_property -dict {PACKAGE_PIN G18 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[0]}]
-#set_property -dict {PACKAGE_PIN H16 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[1]}]
-#set_property -dict {PACKAGE_PIN H17 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[1]}]
-#set_property -dict {PACKAGE_PIN J18 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[2]}]
-#set_property -dict {PACKAGE_PIN H18 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[2]}]
-#set_property -dict {PACKAGE_PIN K17 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[3]}]
-#set_property -dict {PACKAGE_PIN K18 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[3]}]
-#set_property -dict {PACKAGE_PIN L14 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[4]}]
-#set_property -dict {PACKAGE_PIN L15 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[4]}]
-#set_property -dict {PACKAGE_PIN L16 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[5]}]
-#set_property -dict {PACKAGE_PIN L17 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[5]}]
-#set_property -dict {PACKAGE_PIN K16 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[6]}]
-#set_property -dict {PACKAGE_PIN J16 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[6]}]
-#set_property -dict {PACKAGE_PIN M14 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[7]}]
-#set_property -dict {PACKAGE_PIN M15 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[7]}]
+set_property -dict {PACKAGE_PIN G17 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[0]}]
+set_property -dict {PACKAGE_PIN G18 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[0]}]
+set_property -dict {PACKAGE_PIN H16 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[1]}]
+set_property -dict {PACKAGE_PIN H17 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[1]}]
+set_property -dict {PACKAGE_PIN J18 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[2]}]
+set_property -dict {PACKAGE_PIN H18 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[2]}]
+set_property -dict {PACKAGE_PIN K17 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[3]}]
+set_property -dict {PACKAGE_PIN K18 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[3]}]
+set_property -dict {PACKAGE_PIN L14 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[4]}]
+set_property -dict {PACKAGE_PIN L15 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[4]}]
+set_property -dict {PACKAGE_PIN L16 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[5]}]
+set_property -dict {PACKAGE_PIN L17 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[5]}]
+set_property -dict {PACKAGE_PIN K16 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[6]}]
+set_property -dict {PACKAGE_PIN J16 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[6]}]
+set_property -dict {PACKAGE_PIN M14 IOSTANDARD LVCMOS33} [get_ports {exp_p_io[7]}]
+set_property -dict {PACKAGE_PIN M15 IOSTANDARD LVCMOS33} [get_ports {exp_n_io[7]}]
 
 #set_property PULLDOWN TRUE [get_ports {exp_p_io[0]}]
 #set_property PULLDOWN TRUE [get_ports {exp_n_io[0]}]
 #set_property PULLUP   TRUE [get_ports {exp_p_io[7]}]
 #set_property PULLUP   TRUE [get_ports {exp_n_io[7]}]
 
-#set_property PACKAGE_PIN T12 [get_ports {daisy_p_o[0]}]
-#set_property PACKAGE_PIN U12 [get_ports {daisy_n_o[0]}]
-#set_property PACKAGE_PIN U14 [get_ports {daisy_p_o[1]}]
-#set_property PACKAGE_PIN U15 [get_ports {daisy_n_o[1]}]
-#set_property PACKAGE_PIN P14 [get_ports {daisy_p_i[0]}]
-#set_property PACKAGE_PIN R14 [get_ports {daisy_n_i[0]}]
-#set_property PACKAGE_PIN N18 [get_ports {daisy_p_i[1]}]
-#set_property PACKAGE_PIN P19 [get_ports {daisy_n_i[1]}]
+set_property PACKAGE_PIN T12 [get_ports {daisy_p_o[0]}]
+set_property PACKAGE_PIN U12 [get_ports {daisy_n_o[0]}]
+set_property PACKAGE_PIN U14 [get_ports {daisy_p_o[1]}]
+set_property PACKAGE_PIN U15 [get_ports {daisy_n_o[1]}]
+set_property PACKAGE_PIN P14 [get_ports {daisy_p_i[0]}]
+set_property PACKAGE_PIN R14 [get_ports {daisy_n_i[0]}]
+set_property PACKAGE_PIN N18 [get_ports {daisy_p_i[1]}]
+set_property PACKAGE_PIN P19 [get_ports {daisy_n_i[1]}]
 
 ### LED
 set_property IOSTANDARD LVCMOS33 [get_ports {led_o[*]}]
@@ -202,8 +202,8 @@ set_property PACKAGE_PIN J14     [get_ports {led_o[7]}]
 
 create_clock -period 8.000 -name adc_clk [get_ports adc_clk_p_i]
 
-set_input_delay -clock adc_clk 3.400 [get_ports adc_dat_a_i[*]]
-set_input_delay -clock adc_clk 3.400 [get_ports adc_dat_b_i[*]]
+set_input_delay -clock adc_clk 3.400 [get_ports adc_dat_p_i]
+set_input_delay -clock adc_clk 3.400 [get_ports adc_dat_n_i]
 
 create_clock -period 4.000 -name rx_clk  [get_ports daisy_p_i[1]]
 

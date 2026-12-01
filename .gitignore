@@ -1,0 +1,28 @@
+# Workspace files
+*.cache
+*.gen
+*.hw
+*.ip_user_files
+*.runs
+*.sim
+
+# Block diagram files
+# bd/**/*.bda
+# bd/**/*.bxml
+# bd/**/*.veo
+# bd/**/*.vho
+# bd/**/*.xdc 
+# bd/**/*.sv
+# bd/**/*.sveo
+bd/*
+
+# # Source files
+# !*.vhd
+# !*.v
+# !*.sv
+!*.bd
+# !*.edif
+
+# # Scripts
+# !.tcl 
+
