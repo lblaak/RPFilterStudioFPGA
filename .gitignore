@@ -7,14 +7,19 @@
 *.sim
 
 # Block diagram files
-# bd/**/*.bda
-# bd/**/*.bxml
-# bd/**/*.veo
-# bd/**/*.vho
-# bd/**/*.xdc 
-# bd/**/*.sv
-# bd/**/*.sveo
-bd/*
+bd/**/*.bda
+bd/**/*.bxml
+bd/**/*.veo
+bd/**/*.vho
+bd/**/*.xdc 
+bd/**/*.sv
+bd/**/*.sveo
+bd/**/*.bda
+bd/**/ip
+bd/**/hdl
+bd/**/ipshared
+bd/**/sim
+bd/**/synth
 
 # # Source files
 # !*.vhd

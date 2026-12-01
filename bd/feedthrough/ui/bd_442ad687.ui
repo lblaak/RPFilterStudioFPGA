@@ -1,0 +1,49 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.963035",
+   "Default View_TopLeft":"-239,3",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 3 -x 810 -y 60 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 3 -x 810 -y 80 -defaultsOSRD
+preplace port port-id_adc_cdcs_o -pg 1 -lvl 3 -x 810 -y 210 -defaultsOSRD
+preplace port port-id_dac_clk_o -pg 1 -lvl 3 -x 810 -y 270 -defaultsOSRD
+preplace port port-id_dac_rst_o -pg 1 -lvl 3 -x 810 -y 290 -defaultsOSRD
+preplace port port-id_dac_sel_o -pg 1 -lvl 3 -x 810 -y 310 -defaultsOSRD
+preplace port port-id_dac_wrt_o -pg 1 -lvl 3 -x 810 -y 330 -defaultsOSRD
+preplace port port-id_adc_clk_n_i -pg 1 -lvl 0 -x 0 -y 280 -defaultsOSRD
+preplace port port-id_adc_clk_p_i -pg 1 -lvl 0 -x 0 -y 260 -defaultsOSRD
+preplace portBus adc_dat_a_i -pg 1 -lvl 0 -x 0 -y 300 -defaultsOSRD
+preplace portBus adc_dat_b_i -pg 1 -lvl 0 -x 0 -y 320 -defaultsOSRD
+preplace portBus dac_dat_o -pg 1 -lvl 3 -x 810 -y 350 -defaultsOSRD
+preplace inst axis_red_pitaya_adc_0 -pg 1 -lvl 1 -x 160 -y 290 -defaultsOSRD
+preplace inst axis_red_pitaya_dac_0 -pg 1 -lvl 2 -x 560 -y 310 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 160 -y 450 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 2 -x 560 -y 100 -defaultsOSRD
+preplace netloc adc_dat_a_i_1 1 0 1 NJ 300
+preplace netloc adc_dat_b_i_1 1 0 1 NJ 320
+preplace netloc axis_red_pitaya_adc_0_adc_csn 1 1 2 310J 210 NJ
+preplace netloc axis_red_pitaya_dac_0_dac_clk 1 2 1 NJ 270
+preplace netloc axis_red_pitaya_dac_0_dac_rst 1 2 1 NJ 290
+preplace netloc axis_red_pitaya_dac_0_dac_sel 1 2 1 NJ 310
+preplace netloc axis_red_pitaya_dac_0_dac_wrt 1 2 1 NJ 330
+preplace netloc axis_red_pitaya_dac_0_dac_dat 1 2 1 NJ 350
+preplace netloc clk_wiz_0_clk_out1 1 1 1 320 310n
+preplace netloc clk_wiz_0_locked 1 1 1 330 350n
+preplace netloc util_ds_buf_0_IBUF_OUT 1 0 2 20 380 300
+preplace netloc Net 1 1 2 330 200 790
+preplace netloc adc_clk_n_i_1 1 0 1 NJ 280
+preplace netloc adc_clk_p_i_1 1 0 1 NJ 260
+preplace netloc axis_red_pitaya_adc_0_m_axis 1 1 1 N 270
+preplace netloc processing_system7_0_DDR 1 2 1 NJ 60
+preplace netloc processing_system7_0_FIXED_IO 1 2 1 NJ 80
+levelinfo -pg 1 0 160 560 810
+pagesize -pg 1 -db -bbox -sgen -170 0 970 520
+"
+}
+{
+   "da_board_cnt":"1",
+   "da_clkrst_cnt":"4",
+   "da_ps7_cnt":"1"
+}
