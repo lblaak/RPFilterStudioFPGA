@@ -3,7 +3,8 @@
 module axis_iir_biquad_df1 #(
     parameter gpio_width = 32,
     parameter coeff_width  = 32,     // coefficient bit width
-    parameter inout_width  = 16,     // input and output data wdth
+    parameter data_width  = 14,     // input and output data width
+    parameter AXIS_TDATA_WIDTH = 16,
     parameter scale_factor = 30,     // multiplying coefficients by 2^14
   
     parameter padding = 3
@@ -17,26 +18,26 @@ module axis_iir_biquad_df1 #(
     (* X_INTERFACE_PARAMETER = "FREQ_HZ 125000000" *)
     input  s_axis_tvalid,
     input  m_axis_tready,  // upstream device ready
-    input  signed [inout_width-1:0] s_axis_tdata,
-    output signed [inout_width-1:0] m_axis_tdata,
+    input  signed [AXIS_TDATA_WIDTH-1:0] s_axis_tdata,
+    output signed [AXIS_TDATA_WIDTH-1:0] m_axis_tdata,
     output m_axis_tvalid,
     output s_axis_tready // module ready (signal to downstream slave)
 );
         
     // input register
-    reg signed [inout_width-1:0] r_x = 0;
+    reg signed [data_width-1:0] r_x = 0;
     
     // output registers
     reg r_m_axis_tvalid = 1'b0; 
     reg r_s_axis_tready = 1'b0;
-    reg signed [inout_width-1:0] r_m_axis_tdata = 0;
+    reg signed [data_width-1:0] r_m_axis_tdata = 0;
     
     // delay registers
-    reg signed [inout_width -1:0] r_x_z1 = 0;
-    reg signed [inout_width -1:0] r_x_z2 = 0;
+    reg signed [data_width -1:0] r_x_z1 = 0;
+    reg signed [data_width -1:0] r_x_z2 = 0;
     
-    reg signed [inout_width + coeff_width + padding - 1:0] r_y_z1 = 0;
-    reg signed [inout_width + coeff_width + padding - 1:0] r_y_z2 = 0;
+    reg signed [data_width + coeff_width + padding - 1:0] r_y_z1 = 0;
+    reg signed [data_width + coeff_width + padding - 1:0] r_y_z2 = 0;
     
     reg signed [coeff_width-1:0] r_b0;
     reg signed [coeff_width-1:0] r_b1;
@@ -45,21 +46,21 @@ module axis_iir_biquad_df1 #(
     reg signed [coeff_width-1:0] r_a2;
     
     // multiplication
-    wire signed [inout_width + coeff_width - 1:0]                           w_product_b0;
-    wire signed [inout_width + coeff_width - 1:0]                           w_product_b1;
-    wire signed [inout_width + coeff_width - 1:0]                           w_product_b2;
-    wire signed [inout_width + coeff_width + coeff_width + padding - 1:0]   w_product_a1;
-    wire signed [inout_width + coeff_width + coeff_width + padding - 1:0]   w_product_a2;
+    wire signed [data_width + coeff_width - 1:0]                           w_product_b0;
+    wire signed [data_width + coeff_width - 1:0]                           w_product_b1;
+    wire signed [data_width + coeff_width - 1:0]                           w_product_b2;
+    wire signed [data_width + coeff_width + coeff_width + padding - 1:0]   w_product_a1;
+    wire signed [data_width + coeff_width + coeff_width + padding - 1:0]   w_product_a2;
     
     // pipeline mult registers
-    reg signed [inout_width + coeff_width - 1:0]                           r_product_b0_z1;
-    reg signed [inout_width + coeff_width - 1:0]                           r_product_b1_z1;
-    reg signed [inout_width + coeff_width - 1:0]                           r_product_b2_z1;
-    reg signed [inout_width + coeff_width + coeff_width + padding - 1:0]   r_product_a1_z1;
-    reg signed [inout_width + coeff_width + coeff_width + padding - 1:0]   r_product_a2_z1;
+    reg signed [data_width + coeff_width - 1:0]                           r_product_b0_z1;
+    reg signed [data_width + coeff_width - 1:0]                           r_product_b1_z1;
+    reg signed [data_width + coeff_width - 1:0]                           r_product_b2_z1;
+    reg signed [data_width + coeff_width + coeff_width + padding - 1:0]   r_product_a1_z1;
+    reg signed [data_width + coeff_width + coeff_width + padding - 1:0]   r_product_a2_z1;
     
     // acummulate wire
-    wire signed [inout_width + coeff_width + padding - 1:0] w_sum; 
+    wire signed [data_width + coeff_width + padding - 1:0] w_sum; 
 
     // states
     localparam READY = 1'b0;
@@ -140,7 +141,7 @@ module axis_iir_biquad_df1 #(
             r_y_z2 <= 0;
         end
         else if (r_iir_en) begin
-            r_x    <= s_axis_tdata;
+            r_x    <= s_axis_tdata[data_width - 1:0];
             r_x_z1 <= r_x;
             r_x_z2 <= r_x_z1;
             r_y_z1 <= w_sum;
@@ -168,7 +169,8 @@ module axis_iir_biquad_df1 #(
                     - (w_product_a2 >> scale_factor);
     
     // output assignments
-    assign m_axis_tdata  = r_m_axis_tdata;
+    localparam PADDING = AXIS_TDATA_WIDTH - data_width;
+    assign m_axis_tdata  = {{(PADDING){r_m_axis_tdata[data_width - 1]}}, r_m_axis_tdata[data_width - 2:0]};
     assign m_axis_tvalid = r_m_axis_tvalid;
     assign s_axis_tready = r_s_axis_tready;
     

@@ -1,100 +1,96 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.72965",
-   "Default View_TopLeft":"1797,-103",
+   "Default View_ScaleFactor":"0.992012",
+   "Default View_TopLeft":"1670,76",
    "ExpandedHierarchyInLayout":"",
-   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 threadsafe
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:24.0
 #  -string -flagsOSRD
-preplace port DDR -pg 1 -lvl 14 -x 4270 -y 530 -defaultsOSRD
-preplace port FIXED_IO -pg 1 -lvl 14 -x 4270 -y 670 -defaultsOSRD
-preplace port port-id_adc_cdcs_o -pg 1 -lvl 14 -x 4270 -y 960 -defaultsOSRD
-preplace port port-id_dac_clk_o -pg 1 -lvl 14 -x 4270 -y 750 -defaultsOSRD
-preplace port port-id_dac_rst_o -pg 1 -lvl 14 -x 4270 -y 770 -defaultsOSRD
-preplace port port-id_dac_sel_o -pg 1 -lvl 14 -x 4270 -y 790 -defaultsOSRD
-preplace port port-id_dac_wrt_o -pg 1 -lvl 14 -x 4270 -y 810 -defaultsOSRD
-preplace port port-id_adc_clk_n_i -pg 1 -lvl 0 -x -10 -y 910 -defaultsOSRD
-preplace port port-id_adc_clk_p_i -pg 1 -lvl 0 -x -10 -y 890 -defaultsOSRD
-preplace portBus dac_dat_o -pg 1 -lvl 14 -x 4270 -y 830 -defaultsOSRD
-preplace portBus led_o -pg 1 -lvl 14 -x 4270 -y 80 -defaultsOSRD
-preplace portBus adc_dat_a_i -pg 1 -lvl 0 -x -10 -y 930 -defaultsOSRD
-preplace portBus adc_dat_b_i -pg 1 -lvl 0 -x -10 -y 950 -defaultsOSRD
-preplace inst CoefficientBus_0 -pg 1 -lvl 7 -x 2240 -y 250 -defaultsOSRD
-preplace inst GPIO_interface_0 -pg 1 -lvl 6 -x 1880 -y 420 -defaultsOSRD
-preplace inst ShiftAndRound_0 -pg 1 -lvl 7 -x 2240 -y 560 -defaultsOSRD
-preplace inst ShiftAndRound_1 -pg 1 -lvl 10 -x 3290 -y 600 -defaultsOSRD
-preplace inst axi_gpio_0 -pg 1 -lvl 3 -x 1000 -y 420 -defaultsOSRD
-preplace inst axi_smc -pg 1 -lvl 2 -x 700 -y 540 -defaultsOSRD
-preplace inst axis_red_pitaya_adc_0 -pg 1 -lvl 3 -x 1000 -y 920 -defaultsOSRD
-preplace inst axis_red_pitaya_dac_0 -pg 1 -lvl 13 -x 4120 -y 790 -defaultsOSRD
-preplace inst clk_wiz_0 -pg 1 -lvl 12 -x 3850 -y 890 -defaultsOSRD
-preplace inst processing_system7_0 -pg 1 -lvl 1 -x 280 -y 730 -defaultsOSRD
-preplace inst rst_ps7_0_125M -pg 1 -lvl 1 -x 280 -y 470 -defaultsOSRD
-preplace inst spliceSignal_0 -pg 1 -lvl 4 -x 1270 -y 860 -defaultsOSRD
-preplace inst zipSignal_0 -pg 1 -lvl 12 -x 3850 -y 750 -defaultsOSRD
-preplace inst cic_compiler_2 -pg 1 -lvl 6 -x 1880 -y 760 -defaultsOSRD
-preplace inst cic_compiler_3 -pg 1 -lvl 9 -x 3000 -y 600 -defaultsOSRD
-preplace inst axi_gpio_1 -pg 1 -lvl 3 -x 1000 -y 570 -defaultsOSRD
-preplace inst axis_switch_0 -pg 1 -lvl 5 -x 1560 -y 830 -defaultsOSRD
-preplace inst axis_switch_1 -pg 1 -lvl 11 -x 3580 -y 750 -defaultsOSRD
-preplace inst ilslice_0 -pg 1 -lvl 4 -x 1270 -y 750 -defaultsOSRD
-preplace inst ilslice_1 -pg 1 -lvl 10 -x 3290 -y 730 -defaultsOSRD
-preplace inst axis_iir_biquad_df1_0 -pg 1 -lvl 8 -x 2670 -y 250 -defaultsOSRD
-preplace inst axis_iir_biquad_df1_1 -pg 1 -lvl 8 -x 2670 -y 50 -defaultsOSRD
-preplace inst axis_iir_biquad_df1_2 -pg 1 -lvl 9 -x 3000 -y 230 -defaultsOSRD
-preplace inst axis_iir_biquad_df1_3 -pg 1 -lvl 9 -x 3000 -y 40 -defaultsOSRD
-preplace netloc GPIO_interface_0_m_adress 1 6 1 2070 300n
-preplace netloc GPIO_interface_0_m_data 1 6 1 2060 280n
-preplace netloc GPIO_interface_0_m_s_rel 1 6 1 2040 240n
-preplace netloc GPIO_interface_0_m_write 1 6 1 2030 220n
-preplace netloc GPIO_interface_0_user_rst 1 6 3 NJ 380 2530 380 2840
-preplace netloc adc_clk_n_i_1 1 0 3 NJ 910 NJ 910 N
-preplace netloc adc_clk_p_i_1 1 0 3 10J 900 NJ 900 840
-preplace netloc adc_dat_a_i_1 1 0 3 NJ 930 NJ 930 NJ
-preplace netloc adc_dat_b_i_1 1 0 3 NJ 950 NJ 950 NJ
-preplace netloc axi_gpio_0_gpio2_io_o 1 3 3 NJ 450 NJ 450 1700
-preplace netloc axi_gpio_0_gpio_io_o 1 3 3 NJ 410 NJ 410 N
-preplace netloc axi_gpio_1_gpio_io_o 1 3 7 1150 690 NJ 690 NJ 690 NJ 690 NJ 690 NJ 690 3150J
-preplace netloc axis_red_pitaya_adc_0_adc_clk 1 3 10 1140J 930 1410J 750 1720 320 2050J 360 2490 150 2820 680 3160J 670 NJ 670 3730 820 3970J
-preplace netloc axis_red_pitaya_adc_0_adc_csn 1 3 11 NJ 940 NJ 940 NJ 940 NJ 940 NJ 940 NJ 940 NJ 940 NJ 940 3720J 960 NJ 960 NJ
-preplace netloc axis_red_pitaya_dac_0_dac_clk 1 13 1 NJ 750
-preplace netloc axis_red_pitaya_dac_0_dac_dat 1 13 1 NJ 830
-preplace netloc axis_red_pitaya_dac_0_dac_rst 1 13 1 NJ 770
-preplace netloc axis_red_pitaya_dac_0_dac_sel 1 13 1 NJ 790
-preplace netloc axis_red_pitaya_dac_0_dac_wrt 1 13 1 NJ 810
-preplace netloc clk_wiz_0_clk_out1 1 12 1 3980 790n
-preplace netloc clk_wiz_0_locked 1 12 1 3990 830n
-preplace netloc ilslice_0_Dout 1 4 1 1400J 750n
-preplace netloc ilslice_1_Dout 1 10 1 3410J 730n
-preplace netloc processing_system7_0_FCLK_CLK0 1 0 7 40 890 560 630 850 200 NJ 200 NJ 200 NJ 200 NJ
-preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 9 30 370 520 310 NJ 310 NJ 310 NJ 310 NJ 310 2080 370 2510 370 2810
-preplace netloc rst_ps7_0_125M_peripheral_aresetn 1 1 2 550 620 860
-preplace netloc CoefficientBus_0_f0_coeffs 1 7 1 2500 220n
-preplace netloc CoefficientBus_0_f1_coeffs 1 7 1 2410 30n
-preplace netloc CoefficientBus_0_f2_coeffs 1 7 2 2500 360 2830J
-preplace netloc CoefficientBus_0_f3_coeffs 1 7 2 2400 -50 2800J
-preplace netloc ShiftAndRound_0_axis_m 1 7 1 2520J 210n
-preplace netloc ShiftAndRound_1_axis_m 1 10 1 3420 600n
-preplace netloc axi_smc_M00_AXI 1 2 1 840 400n
-preplace netloc axi_smc_M01_AXI 1 2 1 N 550
-preplace netloc axis_red_pitaya_adc_0_m_axis 1 3 1 1140 860n
-preplace netloc axis_switch_0_m_axis_a 1 5 1 1730 750n
-preplace netloc axis_switch_0_m_axis_b 1 5 6 NJ 840 NJ 840 NJ 840 NJ 840 NJ 840 3420
-preplace netloc axis_switch_1_m_axis_a 1 11 1 N 740
-preplace netloc axis_switch_1_m_axis_b 1 11 1 N 760
-preplace netloc biquads_m_axis 1 8 2 2850 340 3160
-preplace netloc cic_compiler_2_M_AXIS_DATA 1 6 1 2080 560n
-preplace netloc cic_compiler_3_M_AXIS_DATA 1 9 1 NJ 600
-preplace netloc processing_system7_0_DDR 1 1 13 NJ 650 NJ 650 NJ 650 NJ 650 NJ 650 2030J 500 2400J 530 NJ 530 NJ 530 NJ 530 NJ 530 NJ 530 NJ
-preplace netloc processing_system7_0_FIXED_IO 1 1 13 NJ 670 NJ 670 NJ 670 NJ 670 NJ 670 NJ 670 NJ 670 NJ 670 3150J 660 NJ 660 NJ 660 NJ 660 4250J
-preplace netloc processing_system7_0_M_AXI_GP0 1 1 1 530 520n
-preplace netloc spliceSignal_0_m_axis_a 1 4 1 1390 810n
-preplace netloc spliceSignal_0_m_axis_b 1 4 1 1420 830n
-preplace netloc zipSignal_0_m_axis 1 12 1 N 750
-preplace netloc axis_iir_biquad_df1_0_m_axis 1 7 2 2540 350 2800
-preplace netloc axis_iir_biquad_df1_1_m_axis 1 8 1 2800 50n
-preplace netloc axis_iir_biquad_df1_2_m_axis 1 8 2 2850 330 3150
-levelinfo -pg 1 -10 280 700 1000 1270 1560 1880 2240 2670 3000 3290 3580 3850 4120 4270
-pagesize -pg 1 -db -bbox -sgen -190 -60 4430 1010
+preplace port DDR -pg 1 -lvl 16 -x 4670 -y 70 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 16 -x 4670 -y 90 -defaultsOSRD
+preplace port port-id_adc_cdcs_o -pg 1 -lvl 16 -x 4670 -y 690 -defaultsOSRD
+preplace port port-id_dac_clk_o -pg 1 -lvl 16 -x 4670 -y 540 -defaultsOSRD
+preplace port port-id_dac_rst_o -pg 1 -lvl 16 -x 4670 -y 560 -defaultsOSRD
+preplace port port-id_dac_sel_o -pg 1 -lvl 16 -x 4670 -y 580 -defaultsOSRD
+preplace port port-id_dac_wrt_o -pg 1 -lvl 16 -x 4670 -y 600 -defaultsOSRD
+preplace port port-id_adc_clk_n_i -pg 1 -lvl 0 -x 0 -y 580 -defaultsOSRD
+preplace port port-id_adc_clk_p_i -pg 1 -lvl 0 -x 0 -y 560 -defaultsOSRD
+preplace portBus dac_dat_o -pg 1 -lvl 16 -x 4670 -y 620 -defaultsOSRD
+preplace portBus led_o -pg 1 -lvl 16 -x 4670 -y 20 -defaultsOSRD
+preplace portBus adc_dat_a_i -pg 1 -lvl 0 -x 0 -y 600 -defaultsOSRD
+preplace portBus adc_dat_b_i -pg 1 -lvl 0 -x 0 -y 620 -defaultsOSRD
+preplace inst CoefficientBus_0 -pg 1 -lvl 7 -x 2220 -y 230 -defaultsOSRD
+preplace inst GPIO_interface_0 -pg 1 -lvl 6 -x 1860 -y 280 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 3 -x 950 -y 180 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 2 -x 650 -y 170 -defaultsOSRD
+preplace inst axis_red_pitaya_adc_0 -pg 1 -lvl 4 -x 1260 -y 590 -defaultsOSRD
+preplace inst axis_red_pitaya_dac_0 -pg 1 -lvl 15 -x 4510 -y 580 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 14 -x 4210 -y 740 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 260 -y 150 -defaultsOSRD
+preplace inst rst_ps7_0_125M -pg 1 -lvl 1 -x 260 -y 420 -defaultsOSRD
+preplace inst cic_compiler_2 -pg 1 -lvl 6 -x 1860 -y 510 -defaultsOSRD
+preplace inst cic_compiler_3 -pg 1 -lvl 12 -x 3680 -y 520 -defaultsOSRD
+preplace inst axi_gpio_1 -pg 1 -lvl 3 -x 950 -y 350 -defaultsOSRD
+preplace inst axis_switch_0 -pg 1 -lvl 5 -x 1570 -y 580 -defaultsOSRD
+preplace inst axis_switch_1 -pg 1 -lvl 14 -x 4210 -y 540 -defaultsOSRD
+preplace inst ilslice_0 -pg 1 -lvl 4 -x 1260 -y 370 -defaultsOSRD
+preplace inst ilslice_1 -pg 1 -lvl 13 -x 3940 -y 420 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_0 -pg 1 -lvl 8 -x 2540 -y 440 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_1 -pg 1 -lvl 9 -x 2830 -y 430 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_2 -pg 1 -lvl 10 -x 3120 -y 430 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_3 -pg 1 -lvl 11 -x 3400 -y 470 -defaultsOSRD
+preplace inst axis_shift_0 -pg 1 -lvl 7 -x 2220 -y 400 -defaultsOSRD
+preplace inst axis_shift_1 -pg 1 -lvl 13 -x 3940 -y 520 -defaultsOSRD
+preplace netloc CoefficientBus_0_f0_coeffs 1 7 1 2410 200n
+preplace netloc CoefficientBus_0_f1_coeffs 1 7 2 NJ 220 2680
+preplace netloc CoefficientBus_0_f2_coeffs 1 7 3 NJ 240 NJ 240 2970
+preplace netloc CoefficientBus_0_f3_coeffs 1 7 4 NJ 260 NJ 260 NJ 260 3250
+preplace netloc GPIO_interface_0_m_adress 1 6 1 2040 280n
+preplace netloc GPIO_interface_0_m_data 1 6 1 2030 260n
+preplace netloc GPIO_interface_0_m_s_rel 1 6 1 2010 220n
+preplace netloc GPIO_interface_0_m_write 1 6 1 2000 200n
+preplace netloc GPIO_interface_0_user_rst 1 6 5 2020J 340 2390 560 2700 550 2990 550 3270J
+preplace netloc adc_clk_n_i_1 1 0 4 NJ 580 NJ 580 NJ 580 NJ
+preplace netloc adc_clk_p_i_1 1 0 4 NJ 560 NJ 560 NJ 560 NJ
+preplace netloc adc_dat_a_i_1 1 0 4 NJ 600 NJ 600 NJ 600 NJ
+preplace netloc adc_dat_b_i_1 1 0 4 NJ 620 NJ 620 NJ 620 NJ
+preplace netloc axi_gpio_0_gpio2_io_o 1 3 3 1090 290 NJ 290 NJ
+preplace netloc axi_gpio_0_gpio_io_o 1 3 3 1110 270 NJ 270 NJ
+preplace netloc axi_gpio_1_gpio_io_o 1 3 10 1110 440 NJ 440 NJ 440 2000J 470 2380J 570 NJ 570 NJ 570 NJ 570 3530J 420 NJ
+preplace netloc axis_red_pitaya_adc_0_adc_clk 1 4 11 1420J 660 1720 580 NJ 580 2400 540 2680 530 2970 530 3260 580 3540 680 NJ 680 4070 620 4350J
+preplace netloc axis_red_pitaya_adc_0_adc_csn 1 4 12 1410J 670 NJ 670 NJ 670 NJ 670 NJ 670 NJ 670 NJ 670 NJ 670 NJ 670 NJ 670 4350J 690 NJ
+preplace netloc axis_red_pitaya_dac_0_dac_clk 1 15 1 NJ 540
+preplace netloc axis_red_pitaya_dac_0_dac_dat 1 15 1 NJ 620
+preplace netloc axis_red_pitaya_dac_0_dac_rst 1 15 1 NJ 560
+preplace netloc axis_red_pitaya_dac_0_dac_sel 1 15 1 NJ 580
+preplace netloc axis_red_pitaya_dac_0_dac_wrt 1 15 1 NJ 600
+preplace netloc clk_wiz_0_clk_out1 1 14 1 4360 590n
+preplace netloc clk_wiz_0_locked 1 14 1 4370 630n
+preplace netloc ilslice_0_Dout 1 4 1 1430 370n
+preplace netloc ilslice_1_Dout 1 13 1 4070J 420n
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 7 20 310 500 250 800 270 1100J 180 NJ 180 NJ 180 NJ
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 11 30 320 490 430 NJ 430 NJ 430 NJ 430 NJ 430 2050 460 2410 550 2690 540 2980 540 3250J
+preplace netloc rst_ps7_0_125M_peripheral_aresetn 1 1 2 510 260 810
+preplace netloc axi_smc_M00_AXI 1 2 1 N 160
+preplace netloc axi_smc_M01_AXI 1 2 1 790 180n
+preplace netloc axis_iir_biquad_df1_0_m_axis 1 8 1 2670 390n
+preplace netloc axis_iir_biquad_df1_1_m_axis 1 9 1 2960 390n
+preplace netloc axis_iir_biquad_df1_2_m_axis 1 10 1 N 430
+preplace netloc axis_switch_0_m_axis_a 1 5 1 1710 500n
+preplace netloc axis_switch_0_m_axis_b 1 5 9 NJ 590 NJ 590 NJ 590 NJ 590 NJ 590 NJ 590 NJ 590 NJ 590 4060
+preplace netloc biquads_m_axis 1 11 1 3540 470n
+preplace netloc processing_system7_0_DDR 1 1 15 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ 70 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 1 15 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ 90 NJ
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 1 N 150
+preplace netloc axis_switch_1_m_axis_a 1 14 1 N 530
+preplace netloc axis_switch_1_m_axis_b 1 14 1 N 550
+preplace netloc axis_red_pitaya_adc_0_m_axis_ch1 1 4 1 N 560
+preplace netloc axis_red_pitaya_adc_0_m_axis_ch2 1 4 1 N 580
+preplace netloc cic_compiler_2_M_AXIS_DATA 1 6 1 2060 400n
+preplace netloc axis_shift_0_axis_m 1 7 1 NJ 400
+preplace netloc cic_compiler_3_M_AXIS_DATA 1 12 1 NJ 520
+preplace netloc axis_shift_1_axis_m 1 13 1 N 520
+levelinfo -pg 1 0 260 650 950 1260 1570 1860 2220 2540 2830 3120 3400 3680 3940 4210 4510 4670
+pagesize -pg 1 -db -bbox -sgen -170 0 4830 800
 "
 }
 0

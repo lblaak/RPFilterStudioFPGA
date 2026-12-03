@@ -20,26 +20,30 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module axis_switch(
+module axis_switch #
+(
+  parameter integer AXIS_TDATA_WIDTH = 16
+)
+(
     (* X_INTERFACE_PARAMETER = "FREQ_HZ 125000000" *)
-    input wire [14-1:0]     s_axis_a_tdata,
-    input wire              s_axis_a_tvalid,
-    output wire             s_axis_a_tready,
+    input   wire [AXIS_TDATA_WIDTH-1:0]   s_axis_a_tdata,
+    input   wire                          s_axis_a_tvalid,
+    output  wire                         s_axis_a_tready,
     
     (* X_INTERFACE_PARAMETER = "FREQ_HZ 125000000" *)
-    input wire [14-1:0]     s_axis_b_tdata,
-    input wire              s_axis_b_tvalid,
-    output wire             s_axis_b_tready,
+    input   wire [AXIS_TDATA_WIDTH-1:0]   s_axis_b_tdata,
+    input   wire                          s_axis_b_tvalid,
+    output  wire                         s_axis_b_tready,
 
     (* X_INTERFACE_PARAMETER = "FREQ_HZ 125000000" *)
-    output wire[14-1:0]     m_axis_a_tdata,
-    output wire             m_axis_a_tvalid,
-    input wire              m_axis_a_tready,
+    output  wire[AXIS_TDATA_WIDTH-1:0]   m_axis_a_tdata,
+    output  wire                         m_axis_a_tvalid,
+    input   wire                          m_axis_a_tready,
 
     (* X_INTERFACE_PARAMETER = "FREQ_HZ 125000000" *)
-    output wire [14-1:0]    m_axis_b_tdata,
-    output wire             m_axis_b_tvalid,
-    input wire              m_axis_b_tready,
+    output  wire [AXIS_TDATA_WIDTH-1:0]  m_axis_b_tdata,
+    output  wire                         m_axis_b_tvalid,
+    input   wire                          m_axis_b_tready,
     
     input switch_enable
     );
