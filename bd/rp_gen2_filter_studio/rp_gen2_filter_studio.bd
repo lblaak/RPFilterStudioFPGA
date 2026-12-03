@@ -872,7 +872,7 @@
                 "value_src": "ip_prop"
               },
               "CLK_DOMAIN": {
-                "value": "rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_adc_clk",
+                "value": "/clk_wiz_0_clk_out1",
                 "value_src": "ip_prop"
               }
             }
@@ -890,7 +890,7 @@
                 "value_src": "ip_prop"
               },
               "CLK_DOMAIN": {
-                "value": "rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_adc_clk",
+                "value": "/clk_wiz_0_clk_out1",
                 "value_src": "ip_prop"
               }
             }
@@ -965,7 +965,7 @@
             "value": "125.000"
           },
           "PRIM_SOURCE": {
-            "value": "No_buffer"
+            "value": "Single_ended_clock_capable_pin"
           },
           "USE_RESET": {
             "value": "false"
