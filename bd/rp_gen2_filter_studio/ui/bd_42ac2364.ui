@@ -1,69 +1,69 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.683702",
-   "Default View_TopLeft":"-282,-6",
+   "Default View_ScaleFactor":"0.692737",
+   "Default View_TopLeft":"-349,3",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
 #  -string -flagsOSRD
-preplace port m_axis -pg 1 -lvl 5 -x 1280 -y 400 -defaultsOSRD
-preplace port s_axis -pg 1 -lvl 0 -x -20 -y 500 -defaultsOSRD
-preplace port port-id_clk -pg 1 -lvl 0 -x -20 -y 620 -defaultsOSRD
-preplace port port-id_rst_n -pg 1 -lvl 0 -x -20 -y 640 -defaultsOSRD
-preplace port port-id_user_rst_p -pg 1 -lvl 0 -x -20 -y 660 -defaultsOSRD
-preplace portBus b0_fixed -pg 1 -lvl 0 -x -20 -y 70 -defaultsOSRD
-preplace portBus b1_fixed -pg 1 -lvl 0 -x -20 -y 90 -defaultsOSRD
-preplace portBus b2_fixed -pg 1 -lvl 0 -x -20 -y 110 -defaultsOSRD
-preplace portBus a1_fixed -pg 1 -lvl 0 -x -20 -y 130 -defaultsOSRD
-preplace portBus a2_fixed -pg 1 -lvl 0 -x -20 -y 150 -defaultsOSRD
-preplace portBus b0_fixed1 -pg 1 -lvl 0 -x -20 -y 240 -defaultsOSRD
-preplace portBus b1_fixed1 -pg 1 -lvl 0 -x -20 -y 260 -defaultsOSRD
-preplace portBus b2_fixed1 -pg 1 -lvl 0 -x -20 -y 280 -defaultsOSRD
-preplace portBus a1_fixed1 -pg 1 -lvl 0 -x -20 -y 300 -defaultsOSRD
-preplace portBus a2_fixed1 -pg 1 -lvl 0 -x -20 -y 320 -defaultsOSRD
-preplace portBus b0_fixed2 -pg 1 -lvl 0 -x -20 -y 340 -defaultsOSRD
-preplace portBus b1_fixed2 -pg 1 -lvl 0 -x -20 -y 360 -defaultsOSRD
-preplace portBus b2_fixed2 -pg 1 -lvl 0 -x -20 -y 380 -defaultsOSRD
-preplace portBus a1_fixed2 -pg 1 -lvl 0 -x -20 -y 400 -defaultsOSRD
-preplace portBus a2_fixed2 -pg 1 -lvl 0 -x -20 -y 420 -defaultsOSRD
-preplace portBus b0_fixed3 -pg 1 -lvl 0 -x -20 -y 520 -defaultsOSRD
-preplace portBus b1_fixed3 -pg 1 -lvl 0 -x -20 -y 540 -defaultsOSRD
-preplace portBus b2_fixed3 -pg 1 -lvl 0 -x -20 -y 560 -defaultsOSRD
-preplace portBus a1_fixed3 -pg 1 -lvl 0 -x -20 -y 580 -defaultsOSRD
-preplace portBus a2_fixed3 -pg 1 -lvl 0 -x -20 -y 600 -defaultsOSRD
-preplace inst iir_DF1_Biquad_AXIS_1 -pg 1 -lvl 2 -x 490 -y 130 -defaultsOSRD
-preplace inst iir_DF1_Biquad_AXIS_2 -pg 1 -lvl 3 -x 830 -y 210 -defaultsOSRD
-preplace inst iir_DF1_Biquad_AXIS_3 -pg 1 -lvl 4 -x 1130 -y 400 -defaultsOSRD
-preplace inst iir_DF1_Biquad_AXIS_0 -pg 1 -lvl 1 -x 160 -y 580 -defaultsOSRD
-preplace netloc CoefficientBus_0_f0_a1 1 0 1 NJ 580
-preplace netloc CoefficientBus_0_f0_a2 1 0 1 NJ 600
-preplace netloc CoefficientBus_0_f0_b0 1 0 1 NJ 520
-preplace netloc CoefficientBus_0_f0_b1 1 0 1 NJ 540
-preplace netloc CoefficientBus_0_f0_b2 1 0 1 NJ 560
-preplace netloc CoefficientBus_0_f1_a1 1 0 2 NJ 130 NJ
-preplace netloc CoefficientBus_0_f1_a2 1 0 2 NJ 150 NJ
-preplace netloc CoefficientBus_0_f1_b0 1 0 2 NJ 70 NJ
-preplace netloc CoefficientBus_0_f1_b1 1 0 2 NJ 90 NJ
-preplace netloc CoefficientBus_0_f1_b2 1 0 2 NJ 110 NJ
-preplace netloc CoefficientBus_0_f2_a1 1 0 3 NJ 300 350J 290 670J
-preplace netloc CoefficientBus_0_f2_a2 1 0 3 NJ 320 NJ 320 690J
-preplace netloc CoefficientBus_0_f2_b0 1 0 3 20J 270 NJ 270 620J
-preplace netloc CoefficientBus_0_f2_b1 1 0 3 10J 280 300J 300 660J
-preplace netloc CoefficientBus_0_f2_b2 1 0 3 0J 310 NJ 310 680J
-preplace netloc CoefficientBus_0_f3_a1 1 0 4 NJ 400 NJ 400 NJ 400 NJ
-preplace netloc CoefficientBus_0_f3_a2 1 0 4 NJ 420 NJ 420 NJ 420 NJ
-preplace netloc CoefficientBus_0_f3_b0 1 0 4 0J 330 NJ 330 650J 60 990J
-preplace netloc CoefficientBus_0_f3_b1 1 0 4 NJ 360 NJ 360 NJ 360 NJ
-preplace netloc CoefficientBus_0_f3_b2 1 0 4 NJ 380 NJ 380 NJ 380 NJ
-preplace netloc GPIO_interface_0_user_rst 1 0 4 30 350 360 350 700 350 960J
-preplace netloc axis_red_pitaya_adc_0_adc_clk 1 0 4 20 340 340 340 640 50 1000J
-preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 4 10 290 330 280 630 70 970J
-preplace netloc ShiftAndRound_0_axis_m 1 0 1 NJ 500
-preplace netloc iir_DF1_Biquad_AXIS_0_m_axis 1 1 1 290 50n
-preplace netloc iir_DF1_Biquad_AXIS_1_m_axis 1 2 1 N 130
-preplace netloc iir_DF1_Biquad_AXIS_2_m_axis 1 3 1 980 210n
-preplace netloc iir_DF1_Biquad_AXIS_3_m_axis 1 4 1 N 400
-levelinfo -pg 1 -20 160 490 830 1130 1280
-pagesize -pg 1 -db -bbox -sgen -170 -10 1380 730
+preplace port m_axis -pg 1 -lvl 5 -x 1140 -y 330 -defaultsOSRD
+preplace port s_axis -pg 1 -lvl 0 -x 0 -y 410 -defaultsOSRD
+preplace port port-id_clk -pg 1 -lvl 0 -x 0 -y 530 -defaultsOSRD
+preplace port port-id_rst_n -pg 1 -lvl 0 -x 0 -y 550 -defaultsOSRD
+preplace port port-id_user_rst_p -pg 1 -lvl 0 -x 0 -y 570 -defaultsOSRD
+preplace portBus b0_fixed -pg 1 -lvl 0 -x 0 -y 430 -defaultsOSRD
+preplace portBus b1_fixed -pg 1 -lvl 0 -x 0 -y 450 -defaultsOSRD
+preplace portBus b2_fixed -pg 1 -lvl 0 -x 0 -y 470 -defaultsOSRD
+preplace portBus a1_fixed -pg 1 -lvl 0 -x 0 -y 490 -defaultsOSRD
+preplace portBus a2_fixed -pg 1 -lvl 0 -x 0 -y 510 -defaultsOSRD
+preplace portBus b0_fixed1 -pg 1 -lvl 0 -x 0 -y 620 -defaultsOSRD
+preplace portBus b1_fixed1 -pg 1 -lvl 0 -x 0 -y 640 -defaultsOSRD
+preplace portBus b2_fixed1 -pg 1 -lvl 0 -x 0 -y 660 -defaultsOSRD
+preplace portBus a1_fixed1 -pg 1 -lvl 0 -x 0 -y 680 -defaultsOSRD
+preplace portBus a2_fixed1 -pg 1 -lvl 0 -x 0 -y 700 -defaultsOSRD
+preplace portBus b0_fixed2 -pg 1 -lvl 0 -x 0 -y 80 -defaultsOSRD
+preplace portBus b1_fixed2 -pg 1 -lvl 0 -x 0 -y 100 -defaultsOSRD
+preplace portBus b2_fixed2 -pg 1 -lvl 0 -x 0 -y 120 -defaultsOSRD
+preplace portBus a1_fixed2 -pg 1 -lvl 0 -x 0 -y 140 -defaultsOSRD
+preplace portBus a2_fixed2 -pg 1 -lvl 0 -x 0 -y 160 -defaultsOSRD
+preplace portBus b0_fixed3 -pg 1 -lvl 0 -x 0 -y 270 -defaultsOSRD
+preplace portBus b1_fixed3 -pg 1 -lvl 0 -x 0 -y 290 -defaultsOSRD
+preplace portBus b2_fixed3 -pg 1 -lvl 0 -x 0 -y 310 -defaultsOSRD
+preplace portBus a1_fixed3 -pg 1 -lvl 0 -x 0 -y 330 -defaultsOSRD
+preplace portBus a2_fixed3 -pg 1 -lvl 0 -x 0 -y 350 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_0 -pg 1 -lvl 1 -x 170 -y 490 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_1 -pg 1 -lvl 2 -x 480 -y 570 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_2 -pg 1 -lvl 3 -x 760 -y 140 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_3 -pg 1 -lvl 4 -x 1000 -y 330 -defaultsOSRD
+preplace netloc GPIO_interface_0_user_rst 1 0 4 20 730 320 410 640 410 NJ
+preplace netloc a1_fixed1_1 1 0 2 NJ 680 350J
+preplace netloc a1_fixed2_1 1 0 3 NJ 140 NJ 140 NJ
+preplace netloc a1_fixed3_1 1 0 4 NJ 330 NJ 330 NJ 330 NJ
+preplace netloc a1_fixed_1 1 0 1 NJ 490
+preplace netloc a2_fixed1_1 1 0 2 NJ 700 360J
+preplace netloc a2_fixed2_1 1 0 3 NJ 160 NJ 160 NJ
+preplace netloc a2_fixed3_1 1 0 4 NJ 350 NJ 350 NJ 350 NJ
+preplace netloc a2_fixed_1 1 0 1 NJ 510
+preplace netloc axis_red_pitaya_adc_0_adc_clk 1 0 4 50 710 310 420 600 370 NJ
+preplace netloc b0_fixed1_1 1 0 2 30J 630 290J
+preplace netloc b0_fixed2_1 1 0 3 NJ 80 NJ 80 NJ
+preplace netloc b0_fixed3_1 1 0 4 NJ 270 NJ 270 620J 280 880J
+preplace netloc b0_fixed_1 1 0 1 NJ 430
+preplace netloc b1_fixed1_1 1 0 2 NJ 640 300J
+preplace netloc b1_fixed2_1 1 0 3 NJ 100 NJ 100 NJ
+preplace netloc b1_fixed3_1 1 0 4 NJ 290 NJ 290 NJ 290 NJ
+preplace netloc b1_fixed_1 1 0 1 NJ 450
+preplace netloc b2_fixed1_1 1 0 2 NJ 660 330J
+preplace netloc b2_fixed2_1 1 0 3 NJ 120 NJ 120 NJ
+preplace netloc b2_fixed3_1 1 0 4 NJ 310 NJ 310 NJ 310 NJ
+preplace netloc b2_fixed_1 1 0 1 NJ 470
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 4 40 720 340 430 630 390 NJ
+preplace netloc axis_iir_biquad_df1_0_m_axis 1 1 1 N 490
+preplace netloc axis_iir_biquad_df1_1_m_axis 1 2 1 610 60n
+preplace netloc axis_iir_biquad_df1_2_m_axis 1 3 1 880 140n
+preplace netloc axis_iir_biquad_df1_3_m_axis 1 4 1 N 330
+preplace netloc s_axis_1 1 0 1 NJ 410
+levelinfo -pg 1 0 170 480 760 1000 1140
+pagesize -pg 1 -db -bbox -sgen -160 0 1240 740
 "
 }
-
+0

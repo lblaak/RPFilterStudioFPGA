@@ -117,6 +117,14 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PPRDIR/../rtl/iir_DF1_Biquad_AXIS.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PPRDIR/../bd/feedthrough/feedthrough.bd">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
@@ -124,14 +132,41 @@
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_GPIO_interface_0_0\feedthrough_GPIO_interface_0_0.xci">
+          <Proxy FileSetName="feedthrough_GPIO_interface_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_ShiftAndRound_0_0\feedthrough_ShiftAndRound_0_0.xci">
+          <Proxy FileSetName="feedthrough_ShiftAndRound_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_ShiftAndRound_1_0\feedthrough_ShiftAndRound_1_0.xci">
+          <Proxy FileSetName="feedthrough_ShiftAndRound_1_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axi_gpio_1_0\feedthrough_axi_gpio_1_0.xci">
+          <Proxy FileSetName="feedthrough_axi_gpio_1_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_red_pitaya_adc_0_0\feedthrough_axis_red_pitaya_adc_0_0.xci">
+          <Proxy FileSetName="feedthrough_axis_red_pitaya_adc_0_0"/>
+        </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_red_pitaya_dac_0_0\feedthrough_axis_red_pitaya_dac_0_0.xci">
           <Proxy FileSetName="feedthrough_axis_red_pitaya_dac_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_switch_0_0\feedthrough_axis_switch_0_0.xci">
+          <Proxy FileSetName="feedthrough_axis_switch_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_switch_1_0\feedthrough_axis_switch_1_0.xci">
+          <Proxy FileSetName="feedthrough_axis_switch_1_0"/>
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_clk_wiz_0_0\feedthrough_clk_wiz_0_0.xci">
           <Proxy FileSetName="feedthrough_clk_wiz_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_processing_system7_0_0\feedthrough_processing_system7_0_0.xci">
-          <Proxy FileSetName="feedthrough_processing_system7_0_0"/>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_processing_system7_0_1\feedthrough_processing_system7_0_1.xci">
+          <Proxy FileSetName="feedthrough_processing_system7_0_1"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_spliceSignal_0_0\feedthrough_spliceSignal_0_0.xci">
+          <Proxy FileSetName="feedthrough_spliceSignal_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_zipSignal_0_0\feedthrough_zipSignal_0_0.xci">
+          <Proxy FileSetName="feedthrough_zipSignal_0_0"/>
         </CompFileExtendedInfo>
       </File>
       <File Path="$PPRDIR/../bd/feedthrough/hdl/feedthrough_wrapper.v">
@@ -191,7 +226,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/../rtl/iir_DF1_Biquad_AXIS.v">
+      <File Path="$PPRDIR/../rtl/axis_iir_biquad_df1.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
@@ -229,6 +264,21 @@
         <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_axi_gpio_1_0\rp_gen2_filter_studio_axi_gpio_1_0.xci">
           <Proxy FileSetName="rp_gen2_filter_studio_axi_gpio_1_0"/>
         </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_axis_iir_biquad_df1_0_0\rp_gen2_filter_studio_axis_iir_biquad_df1_0_0.xci">
+          <Proxy FileSetName="rp_gen2_filter_studio_axis_iir_biquad_df1_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_axis_iir_biquad_df1_0_1\rp_gen2_filter_studio_axis_iir_biquad_df1_0_1.xci">
+          <Proxy FileSetName="rp_gen2_filter_studio_axis_iir_biquad_df1_0_1"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_axis_iir_biquad_df1_0_2\rp_gen2_filter_studio_axis_iir_biquad_df1_0_2.xci">
+          <Proxy FileSetName="rp_gen2_filter_studio_axis_iir_biquad_df1_0_2"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_axis_iir_biquad_df1_0_3\rp_gen2_filter_studio_axis_iir_biquad_df1_0_3.xci">
+          <Proxy FileSetName="rp_gen2_filter_studio_axis_iir_biquad_df1_0_3"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_axis_red_pitaya_adc_0_0\rp_gen2_filter_studio_axis_red_pitaya_adc_0_0.xci">
+          <Proxy FileSetName="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0"/>
+        </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_axis_red_pitaya_dac_0_0\rp_gen2_filter_studio_axis_red_pitaya_dac_0_0.xci">
           <Proxy FileSetName="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0"/>
         </CompFileExtendedInfo>
@@ -243,21 +293,6 @@
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_cic_compiler_3_0\rp_gen2_filter_studio_cic_compiler_3_0.xci">
           <Proxy FileSetName="rp_gen2_filter_studio_cic_compiler_3_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_clk_wiz_0_0\rp_gen2_filter_studio_clk_wiz_0_0.xci">
-          <Proxy FileSetName="rp_gen2_filter_studio_clk_wiz_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0\rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0.xci">
-          <Proxy FileSetName="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0\rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0.xci">
-          <Proxy FileSetName="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0\rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0.xci">
-          <Proxy FileSetName="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0\rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0.xci">
-          <Proxy FileSetName="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0"/>
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="rp_gen2_filter_studio.bd" FileRelPathName="ip\rp_gen2_filter_studio_processing_system7_0_0\rp_gen2_filter_studio_processing_system7_0_0.xci">
           <Proxy FileSetName="rp_gen2_filter_studio_processing_system7_0_0"/>
@@ -345,27 +380,9 @@
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="rp_gen2_filter_studio_ShiftAndRound_1_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_ShiftAndRound_1_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_ShiftAndRound_1_0">
-      <Config>
-        <Option Name="TopModule" Val="rp_gen2_filter_studio_ShiftAndRound_1_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
     <FileSet Name="rp_gen2_filter_studio_GPIO_interface_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_GPIO_interface_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_GPIO_interface_0_0">
       <Config>
         <Option Name="TopModule" Val="rp_gen2_filter_studio_GPIO_interface_0_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
-    <FileSet Name="rp_gen2_filter_studio_CoefficientBus_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_CoefficientBus_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_CoefficientBus_0_0">
-      <Config>
-        <Option Name="TopModule" Val="rp_gen2_filter_studio_CoefficientBus_0_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
-    <FileSet Name="rp_gen2_filter_studio_ShiftAndRound_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_ShiftAndRound_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_ShiftAndRound_0_0">
-      <Config>
-        <Option Name="TopModule" Val="rp_gen2_filter_studio_ShiftAndRound_0_0"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
@@ -378,12 +395,6 @@
     <FileSet Name="rp_gen2_filter_studio_processing_system7_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_processing_system7_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_processing_system7_0_0">
       <Config>
         <Option Name="TopModule" Val="rp_gen2_filter_studio_processing_system7_0_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
-    <FileSet Name="rp_gen2_filter_studio_clk_wiz_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_clk_wiz_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_clk_wiz_0_0">
-      <Config>
-        <Option Name="TopModule" Val="rp_gen2_filter_studio_clk_wiz_0_0"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
@@ -405,24 +416,6 @@
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0">
-      <Config>
-        <Option Name="TopModule" Val="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
-    <FileSet Name="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0">
-      <Config>
-        <Option Name="TopModule" Val="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
-    <FileSet Name="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0">
-      <Config>
-        <Option Name="TopModule" Val="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
     <FileSet Name="rp_gen2_filter_studio_axis_switch_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_axis_switch_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_axis_switch_0_0">
       <Config>
         <Option Name="TopModule" Val="rp_gen2_filter_studio_axis_switch_0_0"/>
@@ -438,12 +431,6 @@
     <FileSet Name="rp_gen2_filter_studio_axi_gpio_1_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_axi_gpio_1_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_axi_gpio_1_0">
       <Config>
         <Option Name="TopModule" Val="rp_gen2_filter_studio_axi_gpio_1_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
-    <FileSet Name="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0">
-      <Config>
-        <Option Name="TopModule" Val="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
@@ -495,9 +482,111 @@
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="feedthrough_processing_system7_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_processing_system7_0_0" RelGenDir="$PGENDIR/feedthrough_processing_system7_0_0">
+    <FileSet Name="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_axis_red_pitaya_adc_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_axis_red_pitaya_adc_0_0">
       <Config>
-        <Option Name="TopModule" Val="feedthrough_processing_system7_0_0"/>
+        <Option Name="TopModule" Val="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="feedthrough_axis_red_pitaya_adc_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_axis_red_pitaya_adc_0_0" RelGenDir="$PGENDIR/feedthrough_axis_red_pitaya_adc_0_0">
+      <Config>
+        <Option Name="TopModule" Val="feedthrough_axis_red_pitaya_adc_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="feedthrough_axis_switch_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_axis_switch_0_0" RelGenDir="$PGENDIR/feedthrough_axis_switch_0_0">
+      <Config>
+        <Option Name="TopModule" Val="feedthrough_axis_switch_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="feedthrough_axis_switch_1_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_axis_switch_1_0" RelGenDir="$PGENDIR/feedthrough_axis_switch_1_0">
+      <Config>
+        <Option Name="TopModule" Val="feedthrough_axis_switch_1_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="feedthrough_spliceSignal_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_spliceSignal_0_0" RelGenDir="$PGENDIR/feedthrough_spliceSignal_0_0">
+      <Config>
+        <Option Name="TopModule" Val="feedthrough_spliceSignal_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="feedthrough_zipSignal_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_zipSignal_0_0" RelGenDir="$PGENDIR/feedthrough_zipSignal_0_0">
+      <Config>
+        <Option Name="TopModule" Val="feedthrough_zipSignal_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="feedthrough_axi_gpio_1_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_axi_gpio_1_0" RelGenDir="$PGENDIR/feedthrough_axi_gpio_1_0">
+      <Config>
+        <Option Name="TopModule" Val="feedthrough_axi_gpio_1_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="feedthrough_ShiftAndRound_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_ShiftAndRound_0_0" RelGenDir="$PGENDIR/feedthrough_ShiftAndRound_0_0">
+      <Config>
+        <Option Name="TopModule" Val="feedthrough_ShiftAndRound_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="feedthrough_ShiftAndRound_1_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_ShiftAndRound_1_0" RelGenDir="$PGENDIR/feedthrough_ShiftAndRound_1_0">
+      <Config>
+        <Option Name="TopModule" Val="feedthrough_ShiftAndRound_1_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="rp_gen2_filter_studio_ShiftAndRound_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_ShiftAndRound_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_ShiftAndRound_0_0">
+      <Config>
+        <Option Name="TopModule" Val="rp_gen2_filter_studio_ShiftAndRound_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="rp_gen2_filter_studio_ShiftAndRound_1_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_ShiftAndRound_1_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_ShiftAndRound_1_0">
+      <Config>
+        <Option Name="TopModule" Val="rp_gen2_filter_studio_ShiftAndRound_1_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="feedthrough_GPIO_interface_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_GPIO_interface_0_0" RelGenDir="$PGENDIR/feedthrough_GPIO_interface_0_0">
+      <Config>
+        <Option Name="TopModule" Val="feedthrough_GPIO_interface_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="feedthrough_processing_system7_0_1" Type="BlockSrcs" RelSrcDir="$PSRCDIR/feedthrough_processing_system7_0_1" RelGenDir="$PGENDIR/feedthrough_processing_system7_0_1">
+      <Config>
+        <Option Name="TopModule" Val="feedthrough_processing_system7_0_1"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="rp_gen2_filter_studio_CoefficientBus_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_CoefficientBus_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_CoefficientBus_0_0">
+      <Config>
+        <Option Name="TopModule" Val="rp_gen2_filter_studio_CoefficientBus_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="rp_gen2_filter_studio_axis_iir_biquad_df1_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_0" RelGenDir="$PGENDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_0">
+      <Config>
+        <Option Name="TopModule" Val="rp_gen2_filter_studio_axis_iir_biquad_df1_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="rp_gen2_filter_studio_axis_iir_biquad_df1_0_2" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_2" RelGenDir="$PGENDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_2">
+      <Config>
+        <Option Name="TopModule" Val="rp_gen2_filter_studio_axis_iir_biquad_df1_0_2"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="rp_gen2_filter_studio_axis_iir_biquad_df1_0_3" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_3" RelGenDir="$PGENDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_3">
+      <Config>
+        <Option Name="TopModule" Val="rp_gen2_filter_studio_axis_iir_biquad_df1_0_3"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="rp_gen2_filter_studio_axis_iir_biquad_df1_0_1" Type="BlockSrcs" RelSrcDir="$PSRCDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_1" RelGenDir="$PGENDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_1">
+      <Config>
+        <Option Name="TopModule" Val="rp_gen2_filter_studio_axis_iir_biquad_df1_0_1"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
@@ -523,9 +612,7 @@
   <Runs Version="1" Minor="22">
     <Run Id="synth_1" Type="Ft3:Synth" SrcSet="sources_1" Part="xc7z020clg400-1" ConstrsSet="constrs_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="true" IncrementalCheckpoint="$PSRCDIR/utils_1/imports/synth_1/rp_gen2_filter_studio_wrapper.dcp" WriteIncrSynthDcp="false" State="current" Dir="$PRUNDIR/synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
         <Step Id="synth_design"/>
       </Strategy>
       <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
@@ -535,9 +622,277 @@
     </Run>
     <Run Id="rp_gen2_filter_studio_axi_gpio_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axi_gpio_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axi_gpio_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axi_gpio_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_0_0_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_GPIO_interface_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_GPIO_interface_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_GPIO_interface_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_GPIO_interface_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_GPIO_interface_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_GPIO_interface_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_processing_system7_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_processing_system7_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_processing_system7_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_processing_system7_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_processing_system7_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_processing_system7_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_spliceSignal_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_spliceSignal_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_spliceSignal_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_spliceSignal_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_spliceSignal_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_spliceSignal_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_zipSignal_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_zipSignal_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_zipSignal_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_zipSignal_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_zipSignal_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_zipSignal_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_rst_ps7_0_125M_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_rst_ps7_0_125M_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_rst_ps7_0_125M_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_rst_ps7_0_125M_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_rst_ps7_0_125M_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_rst_ps7_0_125M_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_axis_switch_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_switch_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_switch_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_switch_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_cic_compiler_2_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_cic_compiler_2_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_cic_compiler_2_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_cic_compiler_2_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_2_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_2_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_axi_gpio_1_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axi_gpio_1_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axi_gpio_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axi_gpio_1_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_1_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_1_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_axis_switch_1_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_switch_1_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_switch_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_switch_1_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_1_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_1_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_cic_compiler_3_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_cic_compiler_3_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_cic_compiler_3_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_cic_compiler_3_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_3_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_3_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_axis_red_pitaya_dac_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_axis_red_pitaya_dac_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axis_red_pitaya_dac_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_axis_red_pitaya_dac_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_dac_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_dac_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_clk_wiz_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_clk_wiz_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_clk_wiz_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_clk_wiz_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_clk_wiz_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_clk_wiz_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="blank_c_counter_binary_0_0_synth_1" Type="Ft3:Synth" SrcSet="blank_c_counter_binary_0_0" Part="xc7z020clg400-1" ConstrsSet="blank_c_counter_binary_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/blank_c_counter_binary_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_c_counter_binary_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_c_counter_binary_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="blank_processing_system7_0_0_synth_1" Type="Ft3:Synth" SrcSet="blank_processing_system7_0_0" Part="xc7z020clg400-1" ConstrsSet="blank_processing_system7_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/blank_processing_system7_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_processing_system7_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_processing_system7_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="blank_proc_sys_reset_0_0_synth_1" Type="Ft3:Synth" SrcSet="blank_proc_sys_reset_0_0" Part="xc7z020clg400-1" ConstrsSet="blank_proc_sys_reset_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/blank_proc_sys_reset_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_proc_sys_reset_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_proc_sys_reset_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="blank_util_ds_buf_0_0_synth_1" Type="Ft3:Synth" SrcSet="blank_util_ds_buf_0_0" Part="xc7z020clg400-1" ConstrsSet="blank_util_ds_buf_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/blank_util_ds_buf_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_util_ds_buf_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_util_ds_buf_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_axis_red_pitaya_adc_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_axis_red_pitaya_adc_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axis_red_pitaya_adc_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_axis_red_pitaya_adc_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_adc_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_adc_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_axis_switch_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_axis_switch_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axis_switch_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_axis_switch_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axis_switch_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axis_switch_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_axis_switch_1_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_axis_switch_1_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axis_switch_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_axis_switch_1_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axis_switch_1_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axis_switch_1_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_spliceSignal_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_spliceSignal_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_spliceSignal_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_spliceSignal_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_spliceSignal_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_spliceSignal_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_zipSignal_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_zipSignal_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_zipSignal_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_zipSignal_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_zipSignal_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_zipSignal_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_axi_gpio_1_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_axi_gpio_1_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axi_gpio_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_axi_gpio_1_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axi_gpio_1_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axi_gpio_1_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_ShiftAndRound_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_ShiftAndRound_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_ShiftAndRound_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_ShiftAndRound_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_ShiftAndRound_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_ShiftAndRound_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_ShiftAndRound_1_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_ShiftAndRound_1_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_ShiftAndRound_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_ShiftAndRound_1_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_ShiftAndRound_1_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_ShiftAndRound_1_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_ShiftAndRound_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_ShiftAndRound_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_ShiftAndRound_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_ShiftAndRound_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
         <Step Id="synth_design"/>
       </Strategy>
       <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
@@ -547,9 +902,7 @@
     </Run>
     <Run Id="rp_gen2_filter_studio_ShiftAndRound_1_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_ShiftAndRound_1_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_ShiftAndRound_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_ShiftAndRound_1_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_1_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_1_0_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
         <Step Id="synth_design"/>
       </Strategy>
       <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
@@ -557,7 +910,17 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="rp_gen2_filter_studio_GPIO_interface_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_GPIO_interface_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_GPIO_interface_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_GPIO_interface_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_GPIO_interface_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_GPIO_interface_0_0_synth_1" ParallelReportGen="true">
+    <Run Id="feedthrough_GPIO_interface_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_GPIO_interface_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_GPIO_interface_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_GPIO_interface_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_GPIO_interface_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_GPIO_interface_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_processing_system7_0_1_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_processing_system7_0_1" Part="xc7z020clg400-1" ConstrsSet="feedthrough_processing_system7_0_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_processing_system7_0_1_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_processing_system7_0_1_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_processing_system7_0_1_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
           <Desc>Vivado Synthesis Defaults</Desc>
@@ -581,7 +944,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="rp_gen2_filter_studio_ShiftAndRound_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_ShiftAndRound_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_ShiftAndRound_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_ShiftAndRound_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_0_0_synth_1" ParallelReportGen="true">
+    <Run Id="rp_gen2_filter_studio_axis_iir_biquad_df1_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_0_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
           <Desc>Vivado Synthesis Defaults</Desc>
@@ -593,7 +956,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_synth_1" ParallelReportGen="true">
+    <Run Id="rp_gen2_filter_studio_axis_iir_biquad_df1_0_2_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_2" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_2" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_2_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_2_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_2_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
           <Desc>Vivado Synthesis Defaults</Desc>
@@ -605,7 +968,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="rp_gen2_filter_studio_processing_system7_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_processing_system7_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_processing_system7_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_processing_system7_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_processing_system7_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_processing_system7_0_0_synth_1" ParallelReportGen="true">
+    <Run Id="rp_gen2_filter_studio_axis_iir_biquad_df1_0_3_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_3" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_3" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_3_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_3_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_3_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
           <Desc>Vivado Synthesis Defaults</Desc>
@@ -617,235 +980,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="rp_gen2_filter_studio_clk_wiz_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_clk_wiz_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_clk_wiz_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_clk_wiz_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_clk_wiz_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_clk_wiz_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_spliceSignal_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_spliceSignal_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_spliceSignal_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_spliceSignal_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_spliceSignal_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_spliceSignal_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_zipSignal_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_zipSignal_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_zipSignal_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_zipSignal_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_zipSignal_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_zipSignal_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_rst_ps7_0_125M_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_rst_ps7_0_125M_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_rst_ps7_0_125M_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_rst_ps7_0_125M_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_rst_ps7_0_125M_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_rst_ps7_0_125M_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_axis_switch_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_switch_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_switch_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_switch_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_cic_compiler_2_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_cic_compiler_2_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_cic_compiler_2_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_cic_compiler_2_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_2_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_2_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_axi_gpio_1_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axi_gpio_1_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axi_gpio_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axi_gpio_1_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_1_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_1_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_axis_switch_1_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_switch_1_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_switch_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_switch_1_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_1_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_1_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_cic_compiler_3_0_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_cic_compiler_3_0" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_cic_compiler_3_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_cic_compiler_3_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_3_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_3_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="feedthrough_axis_red_pitaya_dac_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_axis_red_pitaya_dac_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axis_red_pitaya_dac_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_axis_red_pitaya_dac_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_dac_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_dac_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="feedthrough_clk_wiz_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_clk_wiz_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_clk_wiz_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_clk_wiz_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_clk_wiz_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_clk_wiz_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="blank_c_counter_binary_0_0_synth_1" Type="Ft3:Synth" SrcSet="blank_c_counter_binary_0_0" Part="xc7z020clg400-1" ConstrsSet="blank_c_counter_binary_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/blank_c_counter_binary_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_c_counter_binary_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_c_counter_binary_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="blank_processing_system7_0_0_synth_1" Type="Ft3:Synth" SrcSet="blank_processing_system7_0_0" Part="xc7z020clg400-1" ConstrsSet="blank_processing_system7_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/blank_processing_system7_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_processing_system7_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_processing_system7_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="blank_proc_sys_reset_0_0_synth_1" Type="Ft3:Synth" SrcSet="blank_proc_sys_reset_0_0" Part="xc7z020clg400-1" ConstrsSet="blank_proc_sys_reset_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/blank_proc_sys_reset_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_proc_sys_reset_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_proc_sys_reset_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="blank_util_ds_buf_0_0_synth_1" Type="Ft3:Synth" SrcSet="blank_util_ds_buf_0_0" Part="xc7z020clg400-1" ConstrsSet="blank_util_ds_buf_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/blank_util_ds_buf_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_util_ds_buf_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_util_ds_buf_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="feedthrough_processing_system7_0_0_synth_1" Type="Ft3:Synth" SrcSet="feedthrough_processing_system7_0_0" Part="xc7z020clg400-1" ConstrsSet="feedthrough_processing_system7_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/feedthrough_processing_system7_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_processing_system7_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_processing_system7_0_0_synth_1" ParallelReportGen="true">
+    <Run Id="rp_gen2_filter_studio_axis_iir_biquad_df1_0_1_synth_1" Type="Ft3:Synth" SrcSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_1" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/rp_gen2_filter_studio_axis_iir_biquad_df1_0_1_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_1_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_1_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
           <Desc>Vivado Synthesis Defaults</Desc>
@@ -859,9 +994,7 @@
     </Run>
     <Run Id="impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="constrs_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" State="current" Dir="$PRUNDIR/impl_1" SynthRun="synth_1" IncludeInArchive="true" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/impl_1" LaunchOptions="-jobs 6 " AutoRQSDir="$PSRCDIR/utils_1/imports/impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -879,9 +1012,466 @@
     </Run>
     <Run Id="rp_gen2_filter_studio_axi_gpio_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axi_gpio_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axi_gpio_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_0_0_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_GPIO_interface_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_GPIO_interface_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_GPIO_interface_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_GPIO_interface_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_GPIO_interface_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_processing_system7_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_processing_system7_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_processing_system7_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_processing_system7_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_processing_system7_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_spliceSignal_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_spliceSignal_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_spliceSignal_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_spliceSignal_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_spliceSignal_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_zipSignal_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_zipSignal_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_zipSignal_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_zipSignal_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_zipSignal_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_rst_ps7_0_125M_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_rst_ps7_0_125M_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_rst_ps7_0_125M_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_rst_ps7_0_125M_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_rst_ps7_0_125M_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_axis_switch_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_switch_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_switch_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_cic_compiler_2_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_cic_compiler_2_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_cic_compiler_2_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_2_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_2_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_axi_gpio_1_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axi_gpio_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axi_gpio_1_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_1_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_1_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_axis_switch_1_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_switch_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_switch_1_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_1_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_1_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_cic_compiler_3_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_cic_compiler_3_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_cic_compiler_3_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_3_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_3_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_axis_red_pitaya_dac_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axis_red_pitaya_dac_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_axis_red_pitaya_dac_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_dac_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_dac_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_clk_wiz_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_clk_wiz_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_clk_wiz_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_clk_wiz_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_clk_wiz_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="blank_c_counter_binary_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="blank_c_counter_binary_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="blank_c_counter_binary_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_c_counter_binary_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_c_counter_binary_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="blank_processing_system7_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="blank_processing_system7_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="blank_processing_system7_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_processing_system7_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_processing_system7_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="blank_proc_sys_reset_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="blank_proc_sys_reset_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="blank_proc_sys_reset_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_proc_sys_reset_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_proc_sys_reset_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="blank_util_ds_buf_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="blank_util_ds_buf_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="blank_util_ds_buf_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_util_ds_buf_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_util_ds_buf_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_axis_red_pitaya_adc_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axis_red_pitaya_adc_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_axis_red_pitaya_adc_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_adc_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_adc_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_axis_switch_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axis_switch_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_axis_switch_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axis_switch_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axis_switch_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_axis_switch_1_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axis_switch_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_axis_switch_1_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axis_switch_1_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axis_switch_1_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_spliceSignal_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_spliceSignal_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_spliceSignal_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_spliceSignal_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_spliceSignal_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_zipSignal_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_zipSignal_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_zipSignal_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_zipSignal_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_zipSignal_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_axi_gpio_1_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axi_gpio_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_axi_gpio_1_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axi_gpio_1_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axi_gpio_1_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_ShiftAndRound_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_ShiftAndRound_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_ShiftAndRound_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_ShiftAndRound_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_ShiftAndRound_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_ShiftAndRound_1_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_ShiftAndRound_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_ShiftAndRound_1_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_ShiftAndRound_1_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_ShiftAndRound_1_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="rp_gen2_filter_studio_ShiftAndRound_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_ShiftAndRound_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_ShiftAndRound_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -898,9 +1488,7 @@
     </Run>
     <Run Id="rp_gen2_filter_studio_ShiftAndRound_1_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_ShiftAndRound_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_ShiftAndRound_1_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_1_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_1_0_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -915,7 +1503,24 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="rp_gen2_filter_studio_GPIO_interface_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_GPIO_interface_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_GPIO_interface_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_GPIO_interface_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_GPIO_interface_0_0_impl_1" ParallelReportGen="true">
+    <Run Id="feedthrough_GPIO_interface_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_GPIO_interface_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_GPIO_interface_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_GPIO_interface_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_GPIO_interface_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="feedthrough_processing_system7_0_1_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_processing_system7_0_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_processing_system7_0_1_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_processing_system7_0_1_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_processing_system7_0_1_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
           <Desc>Default settings for Implementation.</Desc>
@@ -953,7 +1558,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="rp_gen2_filter_studio_ShiftAndRound_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_ShiftAndRound_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_ShiftAndRound_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_ShiftAndRound_0_0_impl_1" ParallelReportGen="true">
+    <Run Id="rp_gen2_filter_studio_axis_iir_biquad_df1_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_iir_biquad_df1_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_0_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
           <Desc>Default settings for Implementation.</Desc>
@@ -972,7 +1577,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_red_pitaya_dac_0_0_impl_1" ParallelReportGen="true">
+    <Run Id="rp_gen2_filter_studio_axis_iir_biquad_df1_0_2_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_2" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_iir_biquad_df1_0_2_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_2_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_2_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
           <Desc>Default settings for Implementation.</Desc>
@@ -991,7 +1596,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="rp_gen2_filter_studio_processing_system7_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_processing_system7_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_processing_system7_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_processing_system7_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_processing_system7_0_0_impl_1" ParallelReportGen="true">
+    <Run Id="rp_gen2_filter_studio_axis_iir_biquad_df1_0_3_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_3" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_iir_biquad_df1_0_3_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_3_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_3_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
           <Desc>Default settings for Implementation.</Desc>
@@ -1010,368 +1615,7 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="rp_gen2_filter_studio_clk_wiz_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_clk_wiz_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_clk_wiz_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_clk_wiz_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_clk_wiz_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_spliceSignal_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_spliceSignal_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_spliceSignal_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_spliceSignal_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_spliceSignal_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_zipSignal_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_zipSignal_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_zipSignal_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_zipSignal_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_zipSignal_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_rst_ps7_0_125M_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_rst_ps7_0_125M_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_rst_ps7_0_125M_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_rst_ps7_0_125M_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_rst_ps7_0_125M_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_1_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_2_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_3_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_axis_switch_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_switch_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_switch_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_cic_compiler_2_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_cic_compiler_2_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_cic_compiler_2_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_2_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_2_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_axi_gpio_1_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axi_gpio_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axi_gpio_1_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_1_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axi_gpio_1_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_iir_DF1_Biquad_AXIS_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_axis_switch_1_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_switch_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_switch_1_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_1_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_switch_1_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="rp_gen2_filter_studio_cic_compiler_3_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_cic_compiler_3_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_cic_compiler_3_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_3_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_cic_compiler_3_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="feedthrough_axis_red_pitaya_dac_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_axis_red_pitaya_dac_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_axis_red_pitaya_dac_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_dac_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_axis_red_pitaya_dac_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="feedthrough_clk_wiz_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_clk_wiz_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_clk_wiz_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_clk_wiz_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_clk_wiz_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="blank_c_counter_binary_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="blank_c_counter_binary_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="blank_c_counter_binary_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_c_counter_binary_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_c_counter_binary_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="blank_processing_system7_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="blank_processing_system7_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="blank_processing_system7_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_processing_system7_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_processing_system7_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="blank_proc_sys_reset_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="blank_proc_sys_reset_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="blank_proc_sys_reset_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_proc_sys_reset_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_proc_sys_reset_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="blank_util_ds_buf_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="blank_util_ds_buf_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="blank_util_ds_buf_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/blank_util_ds_buf_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/blank_util_ds_buf_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="feedthrough_processing_system7_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="feedthrough_processing_system7_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="feedthrough_processing_system7_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/feedthrough_processing_system7_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/feedthrough_processing_system7_0_0_impl_1" ParallelReportGen="true">
+    <Run Id="rp_gen2_filter_studio_axis_iir_biquad_df1_0_1_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg400-1" ConstrsSet="rp_gen2_filter_studio_axis_iir_biquad_df1_0_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="rp_gen2_filter_studio_axis_iir_biquad_df1_0_1_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_1_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/rp_gen2_filter_studio_axis_iir_biquad_df1_0_1_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
           <Desc>Default settings for Implementation.</Desc>

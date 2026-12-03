@@ -7,6 +7,7 @@
 *.sim
 
 # Block diagram files
+!bd/**/hdl
 bd/**/*.bda
 bd/**/*.bxml
 bd/**/*.veo
@@ -16,7 +17,6 @@ bd/**/*.sv
 bd/**/*.sveo
 bd/**/*.bda
 bd/**/ip
-bd/**/hdl
 bd/**/ipshared
 bd/**/sim
 bd/**/synth

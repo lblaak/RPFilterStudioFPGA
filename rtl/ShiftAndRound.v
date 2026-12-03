@@ -22,8 +22,8 @@
 
 module ShiftAndRound
 # (
-    parameter outwidth = 14,
-    parameter shift = 24
+    parameter integer outwidth = 14,
+    parameter integer shift = 24
 )
 
 (

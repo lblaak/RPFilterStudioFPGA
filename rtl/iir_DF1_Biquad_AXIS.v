@@ -163,7 +163,7 @@ module iir_DF1_Biquad_AXIS #(
     end 
 
   // state update
-  always @ (posedge clk, negedge rst_n)
+  always @ (posedge clk)
     begin
       if (~rst_n)
         r_current_state <= READY;
