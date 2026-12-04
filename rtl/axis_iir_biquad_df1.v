@@ -51,12 +51,12 @@ module axis_iir_biquad_df1 #(
     wire signed [inout_width + coeff_width + coeff_width + padding - 1:0]   w_product_a1;
     wire signed [inout_width + coeff_width + coeff_width + padding - 1:0]   w_product_a2;
     
-    // pipeline mult registers
-    reg signed [inout_width + coeff_width - 1:0]                           r_product_b0_z1;
-    reg signed [inout_width + coeff_width - 1:0]                           r_product_b1_z1;
-    reg signed [inout_width + coeff_width - 1:0]                           r_product_b2_z1;
-    reg signed [inout_width + coeff_width + coeff_width + padding - 1:0]   r_product_a1_z1;
-    reg signed [inout_width + coeff_width + coeff_width + padding - 1:0]   r_product_a2_z1;
+//    // pipeline mult registers
+//    reg signed [inout_width + coeff_width - 1:0]                           r_product_b0_z1;
+//    reg signed [inout_width + coeff_width - 1:0]                           r_product_b1_z1;
+//    reg signed [inout_width + coeff_width - 1:0]                           r_product_b2_z1;
+//    reg signed [inout_width + coeff_width + coeff_width + padding - 1:0]   r_product_a1_z1;
+//    reg signed [inout_width + coeff_width + coeff_width + padding - 1:0]   r_product_a2_z1;
     
     // acummulate wire
     wire signed [inout_width + coeff_width + padding - 1:0] w_sum; 
@@ -151,6 +151,7 @@ module axis_iir_biquad_df1 #(
             r_b2 <= coeffs[(gpio_width * 2) + coeff_width - 1 : gpio_width * 2];
             r_a1 <= coeffs[(gpio_width * 1) + coeff_width - 1 : gpio_width * 1];
             r_a2 <= coeffs[(gpio_width * 0) + coeff_width - 1 : gpio_width * 0];
+            
         end
     end
     
