@@ -1,5 +1,9 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<<<<<<< HEAD
 <EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Fri Dec  4 11:40:35 2026" VIVADOVERSION="2025.2">
+=======
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Thu Dec  3 22:00:04 2026" VIVADOVERSION="2026.2">
+>>>>>>> 4c74f079a2cae0ddc57f076fced73d2e045f6e3a
 
   <SYSTEMINFO ARCH="zynq" DEVICE="7z020" NAME="rp_gen2_filter_studio" PACKAGE="clg400" SPEEDGRADE="-1"/>
 
@@ -215,7 +219,9 @@
 
   <MODULES>
     <MODULE COREREVISION="1" FULLNAME="/CoefficientBus_0" HWVERSION="1.0" INSTANCE="CoefficientBus_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="CoefficientBus" VLNV="xilinx.com:module_ref:CoefficientBus:1.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/CoefficientBus/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="gpio_width" VALUE="32"/>
         <PARAMETER NAME="number_of_mappings" VALUE="40"/>
@@ -297,7 +303,9 @@
       <BUSINTERFACES/>
     </MODULE>
     <MODULE COREREVISION="1" FULLNAME="/GPIO_interface_0" HWVERSION="1.0" INSTANCE="GPIO_interface_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="GPIO_interface" VLNV="xilinx.com:module_ref:GPIO_interface:1.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/GPIO_interface/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_GPIO_interface_0_0"/>
         <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
@@ -348,163 +356,9 @@
       </PORTS>
       <BUSINTERFACES/>
     </MODULE>
-    <MODULE COREREVISION="1" FULLNAME="/ShiftAndRound_0" HWVERSION="1.0" INSTANCE="ShiftAndRound_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="ShiftAndRound" VLNV="xilinx.com:module_ref:ShiftAndRound:1.0">
-      <DOCUMENTS/>
-      <PARAMETERS>
-        <PARAMETER NAME="outwidth" VALUE="14"/>
-        <PARAMETER NAME="shift" VALUE="6"/>
-        <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_ShiftAndRound_0_0"/>
-        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
-      </PARAMETERS>
-      <PORTS>
-        <PORT DIR="O" LEFT="13" NAME="axis_m_tdata" RIGHT="0" SIGIS="undef" SIGNAME="ShiftAndRound_0_axis_m_tdata">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="axis_iir_biquad_df1_0" PORT="s_axis_tdata"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="axis_m_tready" SIGIS="undef" SIGNAME="ShiftAndRound_0_axis_m_tready">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="axis_iir_biquad_df1_0" PORT="s_axis_tready"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" NAME="axis_m_tvalid" SIGIS="undef" SIGNAME="ShiftAndRound_0_axis_m_tvalid">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="axis_iir_biquad_df1_0" PORT="s_axis_tvalid"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" LEFT="19" NAME="axis_s_tdata" RIGHT="0" SIGIS="undef" SIGNAME="ShiftAndRound_0_axis_s_tdata">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="cic_compiler_2" PORT="m_axis_data_tdata"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="axis_s_tvalid" SIGIS="undef" SIGNAME="ShiftAndRound_0_axis_s_tvalid">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="cic_compiler_2" PORT="m_axis_data_tvalid"/>
-          </CONNECTIONS>
-        </PORT>
-      </PORTS>
-      <BUSINTERFACES>
-        <BUSINTERFACE BUSNAME="ShiftAndRound_0_axis_m" NAME="axis_m" TYPE="INITIATOR" VLNV="xilinx.com:interface:axis:1.0">
-          <PARAMETER NAME="CLK_DOMAIN"/>
-          <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
-          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
-          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
-          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
-          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
-          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
-          <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
-          <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
-          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
-          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
-          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
-          <PORTMAPS>
-            <PORTMAP LOGICAL="TDATA" PHYSICAL="axis_m_tdata"/>
-            <PORTMAP LOGICAL="TREADY" PHYSICAL="axis_m_tready"/>
-            <PORTMAP LOGICAL="TVALID" PHYSICAL="axis_m_tvalid"/>
-          </PORTMAPS>
-        </BUSINTERFACE>
-        <BUSINTERFACE BUSNAME="cic_compiler_2_M_AXIS_DATA" NAME="axis_s" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
-          <PARAMETER NAME="CLK_DOMAIN"/>
-          <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
-          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
-          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
-          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
-          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
-          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
-          <PARAMETER NAME="LAYERED_METADATA" VALUE="xilinx.com:interface:datatypes:1.0 {TDATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 20} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} array_type {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan} size {attribs {resolve_type generated dependency chan_size format long minimum {} maximum {}} value 1} stride {attribs {resolve_type generated dependency chan_stride format long minimum {} maximum {}} value 24} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency data_width format long minimum {} maximum {}} value 20} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} real {fixed {fractwidth {attribs {resolve_type generated dependency data_fractwidth format long minimum {} maximum {}} value 0} signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value true}}}}}}} TDATA_WIDTH 24 TUSER {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} struct {field_chan_out {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan_out} enabled {attribs {resolve_type generated dependency enabled format bool minimum {} maximum {}} value false} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency chan_out_width format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value false}}}} field_chan_sync {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan_sync} enabled {attribs {resolve_type generated dependency enabled format bool minimum {} maximum {}} value false} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency chan_sync_width format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type generated dependency chan_sync_offset format long minimum {} maximum {}} value 0}}}}}} TUSER_WIDTH 0}"/>
-          <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
-          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
-          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
-          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
-          <PORTMAPS>
-            <PORTMAP LOGICAL="TDATA" PHYSICAL="axis_s_tdata"/>
-            <PORTMAP LOGICAL="TVALID" PHYSICAL="axis_s_tvalid"/>
-          </PORTMAPS>
-        </BUSINTERFACE>
-      </BUSINTERFACES>
-    </MODULE>
-    <MODULE COREREVISION="1" FULLNAME="/ShiftAndRound_1" HWVERSION="1.0" INSTANCE="ShiftAndRound_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="ShiftAndRound" VLNV="xilinx.com:module_ref:ShiftAndRound:1.0">
-      <DOCUMENTS/>
-      <PARAMETERS>
-        <PARAMETER NAME="outwidth" VALUE="14"/>
-        <PARAMETER NAME="shift" VALUE="4"/>
-        <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_ShiftAndRound_1_0"/>
-        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
-      </PARAMETERS>
-      <PORTS>
-        <PORT DIR="O" LEFT="13" NAME="axis_m_tdata" RIGHT="0" SIGIS="undef" SIGNAME="ShiftAndRound_1_axis_m_tdata">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="axis_switch_1" PORT="s_axis_a_tdata"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="axis_m_tready" SIGIS="undef" SIGNAME="ShiftAndRound_1_axis_m_tready">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="axis_switch_1" PORT="s_axis_a_tready"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" NAME="axis_m_tvalid" SIGIS="undef" SIGNAME="ShiftAndRound_1_axis_m_tvalid">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="axis_switch_1" PORT="s_axis_a_tvalid"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" LEFT="17" NAME="axis_s_tdata" RIGHT="0" SIGIS="undef" SIGNAME="ShiftAndRound_1_axis_s_tdata">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="cic_compiler_3" PORT="m_axis_data_tdata"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="axis_s_tvalid" SIGIS="undef" SIGNAME="ShiftAndRound_1_axis_s_tvalid">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="cic_compiler_3" PORT="m_axis_data_tvalid"/>
-          </CONNECTIONS>
-        </PORT>
-      </PORTS>
-      <BUSINTERFACES>
-        <BUSINTERFACE BUSNAME="ShiftAndRound_1_axis_m" NAME="axis_m" TYPE="INITIATOR" VLNV="xilinx.com:interface:axis:1.0">
-          <PARAMETER NAME="CLK_DOMAIN"/>
-          <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
-          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
-          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
-          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
-          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
-          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
-          <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
-          <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
-          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
-          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
-          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
-          <PORTMAPS>
-            <PORTMAP LOGICAL="TDATA" PHYSICAL="axis_m_tdata"/>
-            <PORTMAP LOGICAL="TREADY" PHYSICAL="axis_m_tready"/>
-            <PORTMAP LOGICAL="TVALID" PHYSICAL="axis_m_tvalid"/>
-          </PORTMAPS>
-        </BUSINTERFACE>
-        <BUSINTERFACE BUSNAME="cic_compiler_3_M_AXIS_DATA" NAME="axis_s" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
-          <PARAMETER NAME="CLK_DOMAIN"/>
-          <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
-          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
-          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
-          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
-          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
-          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
-          <PARAMETER NAME="LAYERED_METADATA" VALUE="xilinx.com:interface:datatypes:1.0 {TDATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 18} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} array_type {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan} size {attribs {resolve_type generated dependency chan_size format long minimum {} maximum {}} value 1} stride {attribs {resolve_type generated dependency chan_stride format long minimum {} maximum {}} value 24} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency data_width format long minimum {} maximum {}} value 18} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} real {fixed {fractwidth {attribs {resolve_type generated dependency data_fractwidth format long minimum {} maximum {}} value 0} signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value true}}}}}}} TDATA_WIDTH 24 TUSER {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} struct {field_chan_out {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan_out} enabled {attribs {resolve_type generated dependency enabled format bool minimum {} maximum {}} value false} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency chan_out_width format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value false}}}} field_chan_sync {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan_sync} enabled {attribs {resolve_type generated dependency enabled format bool minimum {} maximum {}} value false} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency chan_sync_width format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type generated dependency chan_sync_offset format long minimum {} maximum {}} value 0}}}}}} TUSER_WIDTH 0}"/>
-          <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
-          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
-          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
-          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
-          <PORTMAPS>
-            <PORTMAP LOGICAL="TDATA" PHYSICAL="axis_s_tdata"/>
-            <PORTMAP LOGICAL="TVALID" PHYSICAL="axis_s_tvalid"/>
-          </PORTMAPS>
-        </BUSINTERFACE>
-      </BUSINTERFACES>
-    </MODULE>
-    <MODULE COREREVISION="37" FULLNAME="/axi_gpio_0" HWVERSION="2.0" INSTANCE="axi_gpio_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axi_gpio" VLNV="xilinx.com:ip:axi_gpio:2.0">
+    <MODULE COREREVISION="38" FULLNAME="/axi_gpio_0" HWVERSION="2.0" INSTANCE="axi_gpio_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axi_gpio" VLNV="xilinx.com:ip:axi_gpio:2.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=axi_gpio;v=v2_0;d=pg144-axi-gpio.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axi_gpio/2_0"/>
       </DOCUMENTS>
       <ADDRESSBLOCKS>
         <ADDRESSBLOCK ACCESS="read-write" INTERFACE="S_AXI" NAME="Reg" RANGE="4096" USAGE="register">
@@ -538,7 +392,7 @@
               <PROPERTY NAME="RESET_VALUE" VALUE="0x0"/>
               <FIELDS>
                 <FIELD NAME="CH1_TRI">
-                  <PROPERTY NAME="DESCRIPTION" VALUE="AXI GPIO 3-State Control Register&#xA;Each I/O pin of the AXI GPIO is individually programmable as an input or output   For each of the bits     0 - I/O pin configured as output     1 - I/O pin configured as input&#xA;"/>
+                  <PROPERTY NAME="DESCRIPTION" VALUE="AXI GPIO 3-State Control Register&#xA;Each I/O pin of the AXI GPIO is individually programmable as an input or output&#xA;  For each of the bits&#xA;    0 - I/O pin configured as output&#xA;    1 - I/O pin configured as input&#xA;"/>
                   <PROPERTY NAME="ADDRESS_OFFSET" VALUE="0"/>
                   <PROPERTY NAME="ACCESS" VALUE="read-write"/>
                   <PROPERTY NAME="MODIFIED_READ_VALUES" VALUE=""/>
@@ -578,7 +432,7 @@
               <PROPERTY NAME="RESET_VALUE" VALUE="0x0"/>
               <FIELDS>
                 <FIELD NAME="CH2_TRI">
-                  <PROPERTY NAME="DESCRIPTION" VALUE="AXI GPIO 3-State Control Register&#xA;Each I/O pin of the AXI GPIO is individually programmable as an input or output   For each of the bits     0 - I/O pin configured as output     1 - I/O pin configured as input&#xA;"/>
+                  <PROPERTY NAME="DESCRIPTION" VALUE="AXI GPIO 3-State Control Register&#xA;Each I/O pin of the AXI GPIO is individually programmable as an input or output&#xA;  For each of the bits&#xA;    0 - I/O pin configured as output&#xA;    1 - I/O pin configured as input&#xA;"/>
                   <PROPERTY NAME="ADDRESS_OFFSET" VALUE="0"/>
                   <PROPERTY NAME="ACCESS" VALUE="read-write"/>
                   <PROPERTY NAME="MODIFIED_READ_VALUES" VALUE=""/>
@@ -868,9 +722,9 @@
         </BUSINTERFACE>
       </BUSINTERFACES>
     </MODULE>
-    <MODULE COREREVISION="37" FULLNAME="/axi_gpio_1" HWVERSION="2.0" INSTANCE="axi_gpio_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axi_gpio" VLNV="xilinx.com:ip:axi_gpio:2.0">
+    <MODULE COREREVISION="38" FULLNAME="/axi_gpio_1" HWVERSION="2.0" INSTANCE="axi_gpio_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axi_gpio" VLNV="xilinx.com:ip:axi_gpio:2.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=axi_gpio;v=v2_0;d=pg144-axi-gpio.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axi_gpio/2_0"/>
       </DOCUMENTS>
       <ADDRESSBLOCKS>
         <ADDRESSBLOCK ACCESS="read-write" INTERFACE="S_AXI" NAME="Reg" RANGE="4096" USAGE="register">
@@ -904,7 +758,7 @@
               <PROPERTY NAME="RESET_VALUE" VALUE="0x0"/>
               <FIELDS>
                 <FIELD NAME="CH1_TRI">
-                  <PROPERTY NAME="DESCRIPTION" VALUE="AXI GPIO 3-State Control Register&#xA;Each I/O pin of the AXI GPIO is individually programmable as an input or output   For each of the bits     0 - I/O pin configured as output     1 - I/O pin configured as input&#xA;"/>
+                  <PROPERTY NAME="DESCRIPTION" VALUE="AXI GPIO 3-State Control Register&#xA;Each I/O pin of the AXI GPIO is individually programmable as an input or output&#xA;  For each of the bits&#xA;    0 - I/O pin configured as output&#xA;    1 - I/O pin configured as input&#xA;"/>
                   <PROPERTY NAME="ADDRESS_OFFSET" VALUE="0"/>
                   <PROPERTY NAME="ACCESS" VALUE="read-write"/>
                   <PROPERTY NAME="MODIFIED_READ_VALUES" VALUE=""/>
@@ -944,7 +798,7 @@
               <PROPERTY NAME="RESET_VALUE" VALUE="0x0"/>
               <FIELDS>
                 <FIELD NAME="CH2_TRI">
-                  <PROPERTY NAME="DESCRIPTION" VALUE="AXI GPIO 3-State Control Register&#xA;Each I/O pin of the AXI GPIO is individually programmable as an input or output   For each of the bits     0 - I/O pin configured as output     1 - I/O pin configured as input&#xA;"/>
+                  <PROPERTY NAME="DESCRIPTION" VALUE="AXI GPIO 3-State Control Register&#xA;Each I/O pin of the AXI GPIO is individually programmable as an input or output&#xA;  For each of the bits&#xA;    0 - I/O pin configured as output&#xA;    1 - I/O pin configured as input&#xA;"/>
                   <PROPERTY NAME="ADDRESS_OFFSET" VALUE="0"/>
                   <PROPERTY NAME="ACCESS" VALUE="read-write"/>
                   <PROPERTY NAME="MODIFIED_READ_VALUES" VALUE=""/>
@@ -1225,16 +1079,16 @@
         </BUSINTERFACE>
       </BUSINTERFACES>
     </MODULE>
-    <MODULE BD="rp_gen2_filter_studio_axi_smc_0" BDTYPE="SBD" COREREVISION="28" DRIVERMODE="CORE" FULLNAME="/axi_smc" HWVERSION="1.0" INSTANCE="axi_smc" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="smartconnect" SIM_BD="rp_gen2_filter_studio_axi_smc_0" VLNV="xilinx.com:ip:smartconnect:1.0">
+    <MODULE BD="rp_gen2_filter_studio_axi_smc_0" BDTYPE="SBD" COREREVISION="30" DRIVERMODE="CORE" FULLNAME="/axi_smc" HWVERSION="1.0" INSTANCE="axi_smc" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="smartconnect" SIM_BD="rp_gen2_filter_studio_axi_smc_0" VLNV="xilinx.com:ip:smartconnect:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/smartconnect/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
-        <PARAMETER NAME="HAS_RESET" VALUE="1"/>
-        <PARAMETER NAME="TLM_COMPONENT_NAME" VALUE="rp_gen2_filter_studio_axi_smc_0"/>
-        <PARAMETER NAME="ADVANCED_PROPERTIES" VALUE="0"/>
+        <PARAMETER NAME="ADVANCED_PROPERTIES"/>
         <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axi_smc_0"/>
         <PARAMETER NAME="HAS_ARESETN" VALUE="1"/>
+        <PARAMETER NAME="HID_PARAM_26_1" VALUE="1"/>
+        <PARAMETER NAME="INTERNAL_FEATURE" VALUE="0"/>
         <PARAMETER NAME="NUM_CLKS" VALUE="1"/>
         <PARAMETER NAME="NUM_MI" VALUE="2"/>
         <PARAMETER NAME="NUM_SI" VALUE="1"/>
@@ -1794,11 +1648,14 @@
       </BUSINTERFACES>
     </MODULE>
     <MODULE COREREVISION="1" FULLNAME="/axis_iir_biquad_df1_0" HWVERSION="1.0" INSTANCE="axis_iir_biquad_df1_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axis_iir_biquad_df1" VLNV="xilinx.com:module_ref:axis_iir_biquad_df1:1.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axis_iir_biquad_df1/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
+        <PARAMETER NAME="AXIS_TDATA_WIDTH" VALUE="16"/>
         <PARAMETER NAME="coeff_width" VALUE="24"/>
+        <PARAMETER NAME="data_width" VALUE="14"/>
         <PARAMETER NAME="gpio_width" VALUE="32"/>
-        <PARAMETER NAME="inout_width" VALUE="14"/>
         <PARAMETER NAME="padding" VALUE="0"/>
         <PARAMETER NAME="scale_factor" VALUE="22"/>
         <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_iir_biquad_df1_0_0"/>
@@ -1815,7 +1672,7 @@
             <CONNECTION INSTANCE="CoefficientBus_0" PORT="f0_coeffs"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="13" NAME="m_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_0_m_axis_tdata">
+        <PORT DIR="O" LEFT="15" NAME="m_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_0_m_axis_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_iir_biquad_df1_1" PORT="s_axis_tdata"/>
           </CONNECTIONS>
@@ -1835,19 +1692,19 @@
             <CONNECTION INSTANCE="processing_system7_0" PORT="FCLK_RESET0_N"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="13" NAME="s_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="ShiftAndRound_0_axis_m_tdata">
+        <PORT DIR="I" LEFT="15" NAME="s_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_0_s_axis_tdata">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="ShiftAndRound_0" PORT="axis_m_tdata"/>
+            <CONNECTION INSTANCE="axis_shift_0" PORT="axis_m_tdata"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" NAME="s_axis_tready" SIGIS="undef" SIGNAME="ShiftAndRound_0_axis_m_tready">
+        <PORT DIR="O" NAME="s_axis_tready" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_0_s_axis_tready">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="ShiftAndRound_0" PORT="axis_m_tready"/>
+            <CONNECTION INSTANCE="axis_shift_0" PORT="axis_m_tready"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="s_axis_tvalid" SIGIS="undef" SIGNAME="ShiftAndRound_0_axis_m_tvalid">
+        <PORT DIR="I" NAME="s_axis_tvalid" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_0_s_axis_tvalid">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="ShiftAndRound_0" PORT="axis_m_tvalid"/>
+            <CONNECTION INSTANCE="axis_shift_0" PORT="axis_m_tvalid"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" NAME="user_rst_p" POLARITY="ACTIVE_LOW" SIGIS="undef" SIGNAME="GPIO_interface_0_user_rst">
@@ -1867,7 +1724,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -1877,7 +1734,7 @@
             <PORTMAP LOGICAL="TVALID" PHYSICAL="m_axis_tvalid"/>
           </PORTMAPS>
         </BUSINTERFACE>
-        <BUSINTERFACE BUSNAME="ShiftAndRound_0_axis_m" NAME="s_axis" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
+        <BUSINTERFACE BUSNAME="axis_shift_0_axis_m" NAME="s_axis" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
           <PARAMETER NAME="CLK_DOMAIN" VALUE="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_adc_clk"/>
           <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
           <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
@@ -1887,7 +1744,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -1900,14 +1757,17 @@
       </BUSINTERFACES>
     </MODULE>
     <MODULE COREREVISION="1" FULLNAME="/axis_iir_biquad_df1_1" HWVERSION="1.0" INSTANCE="axis_iir_biquad_df1_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axis_iir_biquad_df1" VLNV="xilinx.com:module_ref:axis_iir_biquad_df1:1.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axis_iir_biquad_df1/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
+        <PARAMETER NAME="AXIS_TDATA_WIDTH" VALUE="16"/>
         <PARAMETER NAME="coeff_width" VALUE="24"/>
+        <PARAMETER NAME="data_width" VALUE="14"/>
         <PARAMETER NAME="gpio_width" VALUE="32"/>
-        <PARAMETER NAME="inout_width" VALUE="14"/>
         <PARAMETER NAME="padding" VALUE="0"/>
         <PARAMETER NAME="scale_factor" VALUE="22"/>
-        <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_iir_biquad_df1_0_1"/>
+        <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_iir_biquad_df1_1_0"/>
         <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
       </PARAMETERS>
       <PORTS>
@@ -1921,7 +1781,7 @@
             <CONNECTION INSTANCE="CoefficientBus_0" PORT="f1_coeffs"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="13" NAME="m_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_1_m_axis_tdata">
+        <PORT DIR="O" LEFT="15" NAME="m_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_1_m_axis_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_iir_biquad_df1_2" PORT="s_axis_tdata"/>
           </CONNECTIONS>
@@ -1941,7 +1801,7 @@
             <CONNECTION INSTANCE="processing_system7_0" PORT="FCLK_RESET0_N"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="13" NAME="s_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_0_m_axis_tdata">
+        <PORT DIR="I" LEFT="15" NAME="s_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_0_m_axis_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_iir_biquad_df1_0" PORT="m_axis_tdata"/>
           </CONNECTIONS>
@@ -1973,7 +1833,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -1993,7 +1853,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -2006,14 +1866,17 @@
       </BUSINTERFACES>
     </MODULE>
     <MODULE COREREVISION="1" FULLNAME="/axis_iir_biquad_df1_2" HWVERSION="1.0" INSTANCE="axis_iir_biquad_df1_2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axis_iir_biquad_df1" VLNV="xilinx.com:module_ref:axis_iir_biquad_df1:1.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axis_iir_biquad_df1/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
+        <PARAMETER NAME="AXIS_TDATA_WIDTH" VALUE="16"/>
         <PARAMETER NAME="coeff_width" VALUE="24"/>
+        <PARAMETER NAME="data_width" VALUE="14"/>
         <PARAMETER NAME="gpio_width" VALUE="32"/>
-        <PARAMETER NAME="inout_width" VALUE="14"/>
         <PARAMETER NAME="padding" VALUE="0"/>
         <PARAMETER NAME="scale_factor" VALUE="22"/>
-        <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_iir_biquad_df1_0_2"/>
+        <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_iir_biquad_df1_2_0"/>
         <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
       </PARAMETERS>
       <PORTS>
@@ -2027,7 +1890,7 @@
             <CONNECTION INSTANCE="CoefficientBus_0" PORT="f2_coeffs"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="13" NAME="m_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_2_m_axis_tdata">
+        <PORT DIR="O" LEFT="15" NAME="m_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_2_m_axis_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_iir_biquad_df1_3" PORT="s_axis_tdata"/>
           </CONNECTIONS>
@@ -2047,7 +1910,7 @@
             <CONNECTION INSTANCE="processing_system7_0" PORT="FCLK_RESET0_N"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="13" NAME="s_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_1_m_axis_tdata">
+        <PORT DIR="I" LEFT="15" NAME="s_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_1_m_axis_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_iir_biquad_df1_1" PORT="m_axis_tdata"/>
           </CONNECTIONS>
@@ -2079,7 +1942,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -2099,7 +1962,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -2112,14 +1975,17 @@
       </BUSINTERFACES>
     </MODULE>
     <MODULE COREREVISION="1" FULLNAME="/axis_iir_biquad_df1_3" HWVERSION="1.0" INSTANCE="axis_iir_biquad_df1_3" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axis_iir_biquad_df1" VLNV="xilinx.com:module_ref:axis_iir_biquad_df1:1.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axis_iir_biquad_df1/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
+        <PARAMETER NAME="AXIS_TDATA_WIDTH" VALUE="16"/>
         <PARAMETER NAME="coeff_width" VALUE="24"/>
+        <PARAMETER NAME="data_width" VALUE="14"/>
         <PARAMETER NAME="gpio_width" VALUE="32"/>
-        <PARAMETER NAME="inout_width" VALUE="14"/>
         <PARAMETER NAME="padding" VALUE="0"/>
         <PARAMETER NAME="scale_factor" VALUE="22"/>
-        <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_iir_biquad_df1_0_3"/>
+        <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_iir_biquad_df1_3_0"/>
         <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
       </PARAMETERS>
       <PORTS>
@@ -2133,7 +1999,7 @@
             <CONNECTION INSTANCE="CoefficientBus_0" PORT="f3_coeffs"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="13" NAME="m_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_3_m_axis_tdata">
+        <PORT DIR="O" LEFT="15" NAME="m_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_3_m_axis_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_iir_biquad_df1_4" PORT="s_axis_tdata"/>
           </CONNECTIONS>
@@ -2153,7 +2019,7 @@
             <CONNECTION INSTANCE="processing_system7_0" PORT="FCLK_RESET0_N"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="13" NAME="s_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_2_m_axis_tdata">
+        <PORT DIR="I" LEFT="15" NAME="s_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_2_m_axis_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_iir_biquad_df1_2" PORT="m_axis_tdata"/>
           </CONNECTIONS>
@@ -2185,7 +2051,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -2205,7 +2071,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -2729,10 +2595,12 @@
       </BUSINTERFACES>
     </MODULE>
     <MODULE COREREVISION="1" FULLNAME="/axis_red_pitaya_adc_0" HWVERSION="1.0" INSTANCE="axis_red_pitaya_adc_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axis_red_pitaya_adc" VLNV="xilinx.com:module_ref:axis_red_pitaya_adc:1.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axis_red_pitaya_adc/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="ADC_DATA_WIDTH" VALUE="14"/>
-        <PARAMETER NAME="AXIS_TDATA_WIDTH" VALUE="32"/>
+        <PARAMETER NAME="AXIS_TDATA_WIDTH" VALUE="16"/>
         <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0"/>
         <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
       </PARAMETERS>
@@ -2744,10 +2612,10 @@
         </PORT>
         <PORT CLKFREQUENCY="125000000" DIR="O" NAME="adc_clk" SIGIS="clk" SIGNAME="axis_red_pitaya_adc_0_adc_clk">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="axis_red_pitaya_dac_0" PORT="aclk"/>
             <CONNECTION INSTANCE="cic_compiler_2" PORT="aclk"/>
             <CONNECTION INSTANCE="cic_compiler_3" PORT="aclk"/>
             <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_in1"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_dac_0" PORT="aclk"/>
             <CONNECTION INSTANCE="axis_iir_biquad_df1_0" PORT="clk"/>
             <CONNECTION INSTANCE="axis_iir_biquad_df1_1" PORT="clk"/>
             <CONNECTION INSTANCE="axis_iir_biquad_df1_2" PORT="clk"/>
@@ -2758,12 +2626,12 @@
             <CONNECTION INSTANCE="axis_iir_biquad_df1_7" PORT="clk"/>
           </CONNECTIONS>
         </PORT>
-        <PORT CLKFREQUENCY="125000000" DIR="I" NAME="adc_clk_n" SIGIS="clk" SIGNAME="External_Ports_adc_clk_n_i">
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="adc_clk_n" SIGIS="clk" SIGNAME="External_Ports_adc_clk_n_i">
           <CONNECTIONS>
             <CONNECTION INSTANCE="External_Ports" PORT="adc_clk_n_i"/>
           </CONNECTIONS>
         </PORT>
-        <PORT CLKFREQUENCY="125000000" DIR="I" NAME="adc_clk_p" SIGIS="clk" SIGNAME="External_Ports_adc_clk_p_i">
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="adc_clk_p" SIGIS="clk" SIGNAME="External_Ports_adc_clk_p_i">
           <CONNECTIONS>
             <CONNECTION INSTANCE="External_Ports" PORT="adc_clk_p_i"/>
           </CONNECTIONS>
@@ -2778,19 +2646,29 @@
             <CONNECTION INSTANCE="External_Ports" PORT="adc_dat_b_i"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="31" NAME="m_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_red_pitaya_adc_0_m_axis_tdata">
+        <PORT DIR="O" LEFT="15" NAME="m_axis_ch1_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_red_pitaya_adc_0_m_axis_ch1_tdata">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="spliceSignal_0" PORT="s_axis_tdata"/>
+            <CONNECTION INSTANCE="axis_switch_0" PORT="s_axis_a_tdata"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" NAME="m_axis_tvalid" SIGIS="undef" SIGNAME="axis_red_pitaya_adc_0_m_axis_tvalid">
+        <PORT DIR="O" NAME="m_axis_ch1_tvalid" SIGIS="undef" SIGNAME="axis_red_pitaya_adc_0_m_axis_ch1_tvalid">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="spliceSignal_0" PORT="s_axis_tvalid"/>
+            <CONNECTION INSTANCE="axis_switch_0" PORT="s_axis_a_tvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="15" NAME="m_axis_ch2_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_red_pitaya_adc_0_m_axis_ch2_tdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_switch_0" PORT="s_axis_b_tdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="m_axis_ch2_tvalid" SIGIS="undef" SIGNAME="axis_red_pitaya_adc_0_m_axis_ch2_tvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_switch_0" PORT="s_axis_b_tvalid"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>
       <BUSINTERFACES>
-        <BUSINTERFACE BUSNAME="axis_red_pitaya_adc_0_m_axis" NAME="m_axis" TYPE="INITIATOR" VLNV="xilinx.com:interface:axis:1.0">
+        <BUSINTERFACE BUSNAME="axis_red_pitaya_adc_0_m_axis_ch1" NAME="m_axis_ch1" TYPE="INITIATOR" VLNV="xilinx.com:interface:axis:1.0">
           <PARAMETER NAME="CLK_DOMAIN"/>
           <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
           <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
@@ -2800,21 +2678,42 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="4"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
           <PORTMAPS>
-            <PORTMAP LOGICAL="TDATA" PHYSICAL="m_axis_tdata"/>
-            <PORTMAP LOGICAL="TVALID" PHYSICAL="m_axis_tvalid"/>
+            <PORTMAP LOGICAL="TDATA" PHYSICAL="m_axis_ch1_tdata"/>
+            <PORTMAP LOGICAL="TVALID" PHYSICAL="m_axis_ch1_tvalid"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+        <BUSINTERFACE BUSNAME="axis_red_pitaya_adc_0_m_axis_ch2" NAME="m_axis_ch2" TYPE="INITIATOR" VLNV="xilinx.com:interface:axis:1.0">
+          <PARAMETER NAME="CLK_DOMAIN"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
+          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
+          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
+          <PARAMETER NAME="HAS_TREADY" VALUE="0"/>
+          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
+          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="TDATA" PHYSICAL="m_axis_ch2_tdata"/>
+            <PORTMAP LOGICAL="TVALID" PHYSICAL="m_axis_ch2_tvalid"/>
           </PORTMAPS>
         </BUSINTERFACE>
       </BUSINTERFACES>
     </MODULE>
     <MODULE COREREVISION="1" FULLNAME="/axis_red_pitaya_dac_0" HWVERSION="1.0" INSTANCE="axis_red_pitaya_dac_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axis_red_pitaya_dac" VLNV="xilinx.com:module_ref:axis_red_pitaya_dac:1.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axis_red_pitaya_dac/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
-        <PARAMETER NAME="AXIS_TDATA_WIDTH" VALUE="32"/>
+        <PARAMETER NAME="AXIS_TDATA_WIDTH" VALUE="16"/>
         <PARAMETER NAME="DAC_DATA_WIDTH" VALUE="14"/>
         <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_red_pitaya_dac_0_0"/>
         <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
@@ -2860,19 +2759,34 @@
             <CONNECTION INSTANCE="clk_wiz_0" PORT="locked"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="31" NAME="s_axis_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_tdata">
+        <PORT DIR="I" LEFT="15" NAME="s_axis_ch1_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch1_tdata">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="zipSignal_0" PORT="m_axis_tdata"/>
+            <CONNECTION INSTANCE="axis_switch_1" PORT="m_axis_a_tdata"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" NAME="s_axis_tready" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_tready">
+        <PORT DIR="O" NAME="s_axis_ch1_tready" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch1_tready">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="zipSignal_0" PORT="m_axis_tready"/>
+            <CONNECTION INSTANCE="axis_switch_1" PORT="m_axis_a_tready"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="s_axis_tvalid" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_tvalid">
+        <PORT DIR="I" NAME="s_axis_ch1_tvalid" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch1_tvalid">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="zipSignal_0" PORT="m_axis_tvalid"/>
+            <CONNECTION INSTANCE="axis_switch_1" PORT="m_axis_a_tvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="15" NAME="s_axis_ch2_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch2_tdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_switch_1" PORT="m_axis_b_tdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="s_axis_ch2_tready" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch2_tready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_switch_1" PORT="m_axis_b_tready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="s_axis_ch2_tvalid" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch2_tvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_switch_1" PORT="m_axis_b_tvalid"/>
           </CONNECTIONS>
         </PORT>
         <PORT CLKFREQUENCY="250000000" DIR="I" NAME="wrt_clk" SIGIS="clk" SIGNAME="clk_wiz_0_dac_clk_2x">
@@ -2882,7 +2796,7 @@
         </PORT>
       </PORTS>
       <BUSINTERFACES>
-        <BUSINTERFACE BUSNAME="zipSignal_0_m_axis" NAME="s_axis" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
+        <BUSINTERFACE BUSNAME="axis_switch_1_m_axis_a" NAME="s_axis_ch1" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
           <PARAMETER NAME="CLK_DOMAIN" VALUE="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_adc_clk"/>
           <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
           <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
@@ -2892,26 +2806,209 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="4"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
           <PORTMAPS>
-            <PORTMAP LOGICAL="TDATA" PHYSICAL="s_axis_tdata"/>
-            <PORTMAP LOGICAL="TREADY" PHYSICAL="s_axis_tready"/>
-            <PORTMAP LOGICAL="TVALID" PHYSICAL="s_axis_tvalid"/>
+            <PORTMAP LOGICAL="TDATA" PHYSICAL="s_axis_ch1_tdata"/>
+            <PORTMAP LOGICAL="TREADY" PHYSICAL="s_axis_ch1_tready"/>
+            <PORTMAP LOGICAL="TVALID" PHYSICAL="s_axis_ch1_tvalid"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+        <BUSINTERFACE BUSNAME="axis_switch_1_m_axis_b" NAME="s_axis_ch2" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
+          <PARAMETER NAME="CLK_DOMAIN" VALUE="rp_gen2_filter_studio_axis_red_pitaya_adc_0_0_adc_clk"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
+          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
+          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
+          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
+          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
+          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="TDATA" PHYSICAL="s_axis_ch2_tdata"/>
+            <PORTMAP LOGICAL="TREADY" PHYSICAL="s_axis_ch2_tready"/>
+            <PORTMAP LOGICAL="TVALID" PHYSICAL="s_axis_ch2_tvalid"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+      </BUSINTERFACES>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/axis_shift_0" HWVERSION="1.0" INSTANCE="axis_shift_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axis_shift" VLNV="xilinx.com:module_ref:axis_shift:1.0">
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axis_shift/1_0"/>
+      </DOCUMENTS>
+      <PARAMETERS>
+        <PARAMETER NAME="M_AXIS_TDATA_WIDTH" VALUE="16"/>
+        <PARAMETER NAME="SHIFT" VALUE="6"/>
+        <PARAMETER NAME="S_AXIS_TDATA_WIDTH" VALUE="24"/>
+        <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_shift_0_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="O" LEFT="15" NAME="axis_m_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_0_s_axis_tdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_iir_biquad_df1_0" PORT="s_axis_tdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="axis_m_tready" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_0_s_axis_tready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_iir_biquad_df1_0" PORT="s_axis_tready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="axis_m_tvalid" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_0_s_axis_tvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_iir_biquad_df1_0" PORT="s_axis_tvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="23" NAME="axis_s_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_shift_0_axis_s_tdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="cic_compiler_2" PORT="m_axis_data_tdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="axis_s_tvalid" SIGIS="undef" SIGNAME="axis_shift_0_axis_s_tvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="cic_compiler_2" PORT="m_axis_data_tvalid"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES>
+        <BUSINTERFACE BUSNAME="axis_shift_0_axis_m" NAME="axis_m" TYPE="INITIATOR" VLNV="xilinx.com:interface:axis:1.0">
+          <PARAMETER NAME="CLK_DOMAIN"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
+          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
+          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
+          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
+          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
+          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="TDATA" PHYSICAL="axis_m_tdata"/>
+            <PORTMAP LOGICAL="TREADY" PHYSICAL="axis_m_tready"/>
+            <PORTMAP LOGICAL="TVALID" PHYSICAL="axis_m_tvalid"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+        <BUSINTERFACE BUSNAME="cic_compiler_2_M_AXIS_DATA" NAME="axis_s" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
+          <PARAMETER NAME="CLK_DOMAIN"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
+          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
+          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
+          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
+          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PARAMETER NAME="LAYERED_METADATA" VALUE="xilinx.com:interface:datatypes:1.0 {TDATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 20} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} array_type {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan} size {attribs {resolve_type generated dependency chan_size format long minimum {} maximum {}} value 1} stride {attribs {resolve_type generated dependency chan_stride format long minimum {} maximum {}} value 24} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency data_width format long minimum {} maximum {}} value 20} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} real {fixed {fractwidth {attribs {resolve_type generated dependency data_fractwidth format long minimum {} maximum {}} value 0} signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value true}}}}}}} TDATA_WIDTH 24 TUSER {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} struct {field_chan_out {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan_out} enabled {attribs {resolve_type generated dependency enabled format bool minimum {} maximum {}} value false} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency chan_out_width format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value false}}}} field_chan_sync {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan_sync} enabled {attribs {resolve_type generated dependency enabled format bool minimum {} maximum {}} value false} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency chan_sync_width format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type generated dependency chan_sync_offset format long minimum {} maximum {}} value 0}}}}}} TUSER_WIDTH 0}"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="3"/>
+          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="TDATA" PHYSICAL="axis_s_tdata"/>
+            <PORTMAP LOGICAL="TVALID" PHYSICAL="axis_s_tvalid"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+      </BUSINTERFACES>
+    </MODULE>
+    <MODULE COREREVISION="1" FULLNAME="/axis_shift_1" HWVERSION="1.0" INSTANCE="axis_shift_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axis_shift" VLNV="xilinx.com:module_ref:axis_shift:1.0">
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axis_shift/1_0"/>
+      </DOCUMENTS>
+      <PARAMETERS>
+        <PARAMETER NAME="M_AXIS_TDATA_WIDTH" VALUE="16"/>
+        <PARAMETER NAME="SHIFT" VALUE="4"/>
+        <PARAMETER NAME="S_AXIS_TDATA_WIDTH" VALUE="24"/>
+        <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_shift_1_0"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="O" LEFT="15" NAME="axis_m_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_shift_1_axis_m_tdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_switch_1" PORT="s_axis_a_tdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="axis_m_tready" SIGIS="undef" SIGNAME="axis_shift_1_axis_m_tready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_switch_1" PORT="s_axis_a_tready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="axis_m_tvalid" SIGIS="undef" SIGNAME="axis_shift_1_axis_m_tvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_switch_1" PORT="s_axis_a_tvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="23" NAME="axis_s_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_shift_1_axis_s_tdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="cic_compiler_3" PORT="m_axis_data_tdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="axis_s_tvalid" SIGIS="undef" SIGNAME="axis_shift_1_axis_s_tvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="cic_compiler_3" PORT="m_axis_data_tvalid"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES>
+        <BUSINTERFACE BUSNAME="axis_shift_1_axis_m" NAME="axis_m" TYPE="INITIATOR" VLNV="xilinx.com:interface:axis:1.0">
+          <PARAMETER NAME="CLK_DOMAIN"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
+          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
+          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
+          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
+          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
+          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="TDATA" PHYSICAL="axis_m_tdata"/>
+            <PORTMAP LOGICAL="TREADY" PHYSICAL="axis_m_tready"/>
+            <PORTMAP LOGICAL="TVALID" PHYSICAL="axis_m_tvalid"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+        <BUSINTERFACE BUSNAME="cic_compiler_3_M_AXIS_DATA" NAME="axis_s" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
+          <PARAMETER NAME="CLK_DOMAIN"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
+          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
+          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
+          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
+          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PARAMETER NAME="LAYERED_METADATA" VALUE="xilinx.com:interface:datatypes:1.0 {TDATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 18} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} array_type {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan} size {attribs {resolve_type generated dependency chan_size format long minimum {} maximum {}} value 1} stride {attribs {resolve_type generated dependency chan_stride format long minimum {} maximum {}} value 24} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency data_width format long minimum {} maximum {}} value 18} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} real {fixed {fractwidth {attribs {resolve_type generated dependency data_fractwidth format long minimum {} maximum {}} value 0} signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value true}}}}}}} TDATA_WIDTH 24 TUSER {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} struct {field_chan_out {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan_out} enabled {attribs {resolve_type generated dependency enabled format bool minimum {} maximum {}} value false} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency chan_out_width format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value false}}}} field_chan_sync {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value chan_sync} enabled {attribs {resolve_type generated dependency enabled format bool minimum {} maximum {}} value false} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency chan_sync_width format long minimum {} maximum {}} value 0} bitoffset {attribs {resolve_type generated dependency chan_sync_offset format long minimum {} maximum {}} value 0}}}}}} TUSER_WIDTH 0}"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="3"/>
+          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="TDATA" PHYSICAL="axis_s_tdata"/>
+            <PORTMAP LOGICAL="TVALID" PHYSICAL="axis_s_tvalid"/>
           </PORTMAPS>
         </BUSINTERFACE>
       </BUSINTERFACES>
     </MODULE>
     <MODULE COREREVISION="1" FULLNAME="/axis_switch_0" HWVERSION="1.0" INSTANCE="axis_switch_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axis_switch" VLNV="xilinx.com:module_ref:axis_switch:1.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axis_switch/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
+        <PARAMETER NAME="AXIS_TDATA_WIDTH" VALUE="16"/>
         <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_switch_0_0"/>
         <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
       </PARAMETERS>
       <PORTS>
-        <PORT DIR="O" LEFT="13" NAME="m_axis_a_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_switch_0_m_axis_a_tdata">
+        <PORT DIR="O" LEFT="15" NAME="m_axis_a_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_switch_0_m_axis_a_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="cic_compiler_2" PORT="s_axis_data_tdata"/>
           </CONNECTIONS>
@@ -2926,7 +3023,7 @@
             <CONNECTION INSTANCE="cic_compiler_2" PORT="s_axis_data_tvalid"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="13" NAME="m_axis_b_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_switch_0_m_axis_b_tdata">
+        <PORT DIR="O" LEFT="15" NAME="m_axis_b_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_switch_0_m_axis_b_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_switch_1" PORT="s_axis_b_tdata"/>
           </CONNECTIONS>
@@ -2941,34 +3038,24 @@
             <CONNECTION INSTANCE="axis_switch_1" PORT="s_axis_b_tvalid"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="13" NAME="s_axis_a_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_switch_0_s_axis_a_tdata">
+        <PORT DIR="I" LEFT="15" NAME="s_axis_a_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_red_pitaya_adc_0_m_axis_ch1_tdata">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="spliceSignal_0" PORT="m_axis_a_tdata"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_adc_0" PORT="m_axis_ch1_tdata"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" NAME="s_axis_a_tready" SIGIS="undef" SIGNAME="axis_switch_0_s_axis_a_tready">
+        <PORT DIR="I" NAME="s_axis_a_tvalid" SIGIS="undef" SIGNAME="axis_red_pitaya_adc_0_m_axis_ch1_tvalid">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="spliceSignal_0" PORT="m_axis_a_tready"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_adc_0" PORT="m_axis_ch1_tvalid"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="s_axis_a_tvalid" SIGIS="undef" SIGNAME="axis_switch_0_s_axis_a_tvalid">
+        <PORT DIR="I" LEFT="15" NAME="s_axis_b_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_red_pitaya_adc_0_m_axis_ch2_tdata">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="spliceSignal_0" PORT="m_axis_a_tvalid"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_adc_0" PORT="m_axis_ch2_tdata"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="13" NAME="s_axis_b_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_switch_0_s_axis_b_tdata">
+        <PORT DIR="I" NAME="s_axis_b_tvalid" SIGIS="undef" SIGNAME="axis_red_pitaya_adc_0_m_axis_ch2_tvalid">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="spliceSignal_0" PORT="m_axis_b_tdata"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" NAME="s_axis_b_tready" SIGIS="undef" SIGNAME="axis_switch_0_s_axis_b_tready">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="spliceSignal_0" PORT="m_axis_b_tready"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="I" NAME="s_axis_b_tvalid" SIGIS="undef" SIGNAME="axis_switch_0_s_axis_b_tvalid">
-          <CONNECTIONS>
-            <CONNECTION INSTANCE="spliceSignal_0" PORT="m_axis_b_tvalid"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_adc_0" PORT="m_axis_ch2_tvalid"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" NAME="switch_enable" SIGIS="undef" SIGNAME="ilslice_0_Dout">
@@ -2988,7 +3075,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -3008,7 +3095,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -3018,7 +3105,7 @@
             <PORTMAP LOGICAL="TVALID" PHYSICAL="m_axis_b_tvalid"/>
           </PORTMAPS>
         </BUSINTERFACE>
-        <BUSINTERFACE BUSNAME="spliceSignal_0_m_axis_a" NAME="s_axis_a" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
+        <BUSINTERFACE BUSNAME="axis_red_pitaya_adc_0_m_axis_ch1" NAME="s_axis_a" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
           <PARAMETER NAME="CLK_DOMAIN"/>
           <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
           <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
@@ -3028,17 +3115,16 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
           <PORTMAPS>
             <PORTMAP LOGICAL="TDATA" PHYSICAL="s_axis_a_tdata"/>
-            <PORTMAP LOGICAL="TREADY" PHYSICAL="s_axis_a_tready"/>
             <PORTMAP LOGICAL="TVALID" PHYSICAL="s_axis_a_tvalid"/>
           </PORTMAPS>
         </BUSINTERFACE>
-        <BUSINTERFACE BUSNAME="spliceSignal_0_m_axis_b" NAME="s_axis_b" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
+        <BUSINTERFACE BUSNAME="axis_red_pitaya_adc_0_m_axis_ch2" NAME="s_axis_b" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
           <PARAMETER NAME="CLK_DOMAIN"/>
           <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
           <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
@@ -3048,25 +3134,28 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
           <PORTMAPS>
             <PORTMAP LOGICAL="TDATA" PHYSICAL="s_axis_b_tdata"/>
-            <PORTMAP LOGICAL="TREADY" PHYSICAL="s_axis_b_tready"/>
             <PORTMAP LOGICAL="TVALID" PHYSICAL="s_axis_b_tvalid"/>
           </PORTMAPS>
         </BUSINTERFACE>
       </BUSINTERFACES>
     </MODULE>
     <MODULE COREREVISION="1" FULLNAME="/axis_switch_1" HWVERSION="1.0" INSTANCE="axis_switch_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axis_switch" VLNV="xilinx.com:module_ref:axis_switch:1.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/axis_switch/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
+        <PARAMETER NAME="AXIS_TDATA_WIDTH" VALUE="16"/>
         <PARAMETER NAME="Component_Name" VALUE="rp_gen2_filter_studio_axis_switch_1_0"/>
         <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
       </PARAMETERS>
       <PORTS>
+<<<<<<< HEAD
         <PORT DIR="O" LEFT="13" NAME="m_axis_a_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_limiter_0_s_axis_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_limiter_0" PORT="s_axis_tdata"/>
@@ -3080,39 +3169,54 @@
         <PORT DIR="O" NAME="m_axis_a_tvalid" SIGIS="undef" SIGNAME="axis_limiter_0_s_axis_tvalid">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_limiter_0" PORT="s_axis_tvalid"/>
-          </CONNECTIONS>
-        </PORT>
-        <PORT DIR="O" LEFT="13" NAME="m_axis_b_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_switch_1_m_axis_b_tdata">
+=======
+        <PORT DIR="O" LEFT="15" NAME="m_axis_a_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch1_tdata">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="zipSignal_0" PORT="s_axis_b_tdata"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_dac_0" PORT="s_axis_ch1_tdata"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="m_axis_b_tready" SIGIS="undef" SIGNAME="axis_switch_1_m_axis_b_tready">
+        <PORT DIR="I" NAME="m_axis_a_tready" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch1_tready">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="zipSignal_0" PORT="s_axis_b_tready"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_dac_0" PORT="s_axis_ch1_tready"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" NAME="m_axis_b_tvalid" SIGIS="undef" SIGNAME="axis_switch_1_m_axis_b_tvalid">
+        <PORT DIR="O" NAME="m_axis_a_tvalid" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch1_tvalid">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="zipSignal_0" PORT="s_axis_b_tvalid"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_dac_0" PORT="s_axis_ch1_tvalid"/>
+>>>>>>> 4c74f079a2cae0ddc57f076fced73d2e045f6e3a
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="13" NAME="s_axis_a_tdata" RIGHT="0" SIGIS="undef" SIGNAME="ShiftAndRound_1_axis_m_tdata">
+        <PORT DIR="O" LEFT="15" NAME="m_axis_b_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch2_tdata">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="ShiftAndRound_1" PORT="axis_m_tdata"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_dac_0" PORT="s_axis_ch2_tdata"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" NAME="s_axis_a_tready" SIGIS="undef" SIGNAME="ShiftAndRound_1_axis_m_tready">
+        <PORT DIR="I" NAME="m_axis_b_tready" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch2_tready">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="ShiftAndRound_1" PORT="axis_m_tready"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_dac_0" PORT="s_axis_ch2_tready"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="s_axis_a_tvalid" SIGIS="undef" SIGNAME="ShiftAndRound_1_axis_m_tvalid">
+        <PORT DIR="O" NAME="m_axis_b_tvalid" SIGIS="undef" SIGNAME="axis_red_pitaya_dac_0_s_axis_ch2_tvalid">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="ShiftAndRound_1" PORT="axis_m_tvalid"/>
+            <CONNECTION INSTANCE="axis_red_pitaya_dac_0" PORT="s_axis_ch2_tvalid"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="13" NAME="s_axis_b_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_switch_0_m_axis_b_tdata">
+        <PORT DIR="I" LEFT="15" NAME="s_axis_a_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_shift_1_axis_m_tdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_shift_1" PORT="axis_m_tdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="s_axis_a_tready" SIGIS="undef" SIGNAME="axis_shift_1_axis_m_tready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_shift_1" PORT="axis_m_tready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="s_axis_a_tvalid" SIGIS="undef" SIGNAME="axis_shift_1_axis_m_tvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="axis_shift_1" PORT="axis_m_tvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="15" NAME="s_axis_b_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_switch_0_m_axis_b_tdata">
           <CONNECTIONS>
             <CONNECTION INSTANCE="axis_switch_0" PORT="m_axis_b_tdata"/>
           </CONNECTIONS>
@@ -3144,7 +3248,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -3164,7 +3268,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -3174,7 +3278,7 @@
             <PORTMAP LOGICAL="TVALID" PHYSICAL="m_axis_b_tvalid"/>
           </PORTMAPS>
         </BUSINTERFACE>
-        <BUSINTERFACE BUSNAME="ShiftAndRound_1_axis_m" NAME="s_axis_a" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
+        <BUSINTERFACE BUSNAME="axis_shift_1_axis_m" NAME="s_axis_a" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
           <PARAMETER NAME="CLK_DOMAIN"/>
           <PARAMETER NAME="FREQ_HZ" VALUE="125000000"/>
           <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
@@ -3184,7 +3288,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -3204,7 +3308,7 @@
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
-          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="1"/>
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="2"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
@@ -3216,9 +3320,9 @@
         </BUSINTERFACE>
       </BUSINTERFACES>
     </MODULE>
-    <MODULE COREREVISION="22" FULLNAME="/cic_compiler_2" HWVERSION="4.0" INSTANCE="cic_compiler_2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="cic_compiler" VLNV="xilinx.com:ip:cic_compiler:4.0">
+    <MODULE COREREVISION="25" FULLNAME="/cic_compiler_2" HWVERSION="4.0" INSTANCE="cic_compiler_2" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="cic_compiler" VLNV="xilinx.com:ip:cic_compiler:4.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=cic_compiler;v=v4_0;d=pg140-cic-compiler.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/cic_compiler/4_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_C1" VALUE="20"/>
@@ -3294,14 +3398,14 @@
             <CONNECTION INSTANCE="axis_red_pitaya_adc_0" PORT="adc_clk"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="23" NAME="m_axis_data_tdata" RIGHT="0" SIGIS="undef" SIGNAME="ShiftAndRound_0_axis_s_tdata">
+        <PORT DIR="O" LEFT="23" NAME="m_axis_data_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_shift_0_axis_s_tdata">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="ShiftAndRound_0" PORT="axis_s_tdata"/>
+            <CONNECTION INSTANCE="axis_shift_0" PORT="axis_s_tdata"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" NAME="m_axis_data_tvalid" SIGIS="undef" SIGNAME="ShiftAndRound_0_axis_s_tvalid">
+        <PORT DIR="O" NAME="m_axis_data_tvalid" SIGIS="undef" SIGNAME="axis_shift_0_axis_s_tvalid">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="ShiftAndRound_0" PORT="axis_s_tvalid"/>
+            <CONNECTION INSTANCE="axis_shift_0" PORT="axis_s_tvalid"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" LEFT="15" NAME="s_axis_data_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_switch_0_m_axis_a_tdata">
@@ -3362,9 +3466,9 @@
         </BUSINTERFACE>
       </BUSINTERFACES>
     </MODULE>
-    <MODULE COREREVISION="22" FULLNAME="/cic_compiler_3" HWVERSION="4.0" INSTANCE="cic_compiler_3" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="cic_compiler" VLNV="xilinx.com:ip:cic_compiler:4.0">
+    <MODULE COREREVISION="25" FULLNAME="/cic_compiler_3" HWVERSION="4.0" INSTANCE="cic_compiler_3" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="cic_compiler" VLNV="xilinx.com:ip:cic_compiler:4.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=cic_compiler;v=v4_0;d=pg140-cic-compiler.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/cic_compiler/4_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_C1" VALUE="15"/>
@@ -3440,14 +3544,14 @@
             <CONNECTION INSTANCE="axis_red_pitaya_adc_0" PORT="adc_clk"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="23" NAME="m_axis_data_tdata" RIGHT="0" SIGIS="undef" SIGNAME="ShiftAndRound_1_axis_s_tdata">
+        <PORT DIR="O" LEFT="23" NAME="m_axis_data_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_shift_1_axis_s_tdata">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="ShiftAndRound_1" PORT="axis_s_tdata"/>
+            <CONNECTION INSTANCE="axis_shift_1" PORT="axis_s_tdata"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" NAME="m_axis_data_tvalid" SIGIS="undef" SIGNAME="ShiftAndRound_1_axis_s_tvalid">
+        <PORT DIR="O" NAME="m_axis_data_tvalid" SIGIS="undef" SIGNAME="axis_shift_1_axis_s_tvalid">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="ShiftAndRound_1" PORT="axis_s_tvalid"/>
+            <CONNECTION INSTANCE="axis_shift_1" PORT="axis_s_tvalid"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" LEFT="15" NAME="s_axis_data_tdata" RIGHT="0" SIGIS="undef" SIGNAME="axis_iir_biquad_df1_7_m_axis_tdata">
@@ -3508,9 +3612,9 @@
         </BUSINTERFACE>
       </BUSINTERFACES>
     </MODULE>
-    <MODULE COREREVISION="17" FULLNAME="/clk_wiz_0" HWVERSION="6.0" INSTANCE="clk_wiz_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="clk_wiz" VLNV="xilinx.com:ip:clk_wiz:6.0">
+    <MODULE COREREVISION="20" FULLNAME="/clk_wiz_0" HWVERSION="6.0" INSTANCE="clk_wiz_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="clk_wiz" VLNV="xilinx.com:ip:clk_wiz:6.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=clk_wiz;v=v6_0;d=pg065-clk-wiz.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/clk_wiz/6_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_AUTO_PRIMITIVE" VALUE="MMCM"/>
@@ -4108,7 +4212,9 @@
       <BUSINTERFACES/>
     </MODULE>
     <MODULE COREREVISION="0" FULLNAME="/ilslice_0" HWVERSION="2.0" INSTANCE="ilslice_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xlslice" VLNV="xilinx.com:ip:xlslice:2.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/ilslice/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="DIN_FROM" VALUE="0"/>
         <PARAMETER NAME="DIN_TO" VALUE="0"/>
@@ -4132,7 +4238,9 @@
       <BUSINTERFACES/>
     </MODULE>
     <MODULE COREREVISION="0" FULLNAME="/ilslice_1" HWVERSION="2.0" INSTANCE="ilslice_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xlslice" VLNV="xilinx.com:ip:xlslice:2.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/ilslice/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="DIN_FROM" VALUE="1"/>
         <PARAMETER NAME="DIN_TO" VALUE="1"/>
@@ -4155,9 +4263,9 @@
       </PORTS>
       <BUSINTERFACES/>
     </MODULE>
-    <MODULE CONFIGURABLE="TRUE" COREREVISION="8" FULLNAME="/processing_system7_0" HWVERSION="5.5" INSTANCE="processing_system7_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" IS_PL="FALSE" MODTYPE="processing_system7" VLNV="xilinx.com:ip:processing_system7:5.5">
+    <MODULE CONFIGURABLE="TRUE" COREREVISION="10" FULLNAME="/processing_system7_0" HWVERSION="5.5" INSTANCE="processing_system7_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" IS_PL="FALSE" MODTYPE="processing_system7" VLNV="xilinx.com:ip:processing_system7:5.5">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=processing_system7;v=v5_3;d=pg082-processing-system7.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/processing_system7/5_5"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_DM_WIDTH" VALUE="4"/>
@@ -4256,7 +4364,7 @@
         <PARAMETER NAME="PCW_CAN0_HIGHADDR" VALUE="0xE0008FFF"/>
         <PARAMETER NAME="PCW_CAN0_PERIPHERAL_CLKSRC" VALUE="External"/>
         <PARAMETER NAME="PCW_CAN0_PERIPHERAL_ENABLE" VALUE="0"/>
-        <PARAMETER NAME="PCW_CAN0_PERIPHERAL_FREQMHZ" VALUE="-1"/>
+        <PARAMETER NAME="PCW_CAN0_PERIPHERAL_FREQMHZ" VALUE="-1.0"/>
         <PARAMETER NAME="PCW_CAN1_BASEADDR" VALUE="0xE0009000"/>
         <PARAMETER NAME="PCW_CAN1_CAN1_IO" VALUE="&lt;Select>"/>
         <PARAMETER NAME="PCW_CAN1_GRP_CLK_ENABLE" VALUE="0"/>
@@ -4264,7 +4372,7 @@
         <PARAMETER NAME="PCW_CAN1_HIGHADDR" VALUE="0xE0009FFF"/>
         <PARAMETER NAME="PCW_CAN1_PERIPHERAL_CLKSRC" VALUE="External"/>
         <PARAMETER NAME="PCW_CAN1_PERIPHERAL_ENABLE" VALUE="0"/>
-        <PARAMETER NAME="PCW_CAN1_PERIPHERAL_FREQMHZ" VALUE="-1"/>
+        <PARAMETER NAME="PCW_CAN1_PERIPHERAL_FREQMHZ" VALUE="-1.0"/>
         <PARAMETER NAME="PCW_CAN_PERIPHERAL_CLKSRC" VALUE="IO PLL"/>
         <PARAMETER NAME="PCW_CAN_PERIPHERAL_DIVISOR0" VALUE="1"/>
         <PARAMETER NAME="PCW_CAN_PERIPHERAL_DIVISOR1" VALUE="1"/>
@@ -5741,9 +5849,9 @@
         <PERIPHERAL INSTANCE="axi_gpio_1"/>
       </PERIPHERALS>
     </MODULE>
-    <MODULE COREREVISION="17" FULLNAME="/rst_ps7_0_125M" HWVERSION="5.0" INSTANCE="rst_ps7_0_125M" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="proc_sys_reset" VLNV="xilinx.com:ip:proc_sys_reset:5.0">
+    <MODULE COREREVISION="18" FULLNAME="/rst_ps7_0_125M" HWVERSION="5.0" INSTANCE="rst_ps7_0_125M" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="proc_sys_reset" VLNV="xilinx.com:ip:proc_sys_reset:5.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=proc_sys_reset;v=v5_0;d=pg164-proc-sys-reset.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/proc_sys_reset/5_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_AUX_RESET_HIGH" VALUE="0"/>
@@ -5788,6 +5896,7 @@
       </PORTS>
       <BUSINTERFACES/>
     </MODULE>
+<<<<<<< HEAD
     <MODULE COREREVISION="1" FULLNAME="/spliceSignal_0" HWVERSION="1.0" INSTANCE="spliceSignal_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="spliceSignal" VLNV="xilinx.com:module_ref:spliceSignal:1.0">
       <DOCUMENTS/>
       <PARAMETERS>
@@ -6018,6 +6127,8 @@
         </BUSINTERFACE>
       </BUSINTERFACES>
     </MODULE>
+=======
+>>>>>>> 4c74f079a2cae0ddc57f076fced73d2e045f6e3a
   </MODULES>
 
 </EDKSYSTEM>

@@ -9,7 +9,7 @@
 module axis_red_pitaya_dac #
 (
   parameter integer DAC_DATA_WIDTH = 14,
-  parameter integer AXIS_TDATA_WIDTH = 32
+  parameter integer AXIS_TDATA_WIDTH = 16
 )
 (
   // PLL signals
@@ -29,37 +29,50 @@ module axis_red_pitaya_dac #
   output wire                        dac_wrt,
   output wire [DAC_DATA_WIDTH-1:0]   dac_dat,
 
-  // Slave side
-  output wire                        s_axis_tready,
-  input  wire [AXIS_TDATA_WIDTH-1:0] s_axis_tdata,
-  input  wire                        s_axis_tvalid
+  // Slave side - CH1
+  output wire                        s_axis_ch1_tready,
+  input  wire [AXIS_TDATA_WIDTH-1:0] s_axis_ch1_tdata,
+  input  wire                        s_axis_ch1_tvalid,
+
+  // Slave side - CH2
+  output wire                        s_axis_ch2_tready,
+  input  wire [AXIS_TDATA_WIDTH-1:0] s_axis_ch2_tdata,
+  input  wire                        s_axis_ch2_tvalid
 );
 
   reg [DAC_DATA_WIDTH-1:0] int_dat_a_reg;
   reg [DAC_DATA_WIDTH-1:0] int_dat_b_reg;
-  reg int_rst_reg;
+  reg int_rst_a_reg;
+  reg int_rst_b_reg;
 
   wire [DAC_DATA_WIDTH-1:0] int_dat_a_wire;
   wire [DAC_DATA_WIDTH-1:0] int_dat_b_wire;
 
-  assign int_dat_a_wire = s_axis_tdata[DAC_DATA_WIDTH-1:0];
-  assign int_dat_b_wire = s_axis_tdata[AXIS_TDATA_WIDTH/2+DAC_DATA_WIDTH-1:AXIS_TDATA_WIDTH/2];
+  assign int_dat_a_wire = s_axis_ch1_tdata[DAC_DATA_WIDTH-1:0];
+  assign int_dat_b_wire = s_axis_ch2_tdata[DAC_DATA_WIDTH-1:0];
 
   genvar j;
 
   always @(posedge aclk)
   begin
-    if(~locked | ~s_axis_tvalid)
+    if(~locked | ~s_axis_ch1_tvalid)
     begin
       int_dat_a_reg <= {(DAC_DATA_WIDTH){1'b0}};
-      int_dat_b_reg <= {(DAC_DATA_WIDTH){1'b0}};
     end
     else
     begin
       int_dat_a_reg <= {int_dat_a_wire[DAC_DATA_WIDTH-1], ~int_dat_a_wire[DAC_DATA_WIDTH-2:0]};
+    end
+    if(~locked | ~s_axis_ch2_tvalid)
+    begin
+      int_dat_b_reg <= {(DAC_DATA_WIDTH){1'b0}};
+    end
+    else
+    begin
       int_dat_b_reg <= {int_dat_b_wire[DAC_DATA_WIDTH-1], ~int_dat_b_wire[DAC_DATA_WIDTH-2:0]};
     end
-    int_rst_reg <= ~locked | ~s_axis_tvalid;
+    int_rst_a_reg <= ~locked | ~s_axis_ch1_tvalid;
+    int_rst_b_reg <= ~locked | ~s_axis_ch2_tvalid;
   end
 
   ODDR #(
@@ -67,8 +80,8 @@ module axis_red_pitaya_dac #
     .INIT(1'b0)
   ) ODDR_rst (
     .Q(dac_rst),
-    .D1(int_rst_reg),
-    .D2(int_rst_reg),
+    .D1(int_rst_b_reg),
+    .D2(int_rst_a_reg),
     .C(aclk),
     .CE(1'b1),
     .R(1'b0),
@@ -132,6 +145,7 @@ module axis_red_pitaya_dac #
     end
   endgenerate
 
-  assign s_axis_tready = 1'b1;
+  assign s_axis_ch1_tready = 1'b1;
+  assign s_axis_ch2_tready = 1'b1;
 
 endmodule

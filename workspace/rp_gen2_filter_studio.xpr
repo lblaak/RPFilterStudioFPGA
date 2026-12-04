@@ -89,34 +89,6 @@
   <FileSets Version="1" Minor="32">
     <FileSet Name="sources_1" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
       <Filter Type="Srcs"/>
-      <File Path="$PPRDIR/../bd/blank/blank.bd">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-        <CompFileExtendedInfo CompFileName="blank.bd" FileRelPathName="ip\blank_c_counter_binary_0_0\blank_c_counter_binary_0_0.xci">
-          <Proxy FileSetName="blank_c_counter_binary_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="blank.bd" FileRelPathName="ip\blank_proc_sys_reset_0_0\blank_proc_sys_reset_0_0.xci">
-          <Proxy FileSetName="blank_proc_sys_reset_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="blank.bd" FileRelPathName="ip\blank_processing_system7_0_0\blank_processing_system7_0_0.xci">
-          <Proxy FileSetName="blank_processing_system7_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="blank.bd" FileRelPathName="ip\blank_util_ds_buf_0_0\blank_util_ds_buf_0_0.xci">
-          <Proxy FileSetName="blank_util_ds_buf_0_0"/>
-        </CompFileExtendedInfo>
-      </File>
-      <File Path="$PPRDIR/../bd/blank/hdl/blank_wrapper.v">
-        <FileInfo>
-          <Attr Name="AutoDisabled" Val="1"/>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PPRDIR/../rtl/iir_DF1_Biquad_AXIS.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
@@ -125,45 +97,31 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/../bd/feedthrough/feedthrough.bd">
+      <File Path="$PPRDIR/../rtl/ShiftAndRound.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_GPIO_interface_0_0\feedthrough_GPIO_interface_0_0.xci">
-          <Proxy FileSetName="feedthrough_GPIO_interface_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axi_gpio_1_0\feedthrough_axi_gpio_1_0.xci">
-          <Proxy FileSetName="feedthrough_axi_gpio_1_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_red_pitaya_adc_0_0\feedthrough_axis_red_pitaya_adc_0_0.xci">
-          <Proxy FileSetName="feedthrough_axis_red_pitaya_adc_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_red_pitaya_dac_0_0\feedthrough_axis_red_pitaya_dac_0_0.xci">
-          <Proxy FileSetName="feedthrough_axis_red_pitaya_dac_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_switch_0_0\feedthrough_axis_switch_0_0.xci">
-          <Proxy FileSetName="feedthrough_axis_switch_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_switch_1_0\feedthrough_axis_switch_1_0.xci">
-          <Proxy FileSetName="feedthrough_axis_switch_1_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_clk_wiz_0_0\feedthrough_clk_wiz_0_0.xci">
-          <Proxy FileSetName="feedthrough_clk_wiz_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_processing_system7_0_1\feedthrough_processing_system7_0_1.xci">
-          <Proxy FileSetName="feedthrough_processing_system7_0_1"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_spliceSignal_0_0\feedthrough_spliceSignal_0_0.xci">
-          <Proxy FileSetName="feedthrough_spliceSignal_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_zipSignal_0_0\feedthrough_zipSignal_0_0.xci">
-          <Proxy FileSetName="feedthrough_zipSignal_0_0"/>
-        </CompFileExtendedInfo>
       </File>
-      <File Path="$PPRDIR/../bd/feedthrough/hdl/feedthrough_wrapper.v">
+      <File Path="$PPRDIR/../rtl/spliceSignal.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../rtl/zipSignal.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../bd/rp_gen2_filter_studio/hdl/rp_gen2_filter_studio_wrapper.v">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -185,13 +143,6 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/../rtl/ShiftAndRound.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PPRDIR/../rtl/axis_red_pitaya_adc.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -200,20 +151,6 @@
         </FileInfo>
       </File>
       <File Path="$PPRDIR/../rtl/axis_red_pitaya_dac.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../rtl/spliceSignal.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PPRDIR/../rtl/zipSignal.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
@@ -317,7 +254,70 @@
           <Proxy FileSetName="rp_gen2_filter_studio_zipSignal_0_0"/>
         </CompFileExtendedInfo>
       </File>
-      <File Path="$PPRDIR/../bd/rp_gen2_filter_studio/hdl/rp_gen2_filter_studio_wrapper.v">
+      <File Path="$PPRDIR/../bd/feedthrough/feedthrough.bd">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_GPIO_interface_0_0\feedthrough_GPIO_interface_0_0.xci">
+          <Proxy FileSetName="feedthrough_GPIO_interface_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axi_gpio_1_0\feedthrough_axi_gpio_1_0.xci">
+          <Proxy FileSetName="feedthrough_axi_gpio_1_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_red_pitaya_adc_0_0\feedthrough_axis_red_pitaya_adc_0_0.xci">
+          <Proxy FileSetName="feedthrough_axis_red_pitaya_adc_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_red_pitaya_dac_0_0\feedthrough_axis_red_pitaya_dac_0_0.xci">
+          <Proxy FileSetName="feedthrough_axis_red_pitaya_dac_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_switch_0_0\feedthrough_axis_switch_0_0.xci">
+          <Proxy FileSetName="feedthrough_axis_switch_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_axis_switch_1_0\feedthrough_axis_switch_1_0.xci">
+          <Proxy FileSetName="feedthrough_axis_switch_1_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_clk_wiz_0_0\feedthrough_clk_wiz_0_0.xci">
+          <Proxy FileSetName="feedthrough_clk_wiz_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_processing_system7_0_1\feedthrough_processing_system7_0_1.xci">
+          <Proxy FileSetName="feedthrough_processing_system7_0_1"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_spliceSignal_0_0\feedthrough_spliceSignal_0_0.xci">
+          <Proxy FileSetName="feedthrough_spliceSignal_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="feedthrough.bd" FileRelPathName="ip\feedthrough_zipSignal_0_0\feedthrough_zipSignal_0_0.xci">
+          <Proxy FileSetName="feedthrough_zipSignal_0_0"/>
+        </CompFileExtendedInfo>
+      </File>
+      <File Path="$PPRDIR/../bd/blank/blank.bd">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+        <CompFileExtendedInfo CompFileName="blank.bd" FileRelPathName="ip\blank_c_counter_binary_0_0\blank_c_counter_binary_0_0.xci">
+          <Proxy FileSetName="blank_c_counter_binary_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="blank.bd" FileRelPathName="ip\blank_proc_sys_reset_0_0\blank_proc_sys_reset_0_0.xci">
+          <Proxy FileSetName="blank_proc_sys_reset_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="blank.bd" FileRelPathName="ip\blank_processing_system7_0_0\blank_processing_system7_0_0.xci">
+          <Proxy FileSetName="blank_processing_system7_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="blank.bd" FileRelPathName="ip\blank_util_ds_buf_0_0\blank_util_ds_buf_0_0.xci">
+          <Proxy FileSetName="blank_util_ds_buf_0_0"/>
+        </CompFileExtendedInfo>
+      </File>
+      <File Path="$PPRDIR/../bd/blank/hdl/blank_wrapper.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PPRDIR/../bd/feedthrough/hdl/feedthrough_wrapper.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
@@ -345,7 +345,7 @@
       <Filter Type="Srcs"/>
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
-        <Option Name="TopModule" Val="rp_gen2_filter_studio_wrapper"/>
+        <Option Name="TopModule" Val="blank_wrapper"/>
         <Option Name="TopLib" Val="xil_defaultlib"/>
         <Option Name="TopAutoSet" Val="TRUE"/>
         <Option Name="TransportPathDelay" Val="0"/>
