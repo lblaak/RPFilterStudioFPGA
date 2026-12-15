@@ -12,27 +12,15 @@
       "axis_red_pitaya_adc_0": "",
       "axis_red_pitaya_dac_0": "",
       "clk_wiz_0": "",
-      "ShiftAndRound_0": "",
-      "ShiftAndRound_1": "",
       "axi_gpio_1": "",
       "axis_switch_0": "",
       "axis_switch_1": "",
-      "cic_compiler_2": "",
-      "cic_compiler_3": "",
       "ilslice_0": "",
       "ilslice_1": "",
-      "zipSignal_0": "",
-      "spliceSignal_0": "",
-      "axi_smc": "",
-      "CoefficientBus_0": "",
-      "GPIO_interface_0": "",
-      "axi_gpio_0": "",
-      "ilconstant_0": "",
-      "axis_iir_biquad_df1_0": "",
       "processing_system7_1": "",
       "rst_ps7_0_125M": "",
-      "ilconstant_1": "",
-      "ilslice_2": ""
+      "ilslice_2": "",
+      "axi_smc": ""
     },
     "interface_ports": {
       "DDR": {
@@ -268,13 +256,18 @@
         "xci_path": "ip\\feedthrough_axis_red_pitaya_adc_0_0\\feedthrough_axis_red_pitaya_adc_0_0.xci",
         "inst_hier_path": "axis_red_pitaya_adc_0",
         "has_run_ip_tcl": "true",
+        "parameters": {
+          "AXIS_TDATA_WIDTH": {
+            "value": "14"
+          }
+        },
         "reference_info": {
           "ref_type": "hdl",
           "ref_name": "axis_red_pitaya_adc",
           "boundary_crc": "0x0"
         },
         "interface_ports": {
-          "m_axis": {
+          "m_axis_ch1": {
             "mode": "Master",
             "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
             "vlnv": "xilinx.com:interface:axis_rtl:1.0",
@@ -284,7 +277,7 @@
                 "value_src": "constant"
               },
               "TDATA_NUM_BYTES": {
-                "value": "4",
+                "value": "1",
                 "value_src": "auto"
               },
               "TDEST_WIDTH": {
@@ -318,13 +311,68 @@
             },
             "port_maps": {
               "TDATA": {
-                "physical_name": "m_axis_tdata",
+                "physical_name": "m_axis_ch1_tdata",
                 "direction": "O",
-                "left": "31",
+                "left": "13",
                 "right": "0"
               },
               "TVALID": {
-                "physical_name": "m_axis_tvalid",
+                "physical_name": "m_axis_ch1_tvalid",
+                "direction": "O"
+              }
+            }
+          },
+          "m_axis_ch2": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "constant"
+              },
+              "TDATA_NUM_BYTES": {
+                "value": "1",
+                "value_src": "auto"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "0",
+                "value_src": "constant"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "m_axis_ch2_tdata",
+                "direction": "O",
+                "left": "13",
+                "right": "0"
+              },
+              "TVALID": {
+                "physical_name": "m_axis_ch2_tvalid",
                 "direction": "O"
               }
             }
@@ -371,19 +419,24 @@
         "xci_path": "ip\\feedthrough_axis_red_pitaya_dac_0_0\\feedthrough_axis_red_pitaya_dac_0_0.xci",
         "inst_hier_path": "axis_red_pitaya_dac_0",
         "has_run_ip_tcl": "true",
+        "parameters": {
+          "AXIS_TDATA_WIDTH": {
+            "value": "14"
+          }
+        },
         "reference_info": {
           "ref_type": "hdl",
           "ref_name": "axis_red_pitaya_dac",
           "boundary_crc": "0x0"
         },
         "interface_ports": {
-          "s_axis": {
+          "s_axis_ch1": {
             "mode": "Slave",
             "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
             "vlnv": "xilinx.com:interface:axis_rtl:1.0",
             "parameters": {
               "TDATA_NUM_BYTES": {
-                "value": "4",
+                "value": "1",
                 "value_src": "auto"
               },
               "TDEST_WIDTH": {
@@ -413,29 +466,76 @@
               "HAS_TLAST": {
                 "value": "0",
                 "value_src": "constant"
-              },
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "const_prop"
-              },
-              "CLK_DOMAIN": {
-                "value": "feedthrough_axis_red_pitaya_adc_0_0_adc_clk",
-                "value_src": "default_prop"
               }
             },
             "port_maps": {
               "TDATA": {
-                "physical_name": "s_axis_tdata",
+                "physical_name": "s_axis_ch1_tdata",
                 "direction": "I",
-                "left": "31",
+                "left": "13",
                 "right": "0"
               },
               "TVALID": {
-                "physical_name": "s_axis_tvalid",
+                "physical_name": "s_axis_ch1_tvalid",
                 "direction": "I"
               },
               "TREADY": {
-                "physical_name": "s_axis_tready",
+                "physical_name": "s_axis_ch1_tready",
+                "direction": "O"
+              }
+            }
+          },
+          "s_axis_ch2": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "1",
+                "value_src": "auto"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "0",
+                "value_src": "constant"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "s_axis_ch2_tdata",
+                "direction": "I",
+                "left": "13",
+                "right": "0"
+              },
+              "TVALID": {
+                "physical_name": "s_axis_ch2_tvalid",
+                "direction": "I"
+              },
+              "TREADY": {
+                "physical_name": "s_axis_ch2_tready",
                 "direction": "O"
               }
             }
@@ -447,54 +547,18 @@
             "direction": "I",
             "parameters": {
               "ASSOCIATED_BUSIF": {
-                "value": "s_axis",
+                "value": "s_axis_ch1:s_axis_ch2",
                 "value_src": "constant"
-              },
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "const_prop"
-              },
-              "CLK_DOMAIN": {
-                "value": "feedthrough_axis_red_pitaya_adc_0_0_adc_clk",
-                "value_src": "default_prop"
               }
             }
           },
           "ddr_clk": {
             "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "250000000",
-                "value_src": "ip_prop"
-              },
-              "PHASE": {
-                "value": "0.0",
-                "value_src": "ip_prop"
-              },
-              "CLK_DOMAIN": {
-                "value": "feedthrough_axis_red_pitaya_adc_0_0_adc_clk",
-                "value_src": "ip_prop"
-              }
-            }
+            "direction": "I"
           },
           "wrt_clk": {
             "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "250000000",
-                "value_src": "ip_prop"
-              },
-              "PHASE": {
-                "value": "0.0",
-                "value_src": "ip_prop"
-              },
-              "CLK_DOMAIN": {
-                "value": "feedthrough_axis_red_pitaya_adc_0_0_adc_clk",
-                "value_src": "ip_prop"
-              }
-            }
+            "direction": "I"
           },
           "locked": {
             "direction": "I"
@@ -570,282 +634,6 @@
           }
         }
       },
-      "ShiftAndRound_0": {
-        "vlnv": "xilinx.com:module_ref:ShiftAndRound:1.0",
-        "ip_revision": "1",
-        "xci_name": "feedthrough_ShiftAndRound_0_0",
-        "xci_path": "ip\\feedthrough_ShiftAndRound_0_0\\feedthrough_ShiftAndRound_0_0.xci",
-        "inst_hier_path": "ShiftAndRound_0",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "shift": {
-            "value": "6"
-          }
-        },
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "ShiftAndRound",
-          "boundary_crc": "0x0"
-        },
-        "interface_ports": {
-          "axis_m": {
-            "mode": "Master",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "1",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "axis_m_tdata",
-                "direction": "O",
-                "left": "13",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "axis_m_tvalid",
-                "direction": "O"
-              },
-              "TREADY": {
-                "physical_name": "axis_m_tready",
-                "direction": "I"
-              }
-            }
-          },
-          "axis_s": {
-            "mode": "Slave",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "2",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "axis_s_tdata",
-                "direction": "I",
-                "left": "19",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "axis_s_tvalid",
-                "direction": "I"
-              },
-              "TREADY": {
-                "physical_name": "axis_s_tready",
-                "direction": "O"
-              }
-            }
-          }
-        }
-      },
-      "ShiftAndRound_1": {
-        "vlnv": "xilinx.com:module_ref:ShiftAndRound:1.0",
-        "ip_revision": "1",
-        "xci_name": "feedthrough_ShiftAndRound_1_0",
-        "xci_path": "ip\\feedthrough_ShiftAndRound_1_0\\feedthrough_ShiftAndRound_1_0.xci",
-        "inst_hier_path": "ShiftAndRound_1",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "shift": {
-            "value": "4"
-          }
-        },
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "ShiftAndRound",
-          "boundary_crc": "0x0"
-        },
-        "interface_ports": {
-          "axis_m": {
-            "mode": "Master",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "1",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "axis_m_tdata",
-                "direction": "O",
-                "left": "13",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "axis_m_tvalid",
-                "direction": "O"
-              },
-              "TREADY": {
-                "physical_name": "axis_m_tready",
-                "direction": "I"
-              }
-            }
-          },
-          "axis_s": {
-            "mode": "Slave",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "2",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "axis_s_tdata",
-                "direction": "I",
-                "left": "17",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "axis_s_tvalid",
-                "direction": "I"
-              },
-              "TREADY": {
-                "physical_name": "axis_s_tready",
-                "direction": "O"
-              }
-            }
-          }
-        }
-      },
       "axi_gpio_1": {
         "vlnv": "xilinx.com:ip:axi_gpio:2.0",
         "ip_revision": "37",
@@ -883,7 +671,7 @@
               },
               "TDATA_NUM_BYTES": {
                 "value": "1",
-                "value_src": "constant"
+                "value_src": "auto"
               },
               "TDEST_WIDTH": {
                 "value": "0",
@@ -942,7 +730,7 @@
               },
               "TDATA_NUM_BYTES": {
                 "value": "1",
-                "value_src": "constant"
+                "value_src": "auto"
               },
               "TDEST_WIDTH": {
                 "value": "0",
@@ -1001,7 +789,7 @@
               },
               "TDATA_NUM_BYTES": {
                 "value": "1",
-                "value_src": "constant"
+                "value_src": "auto"
               },
               "TDEST_WIDTH": {
                 "value": "0",
@@ -1060,7 +848,7 @@
               },
               "TDATA_NUM_BYTES": {
                 "value": "1",
-                "value_src": "constant"
+                "value_src": "auto"
               },
               "TDEST_WIDTH": {
                 "value": "0",
@@ -1111,13 +899,7 @@
         },
         "ports": {
           "switch_enable": {
-            "direction": "I",
-            "parameters": {
-              "PortWidth": {
-                "value": "1",
-                "value_src": "user_prop"
-              }
-            }
+            "direction": "I"
           }
         }
       },
@@ -1145,7 +927,7 @@
               },
               "TDATA_NUM_BYTES": {
                 "value": "1",
-                "value_src": "constant"
+                "value_src": "auto"
               },
               "TDEST_WIDTH": {
                 "value": "0",
@@ -1204,7 +986,7 @@
               },
               "TDATA_NUM_BYTES": {
                 "value": "1",
-                "value_src": "constant"
+                "value_src": "auto"
               },
               "TDEST_WIDTH": {
                 "value": "0",
@@ -1263,7 +1045,7 @@
               },
               "TDATA_NUM_BYTES": {
                 "value": "1",
-                "value_src": "constant"
+                "value_src": "auto"
               },
               "TDEST_WIDTH": {
                 "value": "0",
@@ -1322,7 +1104,7 @@
               },
               "TDATA_NUM_BYTES": {
                 "value": "1",
-                "value_src": "constant"
+                "value_src": "auto"
               },
               "TDEST_WIDTH": {
                 "value": "0",
@@ -1373,84 +1155,7 @@
         },
         "ports": {
           "switch_enable": {
-            "direction": "I",
-            "parameters": {
-              "PortWidth": {
-                "value": "1",
-                "value_src": "user_prop"
-              }
-            }
-          }
-        }
-      },
-      "cic_compiler_2": {
-        "vlnv": "xilinx.com:ip:cic_compiler:4.0",
-        "ip_revision": "22",
-        "xci_name": "feedthrough_cic_compiler_2_0",
-        "xci_path": "ip\\feedthrough_cic_compiler_2_0\\feedthrough_cic_compiler_2_0.xci",
-        "inst_hier_path": "cic_compiler_2",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "Clock_Frequency": {
-            "value": "125"
-          },
-          "Filter_Type": {
-            "value": "Decimation"
-          },
-          "Fixed_Or_Initial_Rate": {
-            "value": "4"
-          },
-          "Input_Data_Width": {
-            "value": "14"
-          },
-          "Input_Sample_Frequency": {
-            "value": "125"
-          },
-          "Maximum_Rate": {
-            "value": "4"
-          },
-          "Minimum_Rate": {
-            "value": "4"
-          },
-          "Output_Data_Width": {
-            "value": "20"
-          },
-          "SamplePeriod": {
-            "value": "1"
-          }
-        }
-      },
-      "cic_compiler_3": {
-        "vlnv": "xilinx.com:ip:cic_compiler:4.0",
-        "ip_revision": "22",
-        "xci_name": "feedthrough_cic_compiler_3_0",
-        "xci_path": "ip\\feedthrough_cic_compiler_3_0\\feedthrough_cic_compiler_3_0.xci",
-        "inst_hier_path": "cic_compiler_3",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "Clock_Frequency": {
-            "value": "125"
-          },
-          "Fixed_Or_Initial_Rate": {
-            "value": "4"
-          },
-          "Input_Data_Width": {
-            "value": "14"
-          },
-          "Input_Sample_Frequency": {
-            "value": "31.25"
-          },
-          "Maximum_Rate": {
-            "value": "4"
-          },
-          "Minimum_Rate": {
-            "value": "4"
-          },
-          "Output_Data_Width": {
-            "value": "18"
-          },
-          "SamplePeriod": {
-            "value": "4"
+            "direction": "I"
           }
         }
       },
@@ -1476,872 +1181,6 @@
           },
           "DIN_TO": {
             "value": "1"
-          }
-        }
-      },
-      "zipSignal_0": {
-        "vlnv": "xilinx.com:module_ref:zipSignal:1.0",
-        "ip_revision": "1",
-        "xci_name": "feedthrough_zipSignal_0_0",
-        "xci_path": "ip\\feedthrough_zipSignal_0_0\\feedthrough_zipSignal_0_0.xci",
-        "inst_hier_path": "zipSignal_0",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "inwidth": {
-            "value": "14"
-          }
-        },
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "zipSignal",
-          "boundary_crc": "0x0"
-        },
-        "interface_ports": {
-          "m_axis": {
-            "mode": "Master",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "4",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "m_axis_tdata",
-                "direction": "O",
-                "left": "31",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "m_axis_tvalid",
-                "direction": "O"
-              },
-              "TREADY": {
-                "physical_name": "m_axis_tready",
-                "direction": "I"
-              }
-            }
-          },
-          "s_axis_a": {
-            "mode": "Slave",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "1",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "s_axis_a_tdata",
-                "direction": "I",
-                "left": "13",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "s_axis_a_tvalid",
-                "direction": "I"
-              },
-              "TREADY": {
-                "physical_name": "s_axis_a_tready",
-                "direction": "O"
-              }
-            }
-          },
-          "s_axis_b": {
-            "mode": "Slave",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "1",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "s_axis_b_tdata",
-                "direction": "I",
-                "left": "13",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "s_axis_b_tvalid",
-                "direction": "I"
-              },
-              "TREADY": {
-                "physical_name": "s_axis_b_tready",
-                "direction": "O"
-              }
-            }
-          }
-        }
-      },
-      "spliceSignal_0": {
-        "vlnv": "xilinx.com:module_ref:spliceSignal:1.0",
-        "ip_revision": "1",
-        "xci_name": "feedthrough_spliceSignal_0_0",
-        "xci_path": "ip\\feedthrough_spliceSignal_0_0\\feedthrough_spliceSignal_0_0.xci",
-        "inst_hier_path": "spliceSignal_0",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "outwidth": {
-            "value": "14"
-          }
-        },
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "spliceSignal",
-          "boundary_crc": "0x0"
-        },
-        "interface_ports": {
-          "m_axis_a": {
-            "mode": "Master",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "1",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "m_axis_a_tdata",
-                "direction": "O",
-                "left": "13",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "m_axis_a_tvalid",
-                "direction": "O"
-              },
-              "TREADY": {
-                "physical_name": "m_axis_a_tready",
-                "direction": "I"
-              }
-            }
-          },
-          "m_axis_b": {
-            "mode": "Master",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "1",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "m_axis_b_tdata",
-                "direction": "O",
-                "left": "13",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "m_axis_b_tvalid",
-                "direction": "O"
-              },
-              "TREADY": {
-                "physical_name": "m_axis_b_tready",
-                "direction": "I"
-              }
-            }
-          },
-          "s_axis": {
-            "mode": "Slave",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "4",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "s_axis_tdata",
-                "direction": "I",
-                "left": "31",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "s_axis_tvalid",
-                "direction": "I"
-              },
-              "TREADY": {
-                "physical_name": "s_axis_tready",
-                "direction": "O"
-              }
-            }
-          }
-        }
-      },
-      "axi_smc": {
-        "vlnv": "xilinx.com:ip:smartconnect:1.0",
-        "ip_revision": "28",
-        "xci_name": "feedthrough_axi_smc_2",
-        "xci_path": "ip\\feedthrough_axi_smc_2\\feedthrough_axi_smc_2.xci",
-        "inst_hier_path": "axi_smc",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "NUM_MI": {
-            "value": "2"
-          },
-          "NUM_SI": {
-            "value": "2"
-          }
-        },
-        "interface_ports": {
-          "S00_AXI": {
-            "mode": "Slave",
-            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
-            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
-            "parameters": {
-              "NUM_READ_OUTSTANDING": {
-                "value": "8"
-              },
-              "NUM_WRITE_OUTSTANDING": {
-                "value": "8"
-              }
-            },
-            "bridges": [
-              "M00_AXI",
-              "M01_AXI"
-            ],
-            "bd_attributes": {
-              "BRIDGES": {
-                "value": "M00_AXI:M01_AXI",
-                "value_src": "auto"
-              },
-              "TYPE": {
-                "value": "interior",
-                "value_src": "default"
-              }
-            }
-          },
-          "S01_AXI": {
-            "mode": "Slave",
-            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
-            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
-            "parameters": {
-              "NUM_READ_OUTSTANDING": {
-                "value": "8"
-              },
-              "NUM_WRITE_OUTSTANDING": {
-                "value": "8"
-              }
-            },
-            "bridges": [
-              "M00_AXI",
-              "M01_AXI"
-            ],
-            "bd_attributes": {
-              "BRIDGES": {
-                "value": "M00_AXI:M01_AXI",
-                "value_src": "auto"
-              },
-              "TYPE": {
-                "value": "interior",
-                "value_src": "default"
-              }
-            }
-          },
-          "M00_AXI": {
-            "mode": "Master",
-            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
-            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
-            "parameters": {
-              "NUM_READ_OUTSTANDING": {
-                "value": "8"
-              },
-              "NUM_READ_THREADS": {
-                "value": "1"
-              },
-              "NUM_WRITE_OUTSTANDING": {
-                "value": "8"
-              },
-              "NUM_WRITE_THREADS": {
-                "value": "1"
-              },
-              "RUSER_BITS_PER_BYTE": {
-                "value": "0"
-              },
-              "WUSER_BITS_PER_BYTE": {
-                "value": "0"
-              }
-            },
-            "bd_attributes": {
-              "TYPE": {
-                "value": "interior",
-                "value_src": "default"
-              }
-            }
-          },
-          "M01_AXI": {
-            "mode": "Master",
-            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
-            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
-            "parameters": {
-              "NUM_READ_OUTSTANDING": {
-                "value": "8"
-              },
-              "NUM_READ_THREADS": {
-                "value": "1"
-              },
-              "NUM_WRITE_OUTSTANDING": {
-                "value": "8"
-              },
-              "NUM_WRITE_THREADS": {
-                "value": "1"
-              },
-              "RUSER_BITS_PER_BYTE": {
-                "value": "0"
-              },
-              "WUSER_BITS_PER_BYTE": {
-                "value": "0"
-              }
-            },
-            "bd_attributes": {
-              "TYPE": {
-                "value": "interior",
-                "value_src": "default"
-              }
-            }
-          }
-        }
-      },
-      "CoefficientBus_0": {
-        "vlnv": "xilinx.com:module_ref:CoefficientBus:1.0",
-        "ip_revision": "1",
-        "xci_name": "feedthrough_CoefficientBus_0_0",
-        "xci_path": "ip\\feedthrough_CoefficientBus_0_0\\feedthrough_CoefficientBus_0_0.xci",
-        "inst_hier_path": "CoefficientBus_0",
-        "has_run_ip_tcl": "true",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "CoefficientBus",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "clk": {
-            "type": "clk",
-            "direction": "I"
-          },
-          "write_clk": {
-            "type": "clk",
-            "direction": "I"
-          },
-          "s_rel_clk": {
-            "type": "clk",
-            "direction": "I"
-          },
-          "rst_n": {
-            "type": "rst",
-            "direction": "I",
-            "parameters": {
-              "POLARITY": {
-                "value": "ACTIVE_LOW",
-                "value_src": "constant"
-              }
-            }
-          },
-          "wdata_m": {
-            "direction": "I",
-            "left": "31",
-            "right": "0"
-          },
-          "waddress_m": {
-            "direction": "I",
-            "left": "7",
-            "right": "0"
-          },
-          "f0_coeffs": {
-            "direction": "O",
-            "left": "159",
-            "right": "0"
-          },
-          "f1_coeffs": {
-            "direction": "O",
-            "left": "159",
-            "right": "0"
-          },
-          "f2_coeffs": {
-            "direction": "O",
-            "left": "159",
-            "right": "0"
-          },
-          "f3_coeffs": {
-            "direction": "O",
-            "left": "159",
-            "right": "0"
-          },
-          "f4_coeffs": {
-            "direction": "O",
-            "left": "159",
-            "right": "0"
-          },
-          "f5_coeffs": {
-            "direction": "O",
-            "left": "159",
-            "right": "0"
-          },
-          "f6_coeffs": {
-            "direction": "O",
-            "left": "159",
-            "right": "0"
-          },
-          "f7_coeffs": {
-            "direction": "O",
-            "left": "159",
-            "right": "0"
-          }
-        }
-      },
-      "GPIO_interface_0": {
-        "vlnv": "xilinx.com:module_ref:GPIO_interface:1.0",
-        "ip_revision": "1",
-        "xci_name": "feedthrough_GPIO_interface_0_0",
-        "xci_path": "ip\\feedthrough_GPIO_interface_0_0\\feedthrough_GPIO_interface_0_0.xci",
-        "inst_hier_path": "GPIO_interface_0",
-        "has_run_ip_tcl": "true",
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "GPIO_interface",
-          "boundary_crc": "0x0"
-        },
-        "ports": {
-          "data_0": {
-            "direction": "I",
-            "left": "31",
-            "right": "0"
-          },
-          "data_1": {
-            "direction": "I",
-            "left": "31",
-            "right": "0"
-          },
-          "user_rst": {
-            "type": "rst",
-            "direction": "O"
-          },
-          "m_write": {
-            "direction": "O"
-          },
-          "m_s_rel": {
-            "direction": "O"
-          },
-          "m_adress": {
-            "direction": "O",
-            "left": "7",
-            "right": "0"
-          },
-          "m_data": {
-            "direction": "O",
-            "left": "31",
-            "right": "0"
-          }
-        }
-      },
-      "axi_gpio_0": {
-        "vlnv": "xilinx.com:ip:axi_gpio:2.0",
-        "ip_revision": "37",
-        "xci_name": "feedthrough_axi_gpio_0_0",
-        "xci_path": "ip\\feedthrough_axi_gpio_0_0\\feedthrough_axi_gpio_0_0.xci",
-        "inst_hier_path": "axi_gpio_0",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "C_ALL_OUTPUTS": {
-            "value": "1"
-          },
-          "C_ALL_OUTPUTS_2": {
-            "value": "1"
-          },
-          "C_INTERRUPT_PRESENT": {
-            "value": "0"
-          },
-          "C_IS_DUAL": {
-            "value": "1"
-          }
-        }
-      },
-      "ilconstant_0": {
-        "vlnv": "xilinx.com:inline_hdl:ilconstant:1.0",
-        "parameters": {
-          "CONST_VAL": {
-            "value": "0x400000"
-          },
-          "CONST_WIDTH": {
-            "value": "24"
-          }
-        }
-      },
-      "axis_iir_biquad_df1_0": {
-        "vlnv": "xilinx.com:module_ref:axis_iir_biquad_df1:1.0",
-        "ip_revision": "1",
-        "xci_name": "feedthrough_axis_iir_biquad_df1_0_0",
-        "xci_path": "ip\\feedthrough_axis_iir_biquad_df1_0_0\\feedthrough_axis_iir_biquad_df1_0_0.xci",
-        "inst_hier_path": "axis_iir_biquad_df1_0",
-        "has_run_ip_tcl": "true",
-        "parameters": {
-          "coeff_width": {
-            "value": "24"
-          },
-          "inout_width": {
-            "value": "14"
-          },
-          "padding": {
-            "value": "3"
-          },
-          "scale_factor": {
-            "value": "22"
-          }
-        },
-        "reference_info": {
-          "ref_type": "hdl",
-          "ref_name": "axis_iir_biquad_df1",
-          "boundary_crc": "0x0"
-        },
-        "interface_ports": {
-          "m_axis": {
-            "mode": "Master",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "TDATA_NUM_BYTES": {
-                "value": "1",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "m_axis_tdata",
-                "direction": "O",
-                "left": "13",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "m_axis_tvalid",
-                "direction": "O"
-              },
-              "TREADY": {
-                "physical_name": "m_axis_tready",
-                "direction": "I"
-              }
-            }
-          },
-          "s_axis": {
-            "mode": "Slave",
-            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
-            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
-            "parameters": {
-              "FREQ_HZ": {
-                "value": "125000000",
-                "value_src": "constant"
-              },
-              "TDATA_NUM_BYTES": {
-                "value": "1",
-                "value_src": "auto"
-              },
-              "TDEST_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TID_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "TUSER_WIDTH": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TREADY": {
-                "value": "1",
-                "value_src": "constant"
-              },
-              "HAS_TSTRB": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TKEEP": {
-                "value": "0",
-                "value_src": "constant"
-              },
-              "HAS_TLAST": {
-                "value": "0",
-                "value_src": "constant"
-              }
-            },
-            "port_maps": {
-              "TDATA": {
-                "physical_name": "s_axis_tdata",
-                "direction": "I",
-                "left": "13",
-                "right": "0"
-              },
-              "TVALID": {
-                "physical_name": "s_axis_tvalid",
-                "direction": "I"
-              },
-              "TREADY": {
-                "physical_name": "s_axis_tready",
-                "direction": "O"
-              }
-            }
-          }
-        },
-        "ports": {
-          "coeffs": {
-            "direction": "I",
-            "left": "159",
-            "right": "0"
-          },
-          "clk": {
-            "type": "clk",
-            "direction": "I",
-            "parameters": {
-              "ASSOCIATED_BUSIF": {
-                "value": "m_axis:s_axis",
-                "value_src": "constant"
-              }
-            }
-          },
-          "rst_n": {
-            "type": "rst",
-            "direction": "I",
-            "parameters": {
-              "POLARITY": {
-                "value": "ACTIVE_LOW",
-                "value_src": "constant"
-              }
-            }
-          },
-          "user_rst_p": {
-            "direction": "I"
           }
         }
       },
@@ -4205,70 +3044,85 @@
         "inst_hier_path": "rst_ps7_0_125M",
         "has_run_ip_tcl": "true"
       },
-      "ilconstant_1": {
-        "vlnv": "xilinx.com:inline_hdl:ilconstant:1.0",
-        "parameters": {
-          "CONST_VAL": {
-            "value": "0x800000"
-          },
-          "CONST_WIDTH": {
-            "value": "24"
-          }
-        }
-      },
       "ilslice_2": {
         "vlnv": "xilinx.com:inline_hdl:ilslice:1.0",
         "parameters": {
           "DIN_FROM": {
-            "value": "23"
+            "value": "7"
           },
           "DIN_TO": {
-            "value": "16"
+            "value": "0"
+          }
+        }
+      },
+      "axi_smc": {
+        "vlnv": "xilinx.com:ip:smartconnect:1.0",
+        "ip_revision": "28",
+        "xci_name": "feedthrough_axi_smc_3",
+        "xci_path": "ip\\feedthrough_axi_smc_3\\feedthrough_axi_smc_3.xci",
+        "inst_hier_path": "axi_smc",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "NUM_SI": {
+            "value": "1"
+          }
+        },
+        "interface_ports": {
+          "S00_AXI": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "bridges": [
+              "M00_AXI"
+            ],
+            "bd_attributes": {
+              "BRIDGES": {
+                "value": "M00_AXI",
+                "value_src": "auto"
+              },
+              "TYPE": {
+                "value": "interior",
+                "value_src": "default"
+              }
+            }
+          },
+          "M00_AXI": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "bd_attributes": {
+              "TYPE": {
+                "value": "interior",
+                "value_src": "default"
+              }
+            }
           }
         }
       }
     },
     "interface_nets": {
-      "ShiftAndRound_0_axis_m": {
-        "interface_ports": [
-          "ShiftAndRound_0/axis_m",
-          "axis_iir_biquad_df1_0/s_axis"
-        ]
-      },
-      "ShiftAndRound_1_axis_m": {
-        "interface_ports": [
-          "ShiftAndRound_1/axis_m",
-          "axis_switch_1/s_axis_a"
-        ]
-      },
       "axi_smc_M00_AXI": {
         "interface_ports": [
           "axi_smc/M00_AXI",
           "axi_gpio_1/S_AXI"
         ]
       },
-      "axi_smc_M01_AXI": {
+      "axis_red_pitaya_adc_0_m_axis_ch1": {
         "interface_ports": [
-          "axi_smc/M01_AXI",
-          "axi_gpio_0/S_AXI"
+          "axis_red_pitaya_adc_0/m_axis_ch1",
+          "axis_switch_0/s_axis_a"
         ]
       },
-      "axis_iir_biquad_df1_0_m_axis": {
+      "axis_red_pitaya_adc_0_m_axis_ch2": {
         "interface_ports": [
-          "axis_iir_biquad_df1_0/m_axis",
-          "cic_compiler_3/S_AXIS_DATA"
-        ]
-      },
-      "axis_red_pitaya_adc_0_m_axis": {
-        "interface_ports": [
-          "spliceSignal_0/s_axis",
-          "axis_red_pitaya_adc_0/m_axis"
+          "axis_switch_0/s_axis_b",
+          "axis_red_pitaya_adc_0/m_axis_ch2"
         ]
       },
       "axis_switch_0_m_axis_a": {
         "interface_ports": [
-          "cic_compiler_2/S_AXIS_DATA",
-          "axis_switch_0/m_axis_a"
+          "axis_switch_0/m_axis_a",
+          "axis_switch_1/s_axis_a"
         ]
       },
       "axis_switch_0_m_axis_b": {
@@ -4280,25 +3134,13 @@
       "axis_switch_1_m_axis_a": {
         "interface_ports": [
           "axis_switch_1/m_axis_a",
-          "zipSignal_0/s_axis_a"
+          "axis_red_pitaya_dac_0/s_axis_ch1"
         ]
       },
       "axis_switch_1_m_axis_b": {
         "interface_ports": [
-          "zipSignal_0/s_axis_b",
+          "axis_red_pitaya_dac_0/s_axis_ch2",
           "axis_switch_1/m_axis_b"
-        ]
-      },
-      "cic_compiler_2_M_AXIS_DATA": {
-        "interface_ports": [
-          "cic_compiler_2/M_AXIS_DATA",
-          "ShiftAndRound_0/axis_s"
-        ]
-      },
-      "cic_compiler_3_M_AXIS_DATA": {
-        "interface_ports": [
-          "cic_compiler_3/M_AXIS_DATA",
-          "ShiftAndRound_1/axis_s"
         ]
       },
       "processing_system7_1_DDR": {
@@ -4318,77 +3160,17 @@
           "processing_system7_1/M_AXI_GP0",
           "axi_smc/S00_AXI"
         ]
-      },
-      "spliceSignal_0_m_axis_a": {
-        "interface_ports": [
-          "spliceSignal_0/m_axis_a",
-          "axis_switch_0/s_axis_a"
-        ]
-      },
-      "spliceSignal_0_m_axis_b": {
-        "interface_ports": [
-          "spliceSignal_0/m_axis_b",
-          "axis_switch_0/s_axis_b"
-        ]
-      },
-      "zipSignal_0_m_axis": {
-        "interface_ports": [
-          "zipSignal_0/m_axis",
-          "axis_red_pitaya_dac_0/s_axis"
-        ]
       }
     },
     "nets": {
-      "CoefficientBus_0_f0_b0": {
-        "ports": [
-          "ilslice_2/Din"
-        ]
-      },
-      "GPIO_interface_0_m_adress": {
-        "ports": [
-          "GPIO_interface_0/m_adress",
-          "CoefficientBus_0/waddress_m"
-        ]
-      },
-      "GPIO_interface_0_m_data": {
-        "ports": [
-          "GPIO_interface_0/m_data",
-          "CoefficientBus_0/wdata_m"
-        ]
-      },
-      "GPIO_interface_0_m_s_rel": {
-        "ports": [
-          "GPIO_interface_0/m_s_rel",
-          "CoefficientBus_0/s_rel_clk"
-        ]
-      },
-      "GPIO_interface_0_m_write": {
-        "ports": [
-          "GPIO_interface_0/m_write",
-          "CoefficientBus_0/write_clk"
-        ]
-      },
-      "GPIO_interface_0_user_rst": {
-        "ports": [
-          "GPIO_interface_0/user_rst",
-          "axis_iir_biquad_df1_0/user_rst_p"
-        ]
-      },
       "M_AXI_GP0_ACLK_1": {
         "ports": [
           "processing_system7_1/FCLK_CLK0",
           "axi_gpio_1/s_axi_aclk",
-          "axi_gpio_0/s_axi_aclk",
-          "axi_smc/aclk",
           "rst_ps7_0_125M/slowest_sync_clk",
           "processing_system7_1/M_AXI_GP0_ACLK",
           "processing_system7_1/S_AXI_HP0_ACLK",
-          "CoefficientBus_0/clk"
-        ]
-      },
-      "Net1": {
-        "ports": [
-          "ilconstant_0/dout"
+          "axi_smc/aclk"
         ]
       },
       "adc_clk_n_i_1": {
@@ -4415,23 +3197,12 @@
           "axis_red_pitaya_adc_0/adc_dat_b"
         ]
       },
-      "axi_gpio_0_gpio2_io_o": {
-        "ports": [
-          "axi_gpio_0/gpio2_io_o",
-          "GPIO_interface_0/data_1"
-        ]
-      },
-      "axi_gpio_0_gpio_io_o": {
-        "ports": [
-          "axi_gpio_0/gpio_io_o",
-          "GPIO_interface_0/data_0"
-        ]
-      },
       "axi_gpio_1_gpio_io_o": {
         "ports": [
           "axi_gpio_1/gpio_io_o",
           "ilslice_1/Din",
-          "ilslice_0/Din"
+          "ilslice_0/Din",
+          "ilslice_2/Din"
         ]
       },
       "axis_red_pitaya_adc_0_adc_csn": {
@@ -4483,11 +3254,6 @@
           "axis_red_pitaya_dac_0/locked"
         ]
       },
-      "ilconstant_1_dout": {
-        "ports": [
-          "ilconstant_1/dout"
-        ]
-      },
       "ilslice_0_Dout": {
         "ports": [
           "ilslice_0/Dout",
@@ -4516,20 +3282,14 @@
         "ports": [
           "rst_ps7_0_125M/peripheral_aresetn",
           "axi_gpio_1/s_axi_aresetn",
-          "axi_smc/aresetn",
-          "axi_gpio_0/s_axi_aresetn",
-          "CoefficientBus_0/rst_n",
-          "axis_iir_biquad_df1_0/rst_n"
+          "axi_smc/aresetn"
         ]
       },
       "util_ds_buf_0_IBUF_OUT": {
         "ports": [
           "axis_red_pitaya_adc_0/adc_clk",
           "clk_wiz_0/clk_in1",
-          "axis_red_pitaya_dac_0/aclk",
-          "cic_compiler_2/aclk",
-          "cic_compiler_3/aclk",
-          "axis_iir_biquad_df1_0/clk"
+          "axis_red_pitaya_dac_0/aclk"
         ]
       }
     },
@@ -4538,11 +3298,6 @@
         "address_spaces": {
           "Data": {
             "segments": {
-              "SEG_axi_gpio_0_Reg": {
-                "address_block": "/axi_gpio_0/S_AXI/Reg",
-                "offset": "0x41200000",
-                "range": "64K"
-              },
               "SEG_axi_gpio_1_Reg": {
                 "address_block": "/axi_gpio_1/S_AXI/Reg",
                 "offset": "0x41210000",

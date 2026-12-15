@@ -1,0 +1,61 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.449627",
+   "Default View_TopLeft":"298,-136",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port S_AXIS_DATA -pg 1 -lvl 0 -x 0 -y 170 -defaultsOSRD
+preplace port axis_m -pg 1 -lvl 13 -x 3380 -y 470 -defaultsOSRD
+preplace port port-id_aclk -pg 1 -lvl 0 -x 0 -y 190 -defaultsOSRD
+preplace port port-id_rst_n -pg 1 -lvl 0 -x 0 -y 290 -defaultsOSRD
+preplace port port-id_user_rst_p -pg 1 -lvl 0 -x 0 -y 310 -defaultsOSRD
+preplace portBus coeffs_0 -pg 1 -lvl 0 -x 0 -y 270 -defaultsOSRD
+preplace portBus coeffs_1 -pg 1 -lvl 0 -x 0 -y 120 -defaultsOSRD
+preplace portBus coeffs_2 -pg 1 -lvl 0 -x 0 -y 100 -defaultsOSRD
+preplace portBus coeffs_3 -pg 1 -lvl 0 -x 0 -y 80 -defaultsOSRD
+preplace portBus coeffs_4 -pg 1 -lvl 0 -x 0 -y 60 -defaultsOSRD
+preplace portBus coeffs_5 -pg 1 -lvl 0 -x 0 -y 40 -defaultsOSRD
+preplace portBus coeffs_6 -pg 1 -lvl 0 -x 0 -y 20 -defaultsOSRD
+preplace portBus coeffs_7 -pg 1 -lvl 0 -x 0 -y 250 -defaultsOSRD
+preplace inst axis_shift_0 -pg 1 -lvl 2 -x 440 -y 180 -defaultsOSRD
+preplace inst cic_compiler_2 -pg 1 -lvl 1 -x 170 -y 180 -defaultsOSRD
+preplace inst cic_compiler_3 -pg 1 -lvl 11 -x 2970 -y 470 -defaultsOSRD
+preplace inst axis_shift_1 -pg 1 -lvl 12 -x 3240 -y 470 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_0 -pg 1 -lvl 3 -x 720 -y 220 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_1 -pg 1 -lvl 4 -x 1010 -y 220 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_2 -pg 1 -lvl 5 -x 1290 -y 260 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_3 -pg 1 -lvl 6 -x 1570 -y 300 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_4 -pg 1 -lvl 7 -x 1850 -y 340 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_5 -pg 1 -lvl 8 -x 2130 -y 380 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_6 -pg 1 -lvl 9 -x 2410 -y 420 -defaultsOSRD
+preplace inst axis_iir_biquad_df1_7 -pg 1 -lvl 10 -x 2690 -y 460 -defaultsOSRD
+preplace netloc Net1 1 0 10 NJ 290 NJ 290 580 330 870 330 1150 370 1430 410 1710 450 1990 490 2270 530 2550J
+preplace netloc Net2 1 0 10 NJ 310 NJ 310 590 340 880 340 1160 380 1440 420 1720 460 2000 500 2280 540 2560J
+preplace netloc axis_red_pitaya_adc_0_adc_clk 1 0 11 40 280 NJ 280 570 320 860 320 1140 360 1420 400 1700 440 1980 480 2260 520 2540 360 2820J
+preplace netloc coeffs_0_1 1 0 3 NJ 270 NJ 270 560J
+preplace netloc coeffs_1_1 1 0 4 20J 110 NJ 110 NJ 110 860J
+preplace netloc coeffs_2_1 1 0 5 NJ 100 NJ 100 NJ 100 NJ 100 1140J
+preplace netloc coeffs_3_1 1 0 6 NJ 80 NJ 80 NJ 80 NJ 80 NJ 80 1420J
+preplace netloc coeffs_4_1 1 0 7 NJ 60 NJ 60 NJ 60 NJ 60 NJ 60 NJ 60 1700J
+preplace netloc coeffs_5_1 1 0 8 NJ 40 NJ 40 NJ 40 NJ 40 NJ 40 NJ 40 NJ 40 1980J
+preplace netloc coeffs_6_1 1 0 9 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 NJ 20 2260J
+preplace netloc coeffs_7_1 1 0 10 NJ 250 300J 120 NJ 120 NJ 120 NJ 120 NJ 120 NJ 120 NJ 120 NJ 120 2560J
+preplace netloc axis_iir_biquad_df1_0_m_axis 1 3 1 850 180n
+preplace netloc axis_iir_biquad_df1_1_m_axis 1 4 1 N 220
+preplace netloc axis_iir_biquad_df1_2_m_axis 1 5 1 N 260
+preplace netloc axis_iir_biquad_df1_3_m_axis 1 6 1 N 300
+preplace netloc axis_iir_biquad_df1_4_m_axis 1 7 1 N 340
+preplace netloc axis_iir_biquad_df1_5_m_axis 1 8 1 N 380
+preplace netloc axis_iir_biquad_df1_6_m_axis 1 9 1 N 420
+preplace netloc axis_iir_biquad_df1_7_m_axis 1 10 1 N 460
+preplace netloc axis_shift_0_axis_m 1 2 1 NJ 180
+preplace netloc axis_shift_1_axis_m 1 12 1 NJ 470
+preplace netloc axis_switch_0_m_axis_a 1 0 1 NJ 170
+preplace netloc cic_compiler_2_M_AXIS_DATA 1 1 1 N 180
+preplace netloc cic_compiler_3_M_AXIS_DATA 1 11 1 NJ 470
+levelinfo -pg 1 0 170 440 720 1010 1290 1570 1850 2130 2410 2690 2970 3240 3380
+pagesize -pg 1 -db -bbox -sgen -160 0 3480 560
+"
+}
+0

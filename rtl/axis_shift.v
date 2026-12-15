@@ -22,20 +22,19 @@
 
 module axis_shift #
 (
-    parameter integer S_AXIS_TDATA_WIDTH = 32,
-    parameter integer M_AXIS_TDATA_WIDTH = 16,
+    parameter integer OUTPUT_WIDTH = 14,
     parameter integer SHIFT = 24
 )
 (
     (* X_INTERFACE_PARAMETER = "FREQ_HZ 125000000" *)
-    input   wire [S_AXIS_TDATA_WIDTH - 1:0] axis_s_tdata,
-    input   wire                                    axis_s_tvalid,
-    output  wire                                    axis_s_tready,
+    input   wire [OUTPUT_WIDTH + SHIFT - 1:0] axis_s_tdata,
+    input   wire                              axis_s_tvalid,
+    output  wire                              axis_s_tready,
     
     (* X_INTERFACE_PARAMETER = "FREQ_HZ 125000000" *)
-    output  wire [M_AXIS_TDATA_WIDTH - 1:0] axis_m_tdata,
-    output  wire                            axis_m_tvalid,
-    input   wire                            axis_m_tready
+    output  wire [OUTPUT_WIDTH - 1:0] axis_m_tdata,
+    output  wire                      axis_m_tvalid,
+    input   wire                      axis_m_tready
  );
  
     assign axis_m_tdata = (axis_s_tdata + (1 <<< (SHIFT - 1))) >>> SHIFT;  // rounding by adding 0.5 before shifting

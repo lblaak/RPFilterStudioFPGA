@@ -1,0 +1,54 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.628014",
+   "Default View_TopLeft":"10,-38",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 6 -x 1800 -y 600 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 6 -x 1800 -y 620 -defaultsOSRD
+preplace port port-id_user_rst_p -pg 1 -lvl 6 -x 1800 -y 280 -defaultsOSRD
+preplace portBus coeffs_0 -pg 1 -lvl 6 -x 1800 -y 80 -defaultsOSRD
+preplace portBus coeffs_1 -pg 1 -lvl 6 -x 1800 -y 100 -defaultsOSRD
+preplace portBus coeffs_2 -pg 1 -lvl 6 -x 1800 -y 120 -defaultsOSRD
+preplace portBus coeffs_3 -pg 1 -lvl 6 -x 1800 -y 140 -defaultsOSRD
+preplace portBus coeffs_4 -pg 1 -lvl 6 -x 1800 -y 160 -defaultsOSRD
+preplace portBus coeffs_5 -pg 1 -lvl 6 -x 1800 -y 180 -defaultsOSRD
+preplace portBus coeffs_6 -pg 1 -lvl 6 -x 1800 -y 200 -defaultsOSRD
+preplace portBus coeffs_7 -pg 1 -lvl 6 -x 1800 -y 220 -defaultsOSRD
+preplace portBus rst_n -pg 1 -lvl 6 -x 1800 -y 300 -defaultsOSRD
+preplace portBus misc_data -pg 1 -lvl 6 -x 1800 -y 60 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 2 -x 640 -y 300 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 250 -y 640 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 4 -x 1250 -y 500 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 3 -x 930 -y 320 -defaultsOSRD
+preplace inst coefficient_bus_0 -pg 1 -lvl 5 -x 1620 -y 140 -defaultsOSRD
+preplace inst gpio_interface_1 -pg 1 -lvl 4 -x 1250 -y 320 -defaultsOSRD
+preplace netloc axi_gpio_0_gpio2_io_o 1 3 1 1070 330n
+preplace netloc axi_gpio_0_gpio_io_o 1 3 1 N 310
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 1 5 500 380 790 630 NJ 630 1450 300 NJ
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 5 20 740 490 390 780 230 1080 90 NJ
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 3 500J 590 NJ 590 1070
+preplace netloc coefficient_bus_0_f7_coeffs 1 5 1 NJ 220
+preplace netloc coefficient_bus_0_f6_coeffs 1 5 1 NJ 200
+preplace netloc coefficient_bus_0_f5_coeffs 1 5 1 NJ 180
+preplace netloc coefficient_bus_0_f4_coeffs 1 5 1 NJ 160
+preplace netloc coefficient_bus_0_f3_coeffs 1 5 1 NJ 140
+preplace netloc coefficient_bus_0_f2_coeffs 1 5 1 NJ 120
+preplace netloc coefficient_bus_0_f1_coeffs 1 5 1 NJ 100
+preplace netloc coefficient_bus_0_f0_coeffs 1 5 1 NJ 80
+preplace netloc coefficient_bus_0_misc_data 1 5 1 NJ 60
+preplace netloc gpio_interface_1_user_rst 1 4 2 NJ 280 NJ
+preplace netloc gpio_interface_1_m_data 1 4 1 1440 170n
+preplace netloc gpio_interface_1_m_s_rel 1 4 1 1430 130n
+preplace netloc gpio_interface_1_m_write 1 4 1 1420 110n
+preplace netloc gpio_interface_1_m_adress 1 4 1 1460 190n
+preplace netloc axi_smc_M00_AXI 1 2 1 N 300
+preplace netloc processing_system7_0_DDR 1 1 5 NJ 600 NJ 600 NJ 600 NJ 600 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 1 5 NJ 620 NJ 620 NJ 620 NJ 620 NJ
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 1 480 280n
+levelinfo -pg 1 0 250 640 930 1250 1620 1800
+pagesize -pg 1 -db -bbox -sgen 0 0 1960 750
+"
+}
+0
