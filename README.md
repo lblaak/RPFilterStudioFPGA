@@ -12,7 +12,7 @@ git clone https://github.com/lblaak/RPFilterStudioFPGA.git
 
 ### 2. Open the Vivado Project
 
-1. Launch **Xilinx Vivado**.
+1. Launch **Vivado** (tested with version 2025.2).
 2. Navigate to the `workspace` folder.
 3. Open the `.xpr` project file.
 
